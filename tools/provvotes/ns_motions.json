@@ -1,0 +1,13 @@
+{
+ "2025-02-26 1": ["motion", "Changing the House's rules — amendment removing the limits on debating time", "That Resolution No. 5, amending the Rules and Forms of Procedure of the House of Assembly, be amended by deleting proposed Rule 27A (allotting a set number of days or hours to a bill) and renumbering 27B as 27A.", null],
+ "2026-02-27 1": ["secondReading", "{bill} — second reading", "That Bill No. 201, the Justice and Social Services Act, be now read a second time.", "201"],
+ "2026-03-09 1": ["secondReading", "{bill} — second reading", "That Bill No. 212, An Act Respecting Administrative Measures for Housing, be now read a second time.", "212"],
+ "2026-03-09 2": ["procedure", "Longer sitting hours for 10 March 2026", "Pursuant to Rule 5C, that the hours for Tuesday, March 10th, be from 11:00 a.m. to 11:59 p.m.", null],
+ "2026-03-11 1": ["readingAmendment", "{bill} — amendment to withdraw the bill", "That Bill No. 198, the Financial Measures (2026) Act, be not now read a second time, but that the order be discharged and the bill withdrawn.", "198"],
+ "2026-03-13 1": ["procedure", "{bill} — ending the second reading debate", "That the question be now put on second reading of Bill No. 198, the Financial Measures (2026) Act.", "198"],
+ "2026-03-24 1": ["money", "Budget estimates for 2026–27", "That the House concur in the report of the Committee of the Whole House on Supply (46 estimate resolutions).", null],
+ "2026-03-25 1": ["thirdReading", "{bill} — third reading", "That Bill No. 247, the Appropriations Act, 2026, be now read a third time and do pass.", "247"],
+ "2026-03-25 2": ["secondReading", "{bill} — second reading", "That Bill No. 211 be now read a second time.", "211"],
+ "2026-03-26 1": ["procedure", "Longer sitting hours for 26, 27 and 30 March 2026", "Pursuant to Rule 5C, that the hours for March 26th and 27th and March 30th, 2026, be until 11:59 p.m.", null],
+ "2026-04-02 1": ["procedure", "{bill} — ending the third reading debate", "That the question be now put on third reading of Bill No. 198, the Financial Measures (2026) Act.", "198"]
+}

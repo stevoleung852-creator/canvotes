@@ -1,0 +1,43 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "nl-wakeham",
+ "place": "nl",
+ "government": "Wakeham",
+ "party": "PC",
+ "from": "2025-10-29",
+ "to": null,
+ "promises": [
+  {
+   "id": "nl-wakeham-basic",
+   "title": "Raise the tax-free basic amount to $15,000",
+   "wording": "raising the basic personal amount to $15,000",
+   "how": "quote",
+   "made": "2025-09-18",
+   "election": 2025,
+   "category": "Tax",
+   "measure": {
+    "series": "nlBasicAmount",
+    "kind": "level",
+    "target": 15000,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2025-09-18",
+    "note": "The promise set no date."
+   },
+   "source": "Progressive Conservative platform 2025, For All of Us",
+   "sourceUrl": "https://assets.nationbuilder.com/pcnl/pages/8922/attachments/original/1760559130/Progressive_Conservative_Platform_2025.pdf",
+   "proof": [
+    "raising the basic personal amount to \\$15,000"
+   ],
+   "also": [
+    [
+     "https://www.cbc.ca/lite/story/1.7637265",
+     [
+      "september 18, 2025",
+      "from \\$11,067 to \\$15,000"
+     ]
+    ]
+   ]
+  }
+ ]
+}

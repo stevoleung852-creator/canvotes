@@ -1,0 +1,58 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "qc-st-pierre-plamondon",
+ "place": "qc",
+ "government": "St-Pierre Plamondon",
+ "party": "PQ",
+ "from": "2026-10-21",
+ "to": null,
+ "promises": [
+  {
+   "id": "qc-pspp-permanent",
+   "title": "Hold permanent immigration at 35,000 a year",
+   "wording": "It keeps its goal of setting permanent admissions at 35,000 a year.",
+   "how": "translation",
+   "made": "2026-12-10",
+   "deadline": "2027-12-31",
+   "category": "Immigration",
+   "measure": {
+    "series": "immigrantsYearQC",
+    "kind": "level",
+    "target": 35000,
+    "unit": "people",
+    "direction": "atMost",
+    "start": "2026-12-10",
+    "note": "The deadline shown is the end of 2027, the first year of the plan."
+   },
+   "source": "Government of Quebec, news release of 10 December 2026",
+   "sourceUrl": "https://www.quebec.ca/nouvelles/actualites/details/depot-du-plan-dimmigration-du-quebec-2027-reduire-les-volumes-pour-alleger-la-pression-sur-les-services-publics-73464",
+   "proof": [
+    "maintient son objectif de fixer à 35 000 par année le nombre d.admissions permanentes",
+    "10 décembre 2026"
+   ]
+  },
+  {
+   "id": "qc-pspp-temporary",
+   "title": "Halve the number of temporary residents by 2030",
+   "wording": "a reduction of half the number of non-permanent residents in Quebec by 2030",
+   "how": "translation",
+   "made": "2026-12-10",
+   "deadline": "2030-12-31",
+   "category": "Immigration",
+   "measure": {
+    "series": "tempResidentsQC",
+    "kind": "changePct",
+    "target": -50,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2026-12-10",
+    "note": "Compares with 1 October 2026, the last count before the plan. The news release doesn’t name a starting date."
+   },
+   "source": "Government of Quebec, news release of 10 December 2026",
+   "sourceUrl": "https://www.quebec.ca/nouvelles/actualites/details/depot-du-plan-dimmigration-du-quebec-2027-reduire-les-volumes-pour-alleger-la-pression-sur-les-services-publics-73464",
+   "proof": [
+    "visant une diminution de la moitié du nombre de résidentes et de résidents non permanents au québec d.ici 2030"
+   ]
+  }
+ ]
+}

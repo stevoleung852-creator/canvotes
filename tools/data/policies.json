@@ -1,0 +1,1489 @@
+{
+ "policies": [
+  {
+   "id": 1,
+   "topic": "Climate and energy",
+   "name": "A carbon charge on fuel for consumers",
+   "description": "people should pay a federal charge on the carbon in gasoline, diesel and heating fuel, with the money returned through rebates",
+   "votes": [
+    {
+     "s": "42-1",
+     "n": 664,
+     "yes": false
+    },
+    {
+     "s": "42-1",
+     "n": 1368,
+     "yes": false
+    },
+    {
+     "s": "44-1",
+     "n": 176,
+     "yes": false
+    },
+    {
+     "s": "44-1",
+     "n": 238,
+     "yes": false
+    },
+    {
+     "s": "44-1",
+     "n": 253,
+     "yes": false
+    },
+    {
+     "s": "44-1",
+     "n": 345,
+     "yes": false
+    },
+    {
+     "s": "44-1",
+     "n": 416,
+     "yes": false
+    },
+    {
+     "s": "44-1",
+     "n": 481,
+     "yes": false
+    },
+    {
+     "s": "44-1",
+     "n": 625,
+     "yes": false
+    },
+    {
+     "s": "44-1",
+     "n": 670,
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "topic": "Climate and energy",
+   "name": "Exempting farm fuel from the carbon charge",
+   "description": "natural gas and propane used on farms should be exempt from the carbon charge",
+   "votes": [
+    {
+     "s": "43-2",
+     "n": 60,
+     "yes": true
+    },
+    {
+     "s": "43-2",
+     "n": 184,
+     "yes": true
+    },
+    {
+     "s": "44-1",
+     "n": 96,
+     "yes": true
+    },
+    {
+     "s": "44-1",
+     "n": 289,
+     "yes": true
+    },
+    {
+     "s": "44-1",
+     "n": 460,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "topic": "Climate and energy",
+   "name": "A cap on oil and gas emissions",
+   "description": "there should be a legal limit on greenhouse gas emissions from the oil and gas industry",
+   "votes": [
+    {
+     "s": "45-1",
+     "n": 37,
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "topic": "Climate and energy",
+   "name": "Building more oil pipelines",
+   "description": "new or bigger pipelines should be built to carry Canadian oil to the coast",
+   "votes": [
+    {
+     "s": "42-1",
+     "n": 11,
+     "yes": true
+    },
+    {
+     "s": "42-1",
+     "n": 292,
+     "yes": true
+    },
+    {
+     "s": "42-1",
+     "n": 450,
+     "yes": true
+    },
+    {
+     "s": "45-1",
+     "n": 55,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "topic": "Climate and energy",
+   "name": "Banning oil tankers off BC's north coast",
+   "description": "tankers carrying large amounts of crude oil should be kept out of ports on British Columbia's north coast",
+   "votes": [
+    {
+     "s": "42-1",
+     "n": 359,
+     "yes": true
+    },
+    {
+     "s": "42-1",
+     "n": 665,
+     "yes": true
+    },
+    {
+     "s": "43-2",
+     "n": 46,
+     "yes": false
+    },
+    {
+     "s": "45-1",
+     "n": 186,
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "topic": "Climate and energy",
+   "name": "Federal environmental reviews of big projects",
+   "description": "the federal government should assess the effects of major projects under the Impact Assessment Act before they go ahead",
+   "votes": [
+    {
+     "s": "42-1",
+     "n": 461,
+     "yes": true
+    },
+    {
+     "s": "42-1",
+     "n": 877,
+     "yes": true
+    },
+    {
+     "s": "44-1",
+     "n": 756,
+     "yes": false
+    }
+   ],
+   "note": "The House voted on this bill in parts; one vote is counted for each stage. The NDP voted for it in principle and against its final version."
+  },
+  {
+   "id": 7,
+   "topic": "Climate and energy",
+   "name": "Fast-tracking big national projects",
+   "description": "the government should be able to speed up approval of projects it decides are in the national interest",
+   "votes": [
+    {
+     "s": "45-1",
+     "n": 13,
+     "yes": true
+    },
+    {
+     "s": "45-1",
+     "n": 34,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "topic": "Climate and energy",
+   "name": "A sales target for zero-emission cars",
+   "description": "car makers should have to sell a rising share of zero-emission vehicles",
+   "votes": [
+    {
+     "s": "45-1",
+     "n": 14,
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "topic": "Climate and energy",
+   "name": "A legal commitment to net-zero emissions by 2050",
+   "description": "the government should be bound by law to set targets and report on reaching net-zero greenhouse gas emissions by 2050",
+   "votes": [
+    {
+     "s": "43-2",
+     "n": 106,
+     "yes": true
+    },
+    {
+     "s": "43-2",
+     "n": 181,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "topic": "Climate and energy",
+   "name": "Listing plastic items as toxic",
+   "description": "manufactured plastic items should stay on the federal toxic substances list, which lets the government ban or limit them",
+   "votes": [
+    {
+     "s": "44-1",
+     "n": 909,
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "topic": "Climate and energy",
+   "name": "Declaring a climate emergency",
+   "description": "Parliament should declare a climate emergency and act on it",
+   "votes": [
+    {
+     "s": "42-1",
+     "n": 1317,
+     "yes": true
+    },
+    {
+     "s": "43-2",
+     "n": 74,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "topic": "Health",
+   "name": "National pharmacare",
+   "description": "the federal government should pay for a public plan that covers prescription medicines",
+   "votes": [
+    {
+     "s": "42-1",
+     "n": 364,
+     "yes": true
+    },
+    {
+     "s": "43-2",
+     "n": 57,
+     "yes": true
+    },
+    {
+     "s": "44-1",
+     "n": 753,
+     "yes": true
+    },
+    {
+     "s": "44-1",
+     "n": 794,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "topic": "Health",
+   "name": "Federal dental care",
+   "description": "the federal government should help pay for dental care",
+   "votes": [
+    {
+     "s": "43-2",
+     "n": 147,
+     "yes": true
+    },
+    {
+     "s": "44-1",
+     "n": 195,
+     "yes": true
+    },
+    {
+     "s": "44-1",
+     "n": 205,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "topic": "Health",
+   "name": "Medical assistance in dying",
+   "description": "adults who are suffering and near the end of life should be able to get medical help to die",
+   "votes": [
+    {
+     "s": "42-1",
+     "n": 49,
+     "yes": true
+    }
+   ],
+   "note": "Only the vote on the bill's principle is counted. Some MPs opposed the final 2016 law for going too far and others for not going far enough, so that vote doesn't show who supported assisted dying."
+  },
+  {
+   "id": 15,
+   "topic": "Health",
+   "name": "Assisted dying for people who aren't near death",
+   "description": "medical assistance in dying should be open to people whose natural death isn't reasonably foreseeable",
+   "votes": [
+    {
+     "s": "43-2",
+     "n": 15,
+     "yes": true
+    },
+    {
+     "s": "43-2",
+     "n": 39,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "topic": "Health",
+   "name": "Assisted dying for mental illness alone",
+   "description": "people whose only medical condition is a mental illness should be able to get medical assistance in dying",
+   "votes": [
+    {
+     "s": "44-1",
+     "n": 423,
+     "yes": false
+    },
+    {
+     "s": "45-1",
+     "n": 177,
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "topic": "Health",
+   "name": "Banning conversion therapy",
+   "description": "it should be a crime to make someone undergo conversion therapy",
+   "votes": [
+    {
+     "s": "43-2",
+     "n": 14,
+     "yes": true
+    },
+    {
+     "s": "43-2",
+     "n": 175,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "topic": "Health",
+   "name": "Treating drug possession as a health issue",
+   "description": "having small amounts of illegal drugs should be handled as a health matter instead of a crime",
+   "votes": [
+    {
+     "s": "44-1",
+     "n": 114,
+     "yes": true
+    },
+    {
+     "s": "44-1",
+     "n": 762,
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "topic": "Health",
+   "name": "Legal cannabis",
+   "description": "adults should be able to buy, have and grow cannabis under federal rules",
+   "votes": [
+    {
+     "s": "42-1",
+     "n": 312,
+     "yes": true
+    },
+    {
+     "s": "42-1",
+     "n": 405,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "topic": "Health",
+   "name": "A national school food program",
+   "description": "there should be a national plan to give children a healthy meal at school",
+   "votes": [
+    {
+     "s": "44-1",
+     "n": 478,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "topic": "Crime and justice",
+   "name": "Tighter gun control",
+   "description": "there should be stricter rules on buying, owning and selling firearms, including handguns",
+   "votes": [
+    {
+     "s": "42-1",
+     "n": 644,
+     "yes": true
+    },
+    {
+     "s": "42-1",
+     "n": 886,
+     "yes": true
+    },
+    {
+     "s": "44-1",
+     "n": 333,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "topic": "Crime and justice",
+   "name": "Mandatory minimum sentences",
+   "description": "courts should have to give at least a set minimum sentence for certain gun and drug crimes",
+   "votes": [
+    {
+     "s": "44-1",
+     "n": 53,
+     "yes": false
+    },
+    {
+     "s": "44-1",
+     "n": 155,
+     "yes": false
+    },
+    {
+     "s": "44-1",
+     "n": 918,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "topic": "Crime and justice",
+   "name": "Stricter bail for repeat offenders",
+   "description": "people charged with violent crimes, or who have been convicted before, should find it harder to get bail",
+   "votes": [
+    {
+     "s": "44-1",
+     "n": 251,
+     "yes": true
+    },
+    {
+     "s": "45-1",
+     "n": 40,
+     "yes": true
+    },
+    {
+     "s": "45-1",
+     "n": 91,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "topic": "Crime and justice",
+   "name": "New hate crime offences",
+   "description": "there should be new criminal offences for hate crimes, displaying hate symbols, and blocking access to places of worship",
+   "votes": [
+    {
+     "s": "45-1",
+     "n": 93,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "topic": "Crime and justice",
+   "name": "Age checks for online pornography",
+   "description": "websites should have to check that people are adults before showing them sexually explicit material",
+   "votes": [
+    {
+     "s": "44-1",
+     "n": 609,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "topic": "Crime and justice",
+   "name": "Banning abortion because of the sex of the fetus",
+   "description": "it should be a crime for a doctor to perform an abortion knowing it's sought only because of the child's sex",
+   "votes": [
+    {
+     "s": "43-2",
+     "n": 125,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "topic": "Crime and justice",
+   "name": "Heavier sentences where a pregnant woman is harmed",
+   "description": "courts should have to treat knowingly attacking a pregnant woman, or harming her unborn child, as a reason for a heavier sentence",
+   "votes": [
+    {
+     "s": "44-1",
+     "n": 377,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "topic": "Crime and justice",
+   "name": "Using the Emergencies Act in 2022",
+   "description": "the government was right to declare a public order emergency during the February 2022 blockades",
+   "votes": [
+    {
+     "s": "44-1",
+     "n": 32,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "topic": "Economy and taxes",
+   "name": "Balancing the federal budget",
+   "description": "the government should set out a plan to stop running deficits and balance the budget",
+   "votes": [
+    {
+     "s": "42-1",
+     "n": 939,
+     "yes": true
+    },
+    {
+     "s": "44-1",
+     "n": 396,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "topic": "Economy and taxes",
+   "name": "Cutting federal taxes on gas and diesel",
+   "description": "the government should cut or suspend its taxes on gasoline and diesel",
+   "votes": [
+    {
+     "s": "44-1",
+     "n": 40,
+     "yes": true
+    },
+    {
+     "s": "44-1",
+     "n": 793,
+     "yes": true
+    },
+    {
+     "s": "45-1",
+     "n": 95,
+     "yes": true
+    },
+    {
+     "s": "45-1",
+     "n": 126,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "topic": "Economy and taxes",
+   "name": "Taking GST off new homes",
+   "description": "the federal sales tax should be removed from new homes sold for less than a million dollars",
+   "votes": [
+    {
+     "s": "44-1",
+     "n": 915,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "topic": "Economy and taxes",
+   "name": "The GST holiday of 2024–25",
+   "description": "the government should take the GST off some food, toys and other goods for two months",
+   "votes": [
+    {
+     "s": "44-1",
+     "n": 904,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "topic": "Economy and taxes",
+   "name": "Free trade agreements",
+   "description": "Canada should join trade agreements that cut tariffs with other countries",
+   "votes": [
+    {
+     "s": "42-1",
+     "n": 179,
+     "yes": true
+    },
+    {
+     "s": "42-1",
+     "n": 196,
+     "yes": true
+    },
+    {
+     "s": "42-1",
+     "n": 883,
+     "yes": true
+    },
+    {
+     "s": "42-1",
+     "n": 897,
+     "yes": true
+    },
+    {
+     "s": "43-1",
+     "n": 13,
+     "yes": true
+    },
+    {
+     "s": "45-1",
+     "n": 62,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "topic": "Economy and taxes",
+   "name": "The updated trade agreement with Ukraine",
+   "description": "Canada should adopt the 2023 update of its free trade agreement with Ukraine",
+   "votes": [
+    {
+     "s": "44-1",
+     "n": 450,
+     "yes": true
+    },
+    {
+     "s": "44-1",
+     "n": 627,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "topic": "Economy and taxes",
+   "name": "Protecting supply management in trade talks",
+   "description": "Canada should be barred by law from giving up more of its dairy, poultry and egg market in trade talks",
+   "votes": [
+    {
+     "s": "43-2",
+     "n": 68,
+     "yes": true
+    },
+    {
+     "s": "44-1",
+     "n": 256,
+     "yes": true
+    },
+    {
+     "s": "44-1",
+     "n": 395,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "topic": "Economy and taxes",
+   "name": "A federal agency to build homes",
+   "description": "a federal agency should finance and build affordable homes",
+   "votes": [
+    {
+     "s": "45-1",
+     "n": 146,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "topic": "Work and income",
+   "name": "Banning replacement workers in strikes",
+   "description": "employers in federally regulated industries shouldn't be able to use replacement workers during a strike or lockout",
+   "votes": [
+    {
+     "s": "42-1",
+     "n": 111,
+     "yes": true
+    },
+    {
+     "s": "44-1",
+     "n": 647,
+     "yes": true
+    },
+    {
+     "s": "44-1",
+     "n": 774,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "topic": "Work and income",
+   "name": "Longer sickness benefits from Employment Insurance",
+   "description": "people who are seriously ill should get up to 50 weeks of Employment Insurance sickness benefits",
+   "votes": [
+    {
+     "s": "43-1",
+     "n": 14,
+     "yes": true
+    },
+    {
+     "s": "43-2",
+     "n": 120,
+     "yes": true
+    },
+    {
+     "s": "44-1",
+     "n": 153,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "topic": "Work and income",
+   "name": "A higher Old Age Security pension from 65",
+   "description": "Old Age Security should go up for everyone from age 65, not only for people aged 75 and over",
+   "votes": [
+    {
+     "s": "43-2",
+     "n": 62,
+     "yes": true
+    },
+    {
+     "s": "44-1",
+     "n": 422,
+     "yes": true
+    },
+    {
+     "s": "44-1",
+     "n": 866,
+     "yes": true
+    },
+    {
+     "s": "45-1",
+     "n": 232,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "topic": "Work and income",
+   "name": "Expanding the Canada Pension Plan",
+   "description": "contributions to the Canada Pension Plan should rise so that it pays bigger pensions",
+   "votes": [
+    {
+     "s": "42-1",
+     "n": 155,
+     "yes": true
+    },
+    {
+     "s": "42-1",
+     "n": 160,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "topic": "Work and income",
+   "name": "A guaranteed basic income",
+   "description": "there should be a national framework for a guaranteed livable basic income",
+   "votes": [
+    {
+     "s": "44-1",
+     "n": 859,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "topic": "Work and income",
+   "name": "Making it easier to form a union",
+   "description": "workers in federally regulated jobs should be able to form a union by signing cards, without a secret ballot",
+   "votes": [
+    {
+     "s": "42-1",
+     "n": 17,
+     "yes": true
+    },
+    {
+     "s": "42-1",
+     "n": 127,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "topic": "Immigration and citizenship",
+   "name": "Lower immigration than planned",
+   "description": "the government's plans for immigration are too high and should be cut back",
+   "votes": [
+    {
+     "s": "44-1",
+     "n": 322,
+     "yes": true
+    },
+    {
+     "s": "45-1",
+     "n": 205,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "topic": "Immigration and citizenship",
+   "name": "Citizenship for children born abroad to Canadians born abroad",
+   "description": "Canadians born abroad should be able to pass citizenship to children also born abroad, if they have lived in Canada long enough",
+   "votes": [
+    {
+     "s": "45-1",
+     "n": 36,
+     "yes": true
+    },
+    {
+     "s": "45-1",
+     "n": 47,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "topic": "Immigration and citizenship",
+   "name": "Fewer federal benefits for asylum claimants",
+   "description": "people claiming asylum, or whose claims were refused, should get less federal help such as health coverage",
+   "votes": [
+    {
+     "s": "45-1",
+     "n": 72,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "topic": "Media and internet",
+   "name": "Making streaming services support Canadian content",
+   "description": "online streaming services should have to promote and help pay for Canadian programming",
+   "votes": [
+    {
+     "s": "43-2",
+     "n": 174,
+     "yes": true
+    },
+    {
+     "s": "44-1",
+     "n": 89,
+     "yes": true
+    },
+    {
+     "s": "44-1",
+     "n": 164,
+     "yes": true
+    },
+    {
+     "s": "45-1",
+     "n": 129,
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "topic": "Media and internet",
+   "name": "Making online platforms pay for news",
+   "description": "big online platforms should have to pay Canadian news organisations for news shown on them",
+   "votes": [
+    {
+     "s": "44-1",
+     "n": 112,
+     "yes": true
+    },
+    {
+     "s": "44-1",
+     "n": 244,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "topic": "Democracy and rights",
+   "name": "Changing how MPs are elected",
+   "description": "there should be a process to replace the first-past-the-post voting system",
+   "votes": [
+    {
+     "s": "42-1",
+     "n": 80,
+     "yes": true
+    },
+    {
+     "s": "44-1",
+     "n": 634,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "topic": "Democracy and rights",
+   "name": "Voting from age 16",
+   "description": "people should be able to vote in federal elections from age 16",
+   "votes": [
+    {
+     "s": "44-1",
+     "n": 179,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "topic": "Democracy and rights",
+   "name": "A public inquiry into foreign interference",
+   "description": "there should be a public inquiry into foreign interference in Canadian elections",
+   "votes": [
+    {
+     "s": "44-1",
+     "n": 339,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "topic": "Democracy and rights",
+   "name": "Ending ties with the monarchy",
+   "description": "Canada should cut its ties with the monarchy",
+   "votes": [
+    {
+     "s": "44-1",
+     "n": 199,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "topic": "Democracy and rights",
+   "name": "Bringing Canadian law into line with the UN declaration on Indigenous rights",
+   "description": "federal laws should be made consistent with the United Nations Declaration on the Rights of Indigenous Peoples",
+   "votes": [
+    {
+     "s": "42-1",
+     "n": 446,
+     "yes": true
+    },
+    {
+     "s": "42-1",
+     "n": 684,
+     "yes": true
+    },
+    {
+     "s": "43-2",
+     "n": 93,
+     "yes": true
+    },
+    {
+     "s": "43-2",
+     "n": 119,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "topic": "Democracy and rights",
+   "name": "Protecting gender identity in human rights law",
+   "description": "discrimination on the basis of gender identity or expression should be against the law",
+   "votes": [
+    {
+     "s": "42-1",
+     "n": 126,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "topic": "Democracy and rights",
+   "name": "Exempting Quebec from the Multiculturalism Act",
+   "description": "the Canadian Multiculturalism Act shouldn't apply in Quebec",
+   "votes": [
+    {
+     "s": "42-1",
+     "n": 937,
+     "yes": true
+    },
+    {
+     "s": "43-2",
+     "n": 134,
+     "yes": true
+    },
+    {
+     "s": "45-1",
+     "n": 65,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "topic": "Democracy and rights",
+   "name": "Federal COVID-19 vaccine mandates",
+   "description": "the federal government should be able to require COVID-19 vaccination for travellers and federal workers",
+   "votes": [
+    {
+     "s": "44-1",
+     "n": 41,
+     "yes": false
+    },
+    {
+     "s": "44-1",
+     "n": 434,
+     "yes": false
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "topic": "World and defence",
+   "name": "Tighter controls on arms exports",
+   "description": "arms exports should face stricter controls, including those going to the United States",
+   "votes": [
+    {
+     "s": "45-1",
+     "n": 85,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "topic": "World and defence",
+   "name": "More defence spending",
+   "description": "Canada should raise its defence spending to at least 2% of its economy, NATO's target",
+   "votes": [
+    {
+     "s": "44-1",
+     "n": 55,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "topic": "Climate and energy",
+   "name": "Ending subsidies for oil and gas",
+   "description": "the federal government should stop giving money and tax breaks to oil and gas companies",
+   "votes": [
+    {
+     "s": "44-1",
+     "n": 99,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "topic": "Climate and energy",
+   "name": "A sustainable jobs plan",
+   "description": "there should be a legal duty to plan for workers as the economy moves to cleaner energy",
+   "votes": [
+    {
+     "s": "44-1",
+     "n": 428,
+     "yes": true
+    },
+    {
+     "s": "44-1",
+     "n": 738,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "topic": "Climate and energy",
+   "name": "Wind power off the Atlantic coast",
+   "description": "offshore wind projects should be allowed and regulated off Nova Scotia and Newfoundland and Labrador",
+   "votes": [
+    {
+     "s": "44-1",
+     "n": 420,
+     "yes": true
+    },
+    {
+     "s": "44-1",
+     "n": 788,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "topic": "Climate and energy",
+   "name": "A plan on environmental racism",
+   "description": "there should be a national strategy on pollution and other environmental harm that falls more on Indigenous and racialised communities",
+   "votes": [
+    {
+     "s": "43-2",
+     "n": 78,
+     "yes": true
+    },
+    {
+     "s": "44-1",
+     "n": 167,
+     "yes": true
+    },
+    {
+     "s": "44-1",
+     "n": 288,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "topic": "Health",
+   "name": "Supervised drug consumption sites",
+   "description": "it should be easier to open places where people can use drugs under supervision",
+   "votes": [
+    {
+     "s": "42-1",
+     "n": 185,
+     "yes": true
+    },
+    {
+     "s": "42-1",
+     "n": 199,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "topic": "Health",
+   "name": "Limiting food ads aimed at children",
+   "description": "ads aimed at children for foods high in sugar, salt or saturated fat should be banned",
+   "votes": [
+    {
+     "s": "44-1",
+     "n": 181,
+     "yes": true
+    },
+    {
+     "s": "44-1",
+     "n": 429,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "topic": "Health",
+   "name": "Labels on genetically modified food",
+   "description": "genetically modified food should be labelled as such",
+   "votes": [
+    {
+     "s": "42-1",
+     "n": 283,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "topic": "Health",
+   "name": "Taking profit out of long-term care",
+   "description": "long-term care homes should be run without profit",
+   "votes": [
+    {
+     "s": "43-2",
+     "n": 73,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "topic": "Crime and justice",
+   "name": "Civilian courts for sexual offences in the military",
+   "description": "criminal sexual offences by members of the military in Canada should be handled by civilian police and courts",
+   "votes": [
+    {
+     "s": "45-1",
+     "n": 123,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "topic": "Crime and justice",
+   "name": "Ignoring immigration status when sentencing",
+   "description": "courts shouldn't be able to give someone a lighter sentence to help them avoid being deported",
+   "votes": [
+    {
+     "s": "45-1",
+     "n": 89,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "topic": "Crime and justice",
+   "name": "Back-to-back sentences for sexual offences",
+   "description": "sentences for several sexual offences should be served one after another instead of at the same time",
+   "votes": [
+    {
+     "s": "45-1",
+     "n": 88,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "topic": "Crime and justice",
+   "name": "Keeping certain offenders in maximum security",
+   "description": "people who have committed several murders or are declared dangerous offenders should have to stay in maximum security prisons",
+   "votes": [
+    {
+     "s": "44-1",
+     "n": 745,
+     "yes": true
+    },
+    {
+     "s": "45-1",
+     "n": 147,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "topic": "Economy and taxes",
+   "name": "A higher tax rate on top incomes",
+   "description": "people on the highest incomes should pay a higher rate of tax, with a lower rate for the middle bracket",
+   "votes": [
+    {
+     "s": "42-1",
+     "n": 33,
+     "yes": true
+    },
+    {
+     "s": "42-1",
+     "n": 104,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "topic": "Economy and taxes",
+   "name": "A tax on the very rich",
+   "description": "there should be a new tax on very large fortunes and on extra profits big companies made in the pandemic",
+   "votes": [
+    {
+     "s": "43-2",
+     "n": 22,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "topic": "Economy and taxes",
+   "name": "Legal betting on single games",
+   "description": "people should be able to bet legally on the result of a single sports game",
+   "votes": [
+    {
+     "s": "42-1",
+     "n": 106,
+     "yes": true
+    },
+    {
+     "s": "43-2",
+     "n": 52,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "topic": "Economy and taxes",
+   "name": "Limiting sports betting ads",
+   "description": "there should be a national framework that limits advertising for sports betting",
+   "votes": [
+    {
+     "s": "45-1",
+     "n": 100,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "topic": "Economy and taxes",
+   "name": "Electronics and appliances that last longer",
+   "description": "there should be a national framework so that electronics and home appliances last longer and are easier to repair",
+   "votes": [
+    {
+     "s": "45-1",
+     "n": 170,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "topic": "Economy and taxes",
+   "name": "Clearer grocery prices",
+   "description": "there should be a national framework for clear and comparable food prices",
+   "votes": [
+    {
+     "s": "45-1",
+     "n": 102,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "topic": "Work and income",
+   "name": "A holiday for truth and reconciliation",
+   "description": "there should be a statutory holiday to remember residential schools",
+   "votes": [
+    {
+     "s": "42-1",
+     "n": 1009,
+     "yes": true
+    },
+    {
+     "s": "43-2",
+     "n": 18,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "topic": "Media and internet",
+   "name": "Selling the CBC",
+   "description": "CBC/Radio-Canada should be turned into a private company",
+   "votes": [
+    {
+     "s": "42-1",
+     "n": 264,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "topic": "Democracy and rights",
+   "name": "Leaving the notwithstanding clause to the provinces",
+   "description": "it's up to Quebec and the provinces alone to decide when they use the notwithstanding clause, and Ottawa should stay out of court cases about it",
+   "votes": [
+    {
+     "s": "44-1",
+     "n": 257,
+     "yes": true
+    },
+    {
+     "s": "45-1",
+     "n": 38,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "topic": "Democracy and rights",
+   "name": "Gender-neutral words in the anthem",
+   "description": "the English words of O Canada should be gender neutral",
+   "votes": [
+    {
+     "s": "42-1",
+     "n": 78,
+     "yes": true
+    },
+    {
+     "s": "42-1",
+     "n": 100,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "topic": "World and defence",
+   "name": "A ceasefire in Gaza and a Palestinian state",
+   "description": "Canada should call for a ceasefire in Gaza and work towards a two-state solution",
+   "votes": [
+    {
+     "s": "44-1",
+     "n": 658,
+     "yes": true
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "topic": "World and defence",
+   "name": "Banning live horse exports for slaughter",
+   "description": "horses shouldn't be flown out of Canada to be slaughtered for food",
+   "votes": [
+    {
+     "s": "44-1",
+     "n": 622,
+     "yes": true
+    }
+   ]
+  }
+ ]
+}

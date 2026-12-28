@@ -1,0 +1,52 @@
+{
+ "_about": "Access to Information requests that relate to a promise, picked by hand from the Government of Canada's completed-request summaries (open.canada.ca). org and number find the request in that file; 'asked' must be the department's own words, copied from its summary. build_promises.py checks each one and fills in the outcome, pages and month from the official file.",
+ "requests": {
+  "harper-tfsa-double": [
+   {"org": "fin", "number": "A-2015-00041", "asked": "All reports and briefing notes containing evaluations and/or analyses and/or short- or long-term impacts of the increase to the TFSA contribution limit", "why": "What the Finance Department wrote about the effects of raising the limit."}
+  ],
+  "trudeau-syrian-refugees": [
+   {"org": "dnd-mdn", "number": "A-2015-01623", "asked": "Briefing notes prepared between Sep. 1 to Dec. 31, 2015, regarding the implementation of accepting 25,000 Syrian refugees by year's end.", "why": "National Defence’s briefing notes on carrying out the promise, from the months it was made."},
+   {"org": "ps-sp", "number": "A-2015-00244", "asked": "Briefing notes prepared regarding the implementation of the acceptance of 25,000 Syrian refugees (from August 2 to November 16, 2015)", "why": "Public Safety’s briefing notes on the same promise."}
+  ],
+  "trudeau-water-advisories": [
+   {"org": "isc-sac", "number": "A-2018-00022", "asked": "All records related to the department's goal of ending all long-term drinking water advisories on First Nations reserves by March 2021", "why": "The department’s records on this exact target and date."},
+   {"org": "hc-sc", "number": "A-2021-001222", "asked": "Detailed breakdown of the 2015-2021 government expenditures invested in eliminating all long-term drinking water advisories in First Nation communities by community.", "why": "How much was spent on the promise, community by community."}
+  ],
+  "trudeau-poverty-20": [
+   {"org": "fin", "number": "A-2018-00977", "asked": "Briefing Note 2018FIN474341 -- Public Release of Poverty Reduction Strategy", "why": "The Finance Department’s note on the strategy that set this target."}
+  ],
+  "trudeau-poverty-50": [
+   {"org": "esdc-edsc", "number": "A-2024-01282", "asked": "''Update On The Third Comprehensive Review Of The Market Basket Measure (MBM) (Canada’s Official Poverty Line)''", "why": "About how the poverty line used to check this promise is being updated."}
+  ],
+  "trudeau-million-jobs": [
+   {"org": "fin", "number": "A-2020-00540", "asked": "Records provided to the ADM level and above since September 1, 2020 regarding a pledge in the Speech from the Throne to create one million jobs in Canada", "why": "What senior Finance officials were told about this promise. ADM means assistant deputy minister."}
+  ],
+  "trudeau-emissions-2030": [
+   {"org": "ec", "number": "A-2025-00425", "asked": "Copy of briefing note MIN-328332, Parliamentary Budget Officer's Estimating Canada's 2030 Emissions Gap Report.", "why": "The department’s note on an outside estimate of how far emissions are from the 2030 target."}
+  ],
+  "trudeau-temporary-5pct": [
+   {"org": "fin", "number": "A-2024-00439", "asked": "Briefing Note 2024FIN031239 - 2025-2027 Immigration Levels Plan - Deputy Minister (DM) Meeting", "why": "The Finance Department’s note on the plan that made this promise."}
+  ],
+  "trudeau-overseas-exports": [
+   {"org": "dfatd-maecd", "number": "A-2019-00027", "asked": "Briefing product 05240-2018 : Trade Diversification Metrics", "why": "How the department planned to measure the shift to other markets."}
+  ],
+  "trudeau-nato-2pct": [
+   {"org": "pco-bcp", "number": "A-2024-00265", "asked": "\"Defence Spending: Reaching NATO's Two Percent Target\" Jun 27, 2024.", "why": "A Privy Council Office note on this target, written two weeks before the promise."}
+  ],
+  "trudeau-zev-20": [
+   {"org": "pco-bcp", "number": "A-2025-00350", "asked": "\"Electric Vehicle Availability Standard Status and Next Steps\", Received on June 20, 2025", "why": "A Privy Council Office note on where this rule stood in June 2025."}
+  ],
+  "carney-permanent-1pct": [
+   {"org": "fin", "number": "A-2025-00426", "asked": "Briefing Note 2025FIN043465 - Economic Considerations for the 2026-28 Immigration Levels Plan and Beyond", "why": "The Finance Department’s note on the immigration plan that covers these years."}
+  ],
+  "carney-nato-2pct": [
+   {"org": "fin", "number": "A-2025-00725", "asked": "Briefing Note 2025FIN047628 - Update on 2025-26 Defence Spending", "why": "The Finance Department’s note on defence spending in the year this promise covers."}
+  ],
+  "carney-non-us-exports": [
+   {"org": "fin", "number": "A-2025-00485", "asked": "Briefing Note 2025FIN044924 - Deputy Minister (DM) Call on Trade Diversification - September 19", "why": "A Finance Department note on trade with other countries, from before the budget made this promise."}
+  ],
+  "carney-public-service": [
+   {"org": "ic", "number": "A-2025-00838", "asked": "ISED Portfolio Targets for Comprehensive Expenditure Review", "why": "One department’s savings targets in the spending review behind the smaller public service."}
+  ]
+ }
+}

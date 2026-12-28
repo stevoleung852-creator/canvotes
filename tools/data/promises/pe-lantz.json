@@ -1,0 +1,35 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py. Rob Lantz was premier from 21 February to 11 December 2025 and again from 9 February 2026; both terms are treated as one government.",
+ "id": "pe-lantz",
+ "place": "pe",
+ "government": "Lantz",
+ "party": "PC",
+ "from": "2025-02-21",
+ "to": null,
+ "promises": [
+  {
+   "id": "pe-lantz-homes",
+   "title": "Raise housing starts to 2,000 a year",
+   "wording": "Grow housing starts to new levels towards the required average annual 2,000 units.",
+   "how": "quote",
+   "made": "2025-09-30",
+   "deadline": "2029-03-31",
+   "category": "Housing",
+   "measure": {
+    "series": "homesStartedYearPE",
+    "kind": "level",
+    "target": 2000,
+    "unit": "homes",
+    "direction": "atLeast",
+    "start": "2025-09-30",
+    "note": "From a 2024–2029 plan begun under the previous premier and restated in the September 2025 progress report. The check looks at each calendar year."
+   },
+   "source": "Building Together: P.E.I. Housing Strategy, 2024–2025 Progress Report",
+   "sourceUrl": "https://www.princeedwardisland.ca/sites/default/files/c955/PEI%20Housing%20Strategy_24-25%20Progress%20Report.pdf",
+   "proof": [
+    "grow housing starts to new levels towards the required average annual 2,000 units",
+    "september 2025"
+   ]
+  }
+ ]
+}

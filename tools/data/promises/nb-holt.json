@@ -1,0 +1,60 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "nb-holt",
+ "place": "nb",
+ "government": "Holt",
+ "party": "LIB",
+ "from": "2024-11-02",
+ "to": null,
+ "promises": [
+  {
+   "id": "nb-holt-homes",
+   "title": "30,000 new homes by 2030",
+   "wording": "The Liberals promised 30,000 new housing units by 2030.",
+   "how": "summary",
+   "made": "2024-09-21",
+   "election": 2024,
+   "deadline": "2030-12-31",
+   "category": "Housing",
+   "measure": {
+    "series": "homesStartedNB",
+    "kind": "cumulative",
+    "target": 30000,
+    "base": 0,
+    "unit": "homes",
+    "direction": "atLeast",
+    "start": "2024-11-02",
+    "note": "Counts homes started since the government took office; Statistics Canada has no figures for finished homes after 2022."
+   },
+   "source": "CBC News, 21 September 2024",
+   "sourceUrl": "https://www.cbc.ca/1.7330490",
+   "proof": [
+    "30,000 new housing units by 2030",
+    "sept\\. 21, 2024"
+   ]
+  },
+  {
+   "id": "nb-holt-balance",
+   "title": "Balance the budget every year",
+   "wording": "The throne speech repeated a promise of balanced budgets in “every year of its mandate”.",
+   "how": "summary",
+   "made": "2024-11-19",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceNB",
+    "kind": "every",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2025-03-31",
+    "note": "Starts with 2025–26, the government’s first full budget year. The premier said 2024–25 wasn’t covered because the previous government ran most of it."
+   },
+   "source": "CBC News, 19 November 2024",
+   "sourceUrl": "https://amp.cbc.ca/news/canada/new-brunswick/susan-holt-throne-speech-1.7387507",
+   "proof": [
+    "balanced budgets in .every year of its mandate",
+    "2024-25 fiscal year, that began april 1, is not covered"
+   ]
+  }
+ ]
+}

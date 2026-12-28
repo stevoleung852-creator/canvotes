@@ -1,0 +1,35 @@
+These results were downloaded and refreshed on November  11, 2020 at 12:05 p.m. ET. / Ces résultats ont été téléchargés et rafraichis le 11 novembre 2020 à 12h05 HE.													
+Electoral district number - Numéro de la circonscription	Electoral district name	Nom de la circonscription	Type of results*	Type de résultats**	Surname - Nom de famille	Middle name(s) - Autre(s) prénom(s)	Given name - Prénom	Political affiliation	Appartenance politique	Votes obtained - Votes obtenus	% Votes obtained - Votes obtenus %	Rejected ballots - Bulletins rejetés***	Total number of ballots cast - Nombre total de votes déposés
+35108	Toronto Centre	Toronto-Centre	preliminary	préliminaires	Chang		Brian	NDP-New Democratic Party	NPD-Nouveau Parti démocratique	4280	17	0	25203
+35108	Toronto Centre	Toronto-Centre	preliminary	préliminaires	Clarke		Kevin	Independent	Indépendant(e)	123	.5	0	25203
+35108	Toronto Centre	Toronto-Centre	preliminary	préliminaires	Ien		Marci	Liberal	Libéral	10579	42	0	25203
+35108	Toronto Centre	Toronto-Centre	preliminary	préliminaires	Komar		Keith	Libertarian	Libertarien	135	.5	0	25203
+35108	Toronto Centre	Toronto-Centre	preliminary	préliminaires	Paul		Annamie	Green Party	Parti Vert	8250	32.7	0	25203
+35108	Toronto Centre	Toronto-Centre	preliminary	préliminaires	Sharma		Benjamin Gauri	Conservative	Conservateur	1435	5.7	0	25203
+35108	Toronto Centre	Toronto-Centre	preliminary	préliminaires	Znoneofthe		Above	No Affiliation	Aucune appartenance	56	.2	0	25203
+35108	Toronto Centre	Toronto-Centre	validated	validés	Bawa		Baljit	People's Party - PPC	Parti populaire - PPC	269	1.1	118	25323
+35108	Toronto Centre	Toronto-Centre	validated	validés	Cappelletti		Dwayne	Free Party Canada	Parti Libre Canada	76	.3	118	25323
+35108	Toronto Centre	Toronto-Centre	validated	validés	Chang		Brian	NDP-New Democratic Party	NPD-Nouveau Parti démocratique	4280	17	118	25323
+35108	Toronto Centre	Toronto-Centre	validated	validés	Clarke		Kevin	Independent	Indépendant(e)	123	.5	118	25323
+35108	Toronto Centre	Toronto-Centre	validated	validés	Ien		Marci	Liberal	Libéral	10581	42	118	25323
+35108	Toronto Centre	Toronto-Centre	validated	validés	Komar		Keith	Libertarian	Libertarien	135	.5	118	25323
+35108	Toronto Centre	Toronto-Centre	preliminary	préliminaires	Cappelletti		Dwayne	Free Party Canada	Parti Libre Canada	74	.3	0	25203
+35108	Toronto Centre	Toronto-Centre	preliminary	préliminaires	Bawa		Baljit	People's Party - PPC	Parti populaire - PPC	271	1.1	0	25203
+35108	Toronto Centre	Toronto-Centre	validated	validés	Paul		Annamie	Green Party	Parti Vert	8250	32.7	118	25323
+35108	Toronto Centre	Toronto-Centre	validated	validés	Znoneofthe		Above	No Affiliation	Aucune appartenance	56	.2	118	25323
+35108	Toronto Centre	Toronto-Centre	validated	validés	Sharma		Benjamin Gauri	Conservative	Conservateur	1435	5.7	118	25323
+35118	York Centre	York-Centre	preliminary	préliminaires	Bernier		Max	People's Party - PPC	Parti populaire - PPC	642	3.6	0	18058
+35118	York Centre	York-Centre	preliminary	préliminaires	Saks		Ya'ara	Liberal	Libéral	8253	45.7	0	18058
+35118	York Centre	York-Centre	validated	validés	Zavarella		Sasha	Green Party	Parti Vert	461	2.6	166	18224
+35118	York Centre	York-Centre	validated	validés	Vásquez Jiménez		Andrea	NDP-New Democratic Party	NPD-Nouveau Parti démocratique	1046	5.8	166	18224
+35118	York Centre	York-Centre	preliminary	préliminaires	Tiangson		Julius	Conservative	Conservateur	7552	41.8	0	18058
+35118	York Centre	York-Centre	preliminary	préliminaires	Turmel		John The Engineer	Independent	Indépendant(e)	104	.6	0	18058
+35118	York Centre	York-Centre	preliminary	préliminaires	Vásquez Jiménez		Andrea	NDP-New Democratic Party	NPD-Nouveau Parti démocratique	1046	5.8	0	18058
+35118	York Centre	York-Centre	preliminary	préliminaires	Zavarella		Sasha	Green Party	Parti Vert	461	2.6	0	18058
+35118	York Centre	York-Centre	validated	validés	Bernier		Max	People's Party - PPC	Parti populaire - PPC	642	3.6	166	18224
+35118	York Centre	York-Centre	validated	validés	Saks		Ya'ara	Liberal	Libéral	8253	45.7	166	18224
+35118	York Centre	York-Centre	validated	validés	Tiangson		Julius	Conservative	Conservateur	7552	41.8	166	18224
+35118	York Centre	York-Centre	validated	validés	Turmel		John The Engineer	Independent	Indépendant(e)	104	.6	166	18224
+*Type of results: preliminary results are unofficial results from election night; validated results are official results validated by each returning officer; judicially certified results are official results validated by a judge following a judicial recount.													
+**Type de résultats : les résultats préliminaires sont les résultats non officiels du soir d'élection; les résultats validés sont les résultats officiels validés par le directeur du scrutin; les résultats de dépouillement judiciaire sont les résultats officiels validés par un juge après un dépouillement judiciaire.													
+***The rejected ballots count is not available for the preliminary results. / Le nombre de bulletins de vote rejetés n'est pas disponible pour les résultats préliminaires.													

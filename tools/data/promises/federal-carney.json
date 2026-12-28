@@ -1,0 +1,200 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "federal-carney",
+ "place": "federal",
+ "government": "Carney",
+ "party": "LIB",
+ "from": "2025-03-14",
+ "to": null,
+ "promises": [
+  {
+   "id": "carney-lowest-rate",
+   "title": "Cut the lowest income tax rate by one point",
+   "wording": "We will reduce the marginal tax rate on the lowest tax bracket by 1 percentage point.",
+   "how": "quote",
+   "made": "2025-04-19",
+   "election": 2025,
+   "deadline": "2025-07-01",
+   "category": "Tax",
+   "measure": {
+    "series": "fedLowestRate",
+    "kind": "level",
+    "target": 14,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2025-04-19",
+    "note": "The rate was 15% before the cut."
+   },
+   "source": "Liberal platform 2025, Canada Strong",
+   "sourceUrl": "https://liberal.ca/wp-content/uploads/sites/292/2025/04/Canada-Strong.pdf",
+   "proof": [
+    "reduce the marginal tax rate on the lowest tax bracket by 1 percentage point",
+    "this will come into effect on canada day 2025"
+   ]
+  },
+  {
+   "id": "carney-temporary-5pct",
+   "title": "Temporary residents under 5% of the population",
+   "wording": "capping the total number of temporary workers and international students to less than 5% of Canada’s population by the end of 2027",
+   "how": "quote",
+   "made": "2025-04-19",
+   "election": 2025,
+   "deadline": "2027-12-31",
+   "category": "Immigration",
+   "measure": {
+    "series": "tempResidentShare",
+    "kind": "level",
+    "target": 5,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2025-04-19",
+    "note": "Statistics Canada counts all non-permanent residents, including asylum claimants, so its figure is wider than the workers and students the platform names."
+   },
+   "source": "Liberal platform 2025, Canada Strong",
+   "sourceUrl": "https://liberal.ca/wp-content/uploads/sites/292/2025/04/Canada-Strong.pdf",
+   "proof": [
+    "less than 5% of canada.s population by the end of 2027"
+   ]
+  },
+  {
+   "id": "carney-permanent-1pct",
+   "title": "Permanent resident admissions under 1% a year",
+   "wording": "Stabilize permanent resident admissions at less than 1% of Canada’s population annually beyond 2027",
+   "how": "quote",
+   "made": "2025-04-19",
+   "election": 2025,
+   "deadline": "2028-12-31",
+   "category": "Immigration",
+   "measure": {
+    "series": "permanentShare",
+    "kind": "level",
+    "target": 1,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2025-04-19",
+    "note": "The figure adds up the last four quarters. The deadline shown is the end of 2028, the first full year the promise covers."
+   },
+   "source": "Liberal platform 2025, Canada Strong",
+   "sourceUrl": "https://liberal.ca/wp-content/uploads/sites/292/2025/04/Canada-Strong.pdf",
+   "proof": [
+    "less than 1% of canada.s population annually beyond 2027"
+   ]
+  },
+  {
+   "id": "carney-double-homes",
+   "title": "Double the pace of homebuilding in a decade",
+   "wording": "double the pace of homebuilding over the next decade",
+   "how": "quote",
+   "made": "2025-11-04",
+   "deadline": "2035-12-31",
+   "category": "Housing",
+   "measure": {
+    "series": "homesStartedYearCA",
+    "kind": "changePct",
+    "target": 100,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2025-11-04",
+    "note": "Compares homes started in a calendar year with 2024, the last full year before Budget 2025. The budget doesn’t name a starting year or say whether it counts starts or finished homes."
+   },
+   "source": "Budget 2025, Overview",
+   "sourceUrl": "https://budget.canada.ca/2025/report-rapport/overview-apercu-en.html",
+   "proof": [
+    "double the pace of homebuilding over the next decade"
+   ]
+  },
+  {
+   "id": "carney-nato-2pct",
+   "title": "Spend 2% of GDP on defence in 2025–26",
+   "wording": "With this increase, Canada will achieve NATO’s 2% target this year – half a decade ahead of schedule",
+   "how": "quote",
+   "made": "2025-06-09",
+   "deadline": "2026-03-31",
+   "category": "Defence",
+   "measure": {
+    "series": "natoShare",
+    "kind": "level",
+    "target": 2,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2025-06-09",
+    "note": "NATO’s figure for 2025, which covers Canada’s 2025–26 budget year, is an estimate."
+   },
+   "source": "Prime Minister of Canada, news release of 9 June 2025",
+   "sourceUrl": "https://www.pm.gc.ca/en/news/news-releases/2025/06/09/canadas-new-government-rebuilding-rearming-and-reinvesting-canadian",
+   "proof": [
+    "canada will achieve nato.s 2% target this year"
+   ]
+  },
+  {
+   "id": "carney-nato-35pct",
+   "title": "Spend 3.5% of GDP on core defence by 2035",
+   "wording": "Canada will invest 3.5 per cent of GDP by 2035 in core military needs",
+   "how": "quote",
+   "made": "2025-11-04",
+   "deadline": "2035-12-31",
+   "category": "Defence",
+   "measure": {
+    "series": "natoShare",
+    "kind": "level",
+    "target": 3.5,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2025-11-04",
+    "note": "The promise also covers a further 1.5% of GDP for defence-related spending, which NATO’s table doesn’t show yet."
+   },
+   "source": "Budget 2025, Chapter 4",
+   "sourceUrl": "https://budget.canada.ca/2025/report-rapport/chap4-en.html",
+   "proof": [
+    "canada will invest 3\\.5 per cent of gdp by 2035 in core military"
+   ]
+  },
+  {
+   "id": "carney-non-us-exports",
+   "title": "Double exports to countries other than the U.S.",
+   "wording": "doubling non-U.S. exports over a decade, generating $300 billion more in trade",
+   "how": "quote",
+   "made": "2025-11-04",
+   "deadline": "2035-12-31",
+   "category": "Trade",
+   "measure": {
+    "series": "nonUSExports",
+    "kind": "changePct",
+    "target": 100,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2025-11-04",
+    "note": "Goods and services, in dollars of the day, compared with 2024. The budget’s own chart starts from the same 2024 figure."
+   },
+   "source": "Budget 2025, Chapter 2",
+   "sourceUrl": "https://budget.canada.ca/2025/report-rapport/chap2-en.html",
+   "proof": [
+    "doubling non-u\\.s\\. exports over a decade",
+    "295,956"
+   ]
+  },
+  {
+   "id": "carney-public-service",
+   "title": "Public service down to about 330,000",
+   "wording": "the public service population is expected to reach roughly 330,000 by the end of 2028-29",
+   "how": "quote",
+   "made": "2025-11-04",
+   "deadline": "2029-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "publicService",
+    "kind": "level",
+    "target": 330000,
+    "unit": "people",
+    "direction": "atMost",
+    "start": "2025-11-04",
+    "note": "The budget says “roughly 330,000”; the check uses 330,000 or fewer."
+   },
+   "source": "Budget 2025, Chapter 5",
+   "sourceUrl": "https://budget.canada.ca/2025/report-rapport/chap5-en.html",
+   "proof": [
+    "expected to reach roughly 330,000 by the end of 2028.29"
+   ]
+  }
+ ]
+}

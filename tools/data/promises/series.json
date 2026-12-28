@@ -1,0 +1,109 @@
+{
+ "_about": "Official figures the promise checks need that don't come from a data table: tax rates, limits and counts, each with the page that states it. 'proof' is text that must be on that page (tools/build_promises.py checks). A point is [date, value]; for a rate, the date it took effect.",
+ "series": {
+  "fedLowestRate": {
+   "title": "Lowest federal income tax rate", "unit": "%", "freq": "irregular",
+   "source": "Department of Finance Canada", "url": "https://www.canada.ca/en/department-finance/news/2025/05/delivering-a-middle-class-tax-cut.html",
+   "notes": "The rate on the first slice of taxable income, from the date it took effect.",
+   "points": [
+    ["2007-01-01", 15, "https://www.canada.ca/en/news/archive/2007/11/government-canada-is-reducing-taxes-lowest-level-50-years.html", ["15 per cent from 15\\.5 per cent, retroactive to january 1, 2007"]],
+    ["2025-07-01", 14, "https://www.canada.ca/en/department-finance/news/2025/05/delivering-a-middle-class-tax-cut.html", ["from 15 per cent to 14 per cent, effective july 1, 2025"]]
+   ]
+  },
+  "fedSecondRate": {
+   "title": "Second federal income tax rate", "unit": "%", "freq": "irregular",
+   "source": "Department of Finance Canada", "url": "https://www.canada.ca/en/department-finance/news/2015/12/government-of-canada-announces-tax-cut-to-strengthen-the-middle-class.html",
+   "notes": "The rate on the second slice of taxable income, from the date it took effect. It was 22% before 2016.",
+   "points": [
+    ["2015-01-01", 22, "https://liberal.ca/wp-content/uploads/sites/292/2020/09/New-plan-for-a-strong-middle-class.pdf", ["to 20\\.5 percent from 22 percent"]],
+    ["2016-01-01", 20.5, "https://www.canada.ca/en/department-finance/news/2015/12/government-of-canada-announces-tax-cut-to-strengthen-the-middle-class.html", ["20\\.5 per cent"]]
+   ]
+  },
+  "gstRate": {
+   "title": "GST rate", "unit": "%", "freq": "irregular",
+   "source": "Canada Revenue Agency and Department of Finance Canada", "url": "https://www.canada.ca/en/news/archive/2007/11/government-canada-is-reducing-taxes-lowest-level-50-years.html",
+   "notes": "The federal goods and services tax, from the date each rate took effect. It was 7% before July 2006.",
+   "points": [
+    ["2005-01-01", 7, "https://www.canada.ca/en/news/archive/2006/04/prime-minister-backs-speech-throne.html", ["cut the gst immediately from 7% to 6%"]],
+    ["2006-07-01", 6, "https://bac-lac.wayback.archive-it.org/web/20131001221852/http://www.cra-arc.gc.ca/gncy/bdgt/2006/gstrtq-eng.html", ["july 1, 2006 - reduction in the rate of the gst/hst"]],
+    ["2008-01-01", 5, "https://www.canada.ca/en/news/archive/2007/11/government-canada-is-reducing-taxes-lowest-level-50-years.html", ["5 per cent, effective january 1, 2008"]]
+   ]
+  },
+  "corporateRate": {
+   "title": "Federal corporate tax rate", "unit": "%", "freq": "irregular",
+   "source": "Department of Finance Canada, Budget 2008", "url": "https://www.budget.canada.ca/2008/plan/chap3b-eng.html",
+   "notes": "The general rate, each 1 January. 2007 includes a 1.12% surtax that ended in 2008. The later steps are the ones set in law in 2007; the Department of Finance lists the 2012 rate as 15%.",
+   "points": [
+    ["2007-01-01", 22.12, "https://www.budget.canada.ca/2008/plan/chap3b-eng.html", ["22\\.12 1 \\| 19\\.5 \\| 19\\.0 \\| 18\\.0 \\| 16\\.5 \\| 15\\.0"]],
+    ["2008-01-01", 19.5], ["2009-01-01", 19], ["2010-01-01", 18], ["2011-01-01", 16.5], ["2012-01-01", 15]
+   ]
+  },
+  "tfsaLimit": {
+   "title": "Yearly TFSA limit", "unit": "$", "freq": "irregular",
+   "source": "Department of Finance Canada, Budget 2015", "url": "https://www.budget.canada.ca/2015/docs/plan/ch4-1-eng.html",
+   "notes": "How much an adult can add to a Tax-Free Savings Account each year.",
+   "points": [
+    ["2009-01-01", 5000, "https://www.budget.canada.ca/2008/plan/ann4a-eng.html", ["individuals 18 years of age and older will acquire \\$5,000"]],
+    ["2013-01-01", 5500, "https://www.budget.canada.ca/2015/docs/plan/ch4-1-eng.html", ["increased to \\$5,500"]],
+    ["2015-01-01", 10000, "https://www.budget.canada.ca/2015/docs/plan/ch4-1-eng.html", ["annual contribution limit to \\$10,000, effective for the 2015"]]
+   ]
+  },
+  "syrianRefugees": {
+   "title": "Syrian refugees admitted", "unit": "people", "freq": "once",
+   "source": "Immigration, Refugees and Citizenship Canada, evaluation of the Syrian Refugee Initiative", "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/reports-statistics/evaluations/rapid-impact-evaluation-syrian-refugee-initiative.html",
+   "notes": "People admitted between 4 November 2015 and 1 March 2016. The department announced the 25,000 mark on 29 February 2016.",
+   "points": [
+    ["2015-11-04", 0, "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/reports-statistics/evaluations/rapid-impact-evaluation-syrian-refugee-initiative.html", ["between november 4, 2015 and march 1, 2016"]],
+    ["2016-02-29", 26172, "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/reports-statistics/evaluations/rapid-impact-evaluation-syrian-refugee-initiative.html", ["official number of syrian refugees considered part of this initiative is 26,172"]]
+   ],
+   "also": [["https://www.canada.ca/en/immigration-refugees-citizenship/news/2016/02/canada-welcomes-25-000-syrian-refugees.html", ["february 29, 2016", "more than 25,000 syrian refugees"]]]
+  },
+  "abLowestRate": {
+   "title": "Lowest Alberta income tax rate", "unit": "%", "freq": "irregular",
+   "source": "Government of Alberta, personal income tax", "url": "https://www.alberta.ca/personal-income-tax",
+   "notes": "The rate on the first $60,000 of income in 2025 ($61,200 in 2026). Before that, 10% applied from the first taxable dollar.",
+   "points": [
+    ["2023-01-01", 10, "https://policyoptions.irpp.org/2023/05/ucp-income-tax-bracket/", ["the first \\$142,292 in reported taxable income is taxed by the province at a rate of 10 per cent"]],
+    ["2025-01-01", 8, "https://www.alberta.ca/personal-income-tax", ["effective january 1, 2025, we introduced a new personal income tax bracket of 8% on the first \\$60,000 of income"]]
+   ]
+  },
+  "nsHST": {
+   "title": "Nova Scotia HST rate", "unit": "%", "freq": "irregular",
+   "source": "Government of Nova Scotia", "url": "https://news.novascotia.ca/en/2025/03/31/province-lowers-hst-raises-income-thresholds-nova-scotians",
+   "notes": "Federal and provincial parts together.",
+   "points": [
+    ["2010-07-01", 15, "https://news.novascotia.ca/en/2010/04/06/budget-bulletin-tax-changes-nova-scotia", ["effective july 1, 2010, the harmonized sales tax \\(hst\\) rate in nova scotia will be restored to 15 per cent"]],
+    ["2025-04-01", 14, "https://news.novascotia.ca/en/2025/03/31/province-lowers-hst-raises-income-thresholds-nova-scotians", ["lowering the overall tax rate to 14 per cent"]]
+   ]
+  },
+  "nlBasicAmount": {
+   "title": "Newfoundland and Labrador basic personal amount", "unit": "$", "freq": "irregular",
+   "source": "Newfoundland and Labrador Budget 2026", "url": "https://www.gov.nl.ca/budget/2026/what-you-need-to-know/a-plan-for-lower-taxes/",
+   "notes": "Income a person can earn before provincial income tax starts.",
+   "points": [
+    ["2025-01-01", 11067, "https://www.cbc.ca/lite/story/1.7637265", ["from \\$11,067 to \\$15,000"]],
+    ["2026-01-01", 15000, "https://www.gov.nl.ca/budget/2026/what-you-need-to-know/a-plan-for-lower-taxes/", ["increasing the basic personal amount exempt from income tax to \\$15,000"]]
+   ]
+  },
+  "bcBasicAmount": {
+   "title": "B.C. basic personal amount", "unit": "$", "freq": "Y",
+   "source": "Government of British Columbia, basic personal income tax credits", "url": "https://www2.gov.bc.ca/gov/content/taxes/income-taxes/personal/credits/basic",
+   "notes": "Income a person can earn before provincial income tax starts, for each tax year.",
+   "points": [
+    ["2025-01-01", 12932, "https://www2.gov.bc.ca/gov/content/taxes/income-taxes/personal/credits/basic", ["basic personal amount \\| \\$13,216 \\| \\$12,932"]],
+    ["2026-01-01", 13216, "https://www2.gov.bc.ca/gov/content/taxes/income-taxes/personal/credits/basic", ["basic personal amount \\| \\$13,216 \\| \\$12,932"]]
+   ]
+  },
+  "heritageFund": {
+   "title": "Value of the Alberta Heritage Fund", "unit": "$B", "freq": "FY",
+   "source": "Government of Alberta, Heritage Savings Trust Fund", "url": "https://www.alberta.ca/heritage-savings-trust-fund",
+   "notes": "Fair value of net assets each 31 March. 2023 and 2025 are worked out from the next year's figure and the change the fund reported.",
+   "points": [
+    ["2023-03-31", 21.2, "https://docs.assembly.ab.ca/LADDAR_files/docs/committees/hs/legislature_31/session_1/20240624_1300_01_hs.pdf", ["increased by \\$1\\.7 billion year over year to \\$22\\.9 billion"]],
+    ["2024-03-31", 22.9, "https://docs.assembly.ab.ca/LADDAR_files/docs/committees/hs/legislature_31/session_1/20240624_1300_01_hs.pdf", ["increased by \\$1\\.7 billion year over year to \\$22\\.9 billion"]],
+    ["2025-03-31", 27.1, "https://www.alberta.ca/heritage-savings-trust-fund", ["net assets was \\$32\\.0 billion, marking a \\$4\\.9 billion increase from the previous year"]],
+    ["2026-03-31", 32.0, "https://www.alberta.ca/heritage-savings-trust-fund", ["as of march 31, 2026, the fair value of heritage fund net assets was \\$32\\.0 billion"]]
+   ]
+  }
+ }
+}

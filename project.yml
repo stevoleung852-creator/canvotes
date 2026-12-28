@@ -1,0 +1,71 @@
+name: CanVotes
+options:
+  bundleIdPrefix: ca.canvotes
+  deploymentTarget:
+    iOS: "18.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "1.0"
+    DEVELOPMENT_TEAM: CVVQ7AH93X
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  CanVotes:
+    type: application
+    platform: iOS
+    sources:
+      - path: CanVotes
+        excludes:
+          - "Resources/Data/**"
+      # Folder reference: every JSON in Data/ is bundled, including files added by later data refreshes.
+      - path: CanVotes/Resources/Data
+        type: folder
+        buildPhase: resources
+    info:
+      path: CanVotes/Info.plist
+      properties:
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        # Data site for live counts and voting records. Empty = bundled data only.
+        VoteMapDataURL: $(DATA_BASE_URL)
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+        # Launch screen: the app icon on the icon's background colour (Assets.xcassets), matched by SplashView.
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+          UIImageName: LaunchLogo
+    settings:
+      configs:
+        # The public data site (tools/update_site.sh publishes to it). To test a local copy, serve site/ on :8765 and set Debug to "http://localhost:8765/v1/".
+        Debug:
+          DATA_BASE_URL: "https://stevoleung852-creator.github.io/canvotes/v1/"
+        Release:
+          DATA_BASE_URL: "https://stevoleung852-creator.github.io/canvotes/v1/"
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.stephenleung.canvotes
+        PRODUCT_NAME: CanVotes
+        GENERATE_INFOPLIST_FILE: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
+        INFOPLIST_KEY_LSApplicationCategoryType: "public.app-category.news"
+        INFOPLIST_KEY_CFBundleDisplayName: CanVotes
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        CODE_SIGN_STYLE: Automatic
+    scheme:
+      testTargets: [CanVotesTests]
+  CanVotesTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: Tests
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.stephenleung.canvotes.tests
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/CanVotes.app/CanVotes"
+    dependencies:
+      - target: CanVotes

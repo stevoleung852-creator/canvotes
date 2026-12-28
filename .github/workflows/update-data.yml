@@ -1,0 +1,112 @@
+# Keeps the CanVotes data site up to date: https://stevoleung852-creator.github.io/canvotes/v1/
+#  - every day: tools/refresh.sh downloads new votes, members, cyber alerts, economy figures and sitting days, commits
+#    what changed and publishes it
+#  - on every push of data: publishes it straight away, without downloading anything
+#  - by hand, from the Actions page
+# A source that fails its checks keeps its previous file. The rest are still published, and the run is then marked as
+# failed, so GitHub emails the owner.
+# The app reads election-night counts from Elections Canada itself, so nothing here needs to run more often.
+name: Update data
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "CanVotes/Resources/Data/**"
+      - "tools/publish.py"
+      - "tools/data/first_version_files.json"
+      - "web/data-readme.md"
+      - ".github/workflows/update-data.yml"
+  schedule:
+    - cron: "23 10 * * *"   # 5:23 or 6:23 am in Ottawa, after the evening's votes are posted
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  build:
+    # Reading Alberta's and New Brunswick's PDFs needs a Mac; publishing alone doesn't.
+    runs-on: ${{ github.event_name == 'push' && 'ubuntu-latest' || 'macos-latest' }}
+    timeout-minutes: 240   # about 15 minutes; the first run downloads every vote, at the pace the sites ask for
+    outputs:
+      refresh: ${{ steps.refresh.outcome }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      # Votes already read, so each run only downloads new ones.
+      - uses: actions/cache/restore@v4
+        if: github.event_name != 'push'
+        with:
+          path: |
+            data-raw/commons
+            data-raw/senate
+            data-raw/provvotes
+          key: votes-${{ github.run_id }}
+          restore-keys: votes-
+
+      - name: Download new data
+        id: refresh
+        if: github.event_name != 'push'
+        continue-on-error: true   # the last job reports it, once the rest is published
+        run: tools/refresh.sh
+
+      - uses: actions/cache/save@v4
+        if: github.event_name != 'push' && !cancelled()
+        with:
+          path: |
+            data-raw/commons
+            data-raw/senate
+            data-raw/provvotes
+          key: votes-${{ github.run_id }}
+
+      - name: Save what changed
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add CanVotes/Resources/Data
+          git diff --cached --quiet || (git commit -m "Refresh data" && git pull --rebase && git push)
+
+      - name: Build the site
+        run: |
+          # Start from the published manifest, so its date only moves when a file does.
+          mkdir -p site/v1
+          curl -fsS -m 30 https://stevoleung852-creator.github.io/canvotes/v1/manifest.json -o site/v1/manifest.json || rm -rf site
+          python3 -I tools/publish.py
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  report:
+    needs: [build, deploy]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say if a source kept its old data
+        run: |
+          if [ "${{ needs.build.outputs.refresh }}" = "failure" ]; then
+            echo "::error::Some sources kept their old data. See the end of the 'Download new data' step."
+            exit 1
+          fi

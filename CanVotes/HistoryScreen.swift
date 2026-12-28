@@ -1,0 +1,250 @@
+import SwiftUI
+import Charts
+
+struct HistoryScreen: View {
+    var embedded = false
+    @Environment(DataStore.self) private var store
+    @Environment(AppState.self) private var app
+
+    private struct Point: Identifiable {
+        let year: Int, party: Party, value: Double
+        var id: String { "\(year)\(party.rawValue)" }
+    }
+
+    private enum ChartKind: String, CaseIterable, Identifiable {
+        case seats = "Seats won", votes = "Vote share"
+        var id: String { rawValue }
+    }
+    @State private var chart: ChartKind = .seats
+    @State private var expanded: Set<String> = []
+    @State private var selectedYear: String?
+
+    /// Marker line plus a card listing every party's figure for the selected election.
+    @ChartContentBuilder
+    private func readout(_ pts: [Point], isPercent: Bool) -> some ChartContent {
+        if let y = selectedYear {
+            let rows = pts.filter { String($0.year) == y && $0.value > 0 }.sorted { $0.value > $1.value }
+            RuleMark(x: .value("Year", y))
+                .foregroundStyle(isPercent ? Color.secondary : Color.clear)
+                .lineStyle(StrokeStyle(lineWidth: 1, dash: [3, 3]))
+                .annotation(position: .topTrailing, spacing: 6,
+                            overflowResolution: .init(x: .fit(to: .chart), y: .fit(to: .chart))) {
+                    ChartReadout {
+                        Text("\(y) election").fontWeight(.semibold)
+                        ForEach(rows) { r in
+                            ReadoutRow(color: r.party.color, label: r.party.shortName,
+                                       value: isPercent ? String(format: "%.1f%%", r.value) : "\(Int(r.value))")
+                        }
+                    }
+                }
+        }
+    }
+
+    var body: some View {
+        let elections = store.elections(for: app.jurisdiction).compactMap { store.election($0.id) }
+        let parties = partyOrder(elections)
+
+        StackRoot(embedded: embedded) {
+            List {
+                if app.jurisdiction.hasNoParties {
+                    Section {
+                        Text("Candidates here run without parties, so there are no party seats or vote shares to compare. Open a riding in Results to see who has held it.")
+                            .font(.subheadline).foregroundStyle(.secondary)
+                    }
+                } else {
+                    Section {
+                        Picker("Chart", selection: $chart) {
+                            ForEach(ChartKind.allCases) { Text($0.rawValue).tag($0) }
+                        }
+                        .pickerStyle(.segmented)
+
+                        VStack(alignment: .leading, spacing: 10) {
+                        Group {
+                            if chart == .seats {
+                                let pts = points(elections, parties) { $0.seats }
+                                Chart {
+                                    ForEach(pts) { pt in
+                                        BarMark(x: .value("Year", String(pt.year)), y: .value("Seats", pt.value))
+                                            .foregroundStyle(by: .value("Party", pt.party.name))
+                                            .opacity(selectedYear == nil || selectedYear == String(pt.year) ? 1 : 0.4)
+                                    }
+                                    readout(pts, isPercent: false)
+                                }
+                            } else {
+                                let pts = points(elections, parties) { $0.pct }
+                                Chart {
+                                    ForEach(pts) { pt in
+                                        LineMark(x: .value("Year", String(pt.year)), y: .value("Vote %", pt.value))
+                                            .foregroundStyle(by: .value("Party", pt.party.name))
+                                            .symbol(by: .value("Party", pt.party.name))
+                                    }
+                                    readout(pts, isPercent: true)
+                                }
+                                .chartYAxisLabel("Share of the vote %")
+                            }
+                        }
+                        .chartTextSize()
+                        .pressAndHoldSelection($selectedYear)
+                        .chartForegroundStyleScale(domain: parties.map(\.name), range: parties.map(\.color))
+                        .chartLegend(.hidden)
+                        .frame(height: 240)
+                        .padding(.top, 4)
+
+                        PartyLegend(parties: parties)
+                        PressHint()
+                        }
+                    }
+                }
+
+                LeadersSection(jurisdiction: app.jurisdiction, leaders: store.leaders(of: app.jurisdiction))
+
+                if !app.jurisdiction.hasNoParties {
+                    Section {
+                        ForEach(Array(zip(elections.dropFirst(), elections)).reversed(), id: \.0.id) { now, before in
+                            let changes = changedSeats(now: now, before: before)
+                            DisclosureGroup(isExpanded: binding(now.id)) {
+                                if changes.isEmpty {
+                                    Text("No seats changed party.").font(.subheadline).foregroundStyle(.secondary)
+                                }
+                                ForEach(changes, id: \.0.id) { seat, from in
+                                    NavigationLink {
+                                        SeatDetailView(seat: seat, election: now)
+                                    } label: {
+                                        HStack {
+                                            Text(seat.name).font(.subheadline)
+                                            Spacer()
+                                            Circle().fill(from.color).frame(width: 10, height: 10)
+                                            Image(systemName: "arrow.right").font(.caption2).foregroundStyle(.secondary)
+                                            Circle().fill(seat.winner?.party.color ?? .gray).frame(width: 10, height: 10)
+                                            Text(seat.winner?.party.name ?? "").font(.caption).foregroundStyle(.secondary)
+                                                .frame(width: 80, alignment: .leading)
+                                        }
+                                    }
+                                }
+                            } label: {
+                                ElectionChangeRow(year: now.year, provisional: now.isProvisional,
+                                                  count: changes.count, net: netChange(changes))
+                            }
+                        }
+                    } header: {
+                        Text("Seats that changed hands")
+                    } footer: {
+                        Text("Tap an election to see which ridings changed party. A riding is compared with the one of the same name at the election before, so ridings created or renamed when the map was redrawn\(redrawnYears(elections)) aren't listed.")
+                    }
+                    .id(app.jurisdiction)
+                }
+            }
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .topBarLeading) { JurisdictionMenu() }
+            }
+        }
+    }
+
+    /// " (2015 and 2025)": the elections held on a different map from the one before; empty if there were none.
+    private func redrawnYears(_ elections: [Election]) -> String {
+        let years = zip(elections.dropFirst(), elections).filter { $0.boundarySet != $1.boundarySet }.map { String($0.0.year) }
+        return years.isEmpty ? "" : " (\(years.formatted(.list(type: .and).locale(Locale(identifier: "en_CA")))))"
+    }
+
+    private func binding(_ id: String) -> Binding<Bool> {
+        Binding(get: { expanded.contains(id) },
+                set: { if $0 { expanded.insert(id) } else { expanded.remove(id) } })
+    }
+
+    /// Net seats gained/lost per party from the seats that changed hands, biggest movers first.
+    private func netChange(_ changes: [(Seat, Party)]) -> [(Party, Int)] {
+        var net: [Party: Int] = [:]
+        for (seat, from) in changes {
+            net[mapParty(from), default: 0] -= 1
+            if let w = seat.winner?.party { net[mapParty(w), default: 0] += 1 }
+        }
+        return net.filter { $0.value != 0 }.sorted { abs($0.value) > abs($1.value) }.map { ($0.key, $0.value) }
+    }
+
+    private func mapParty(_ p: Party) -> Party { p }
+
+    private func partyOrder(_ elections: [Election]) -> [Party] {
+        var totals: [Party: Double] = [:]
+        for e in elections { for t in e.summary { totals[mapParty(t.party), default: 0] += t.pct } }
+        return totals.filter { $0.value >= 3 }.sorted { $0.value > $1.value }.map(\.key)
+    }
+
+    private func points(_ elections: [Election], _ parties: [Party], _ metric: (PartyTotal) -> Double) -> [Point] {
+        elections.flatMap { e in
+            var agg: [Party: Double] = [:]
+            for t in e.summary { agg[mapParty(t.party), default: 0] += metric(t) }
+            return parties.map { Point(year: e.year, party: $0, value: agg[$0] ?? 0) }
+        }
+    }
+
+    private func points(_ elections: [Election], _ parties: [Party], _ metric: (PartyTotal) -> Int) -> [Point] {
+        points(elections, parties) { Double(metric($0)) }
+    }
+
+    private func changedSeats(now: Election, before: Election) -> [(Seat, Party)] {
+        let prev = Dictionary(before.seats.map { ($0.key, $0) }, uniquingKeysWith: { a, _ in a })
+        return now.seats.compactMap { s in
+            guard let w = s.winner?.party, let old = prev[s.key]?.winner?.party, mapParty(old) != mapParty(w) else { return nil }
+            return (s, old)
+        }
+    }
+}
+
+/// "2025 · 20 seats" with the net gains/losses underneath.
+private struct ElectionChangeRow: View {
+    let year: Int
+    let provisional: Bool
+    let count: Int
+    let net: [(Party, Int)]
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 3) {
+            HStack(spacing: 6) {
+                Text(String(year)).font(.subheadline.weight(.semibold).monospacedDigit())
+                if provisional {
+                    Text("COUNTING").font(.caption2.weight(.heavy))
+                        .padding(.horizontal, 4).padding(.vertical, 1)
+                        .background(.orange, in: .capsule).foregroundStyle(.white)
+                }
+                Spacer()
+                Text("\(count) \(count == 1 ? "seat" : "seats") changed")
+                    .font(.caption).foregroundStyle(.secondary)
+            }
+            if !net.isEmpty {
+                HStack(spacing: 10) {
+                    ForEach(net.prefix(3), id: \.0) { party, n in
+                        HStack(spacing: 3) {
+                            Circle().fill(party.color).frame(width: 7, height: 7)
+                            Text("\(party.shortName) \(n > 0 ? "+" : "−")\(abs(n))")
+                                .foregroundStyle(n > 0 ? .green : .red)
+                        }
+                    }
+                }
+                .font(.caption2.weight(.medium).monospacedDigit())
+                .lineLimit(1)
+            }
+        }
+        .accessibilityElement(children: .combine)
+    }
+}
+
+/// Chart legend that wraps onto as many lines as needed (the built-in one clips long names).
+struct PartyLegend: View {
+    let parties: [Party]
+    @ScaledMetric(relativeTo: .caption) private var width = 96.0
+    var body: some View {
+        LazyVGrid(columns: [GridItem(.adaptive(minimum: width), spacing: 6, alignment: .leading)],
+                  alignment: .leading, spacing: 6) {
+            ForEach(parties) { p in
+                HStack(spacing: 5) {
+                    Circle().fill(p.color).frame(width: 8, height: 8)
+                    Text(p.name).font(.caption).foregroundStyle(.secondary)
+                        .lineLimit(1).minimumScaleFactor(0.8)
+                }
+            }
+        }
+        .padding(.bottom, 4)
+        .accessibilityElement(children: .combine)
+    }
+}

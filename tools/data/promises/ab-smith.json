@@ -1,0 +1,57 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "ab-smith",
+ "place": "ab",
+ "government": "Smith",
+ "party": "UCP",
+ "from": "2022-10-11",
+ "to": null,
+ "promises": [
+  {
+   "id": "ab-smith-8pct",
+   "title": "Create an 8% tax rate on income under $60,000",
+   "wording": "A re-elected UCP government will create a new 8% bracket on income under $60,000.",
+   "how": "quote",
+   "made": "2023-05-01",
+   "election": 2023,
+   "category": "Tax",
+   "measure": {
+    "series": "abLowestRate",
+    "kind": "level",
+    "target": 8,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2023-05-01",
+    "note": "The lowest rate was 10% before. The promise set no date."
+   },
+   "source": "United Conservative Party, Tax Cuts for all Albertans",
+   "sourceUrl": "https://unitedconservative.ca/annoucement/tax-cuts-for-all-albertans/",
+   "proof": [
+    "a re-elected ucp government will create a new 8% bracket on income under \\$60,000"
+   ]
+  },
+  {
+   "id": "ab-smith-heritage",
+   "title": "Grow the Heritage Fund to $250 billion by 2050",
+   "wording": "a Heritage Fund of between $250 and $400 Billion dollars by the year 2050",
+   "how": "quote",
+   "made": "2024-02-21",
+   "deadline": "2050-12-31",
+   "category": "Budget",
+   "measure": {
+    "series": "heritageFund",
+    "kind": "level",
+    "target": 250,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2024-02-21",
+    "note": "Uses the lower end of the range. A fund that reinvests its earnings grows slowly at first and faster later, so it can sit behind the straight line used here and still reach the target."
+   },
+   "source": "Premier’s address to the province, 21 February 2024",
+   "sourceUrl": "https://www.alberta.ca/article-premiers-address-to-the-province-2024",
+   "proof": [
+    "a heritage fund of between \\$250 and \\$400 billion dollars by the year 2050"
+   ]
+  }
+ ]
+}

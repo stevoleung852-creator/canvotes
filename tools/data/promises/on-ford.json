@@ -1,0 +1,90 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "on-ford",
+ "place": "on",
+ "government": "Ford",
+ "party": "PC",
+ "from": "2018-06-29",
+ "to": null,
+ "promises": [
+  {
+   "id": "on-ford-homes",
+   "title": "Get 1.5 million homes built by 2031",
+   "wording": "bold and transformative action to get 1.5 million homes built over the next 10 years",
+   "how": "quote",
+   "made": "2022-10-25",
+   "deadline": "2031-12-31",
+   "category": "Housing",
+   "measure": {
+    "series": "homesStartedON",
+    "kind": "cumulative",
+    "target": 1500000,
+    "base": 0,
+    "unit": "homes",
+    "direction": "atLeast",
+    "start": "2022-10-25",
+    "note": "Counts homes started since the promise; Statistics Canada has no figures for finished homes after 2022. The province keeps its own count, which can differ."
+   },
+   "source": "Environmental Registry of Ontario, 2031 Municipal Housing Targets",
+   "sourceUrl": "https://ero.ontario.ca/notice/019-6171",
+   "proof": [
+    "1\\.5 million homes built over the next 10 years",
+    "2031 municipal housing targets",
+    "october 25, 2022"
+   ]
+  },
+  {
+   "id": "on-ford-balance-2023",
+   "title": "Balance the budget by 2023–24",
+   "wording": "we will achieve a balanced budget by 2023–24, while protecting what matters most",
+   "how": "quote",
+   "made": "2019-04-11",
+   "deadline": "2024-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceON",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2019-04-11"
+   },
+   "source": "Ontario Budget 2019, Foreword",
+   "sourceUrl": "https://budget.ontario.ca/2019/foreword.html",
+   "proof": [
+    "we will achieve a balanced budget by 2023.24, while protecting what matters most"
+   ]
+  },
+  {
+   "id": "on-ford-balance-2027",
+   "title": "Balance the budget by 2027–28",
+   "wording": "Ontario retains a path to balance by 2027–28",
+   "how": "quote",
+   "made": "2025-05-15",
+   "deadline": "2028-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceON",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2025-05-15",
+    "note": "The 2026 budget moved the date back a year, to a surplus in 2028–29. The check keeps the date in the 2025 promise."
+   },
+   "source": "Ontario Budget 2025, Chapter 3",
+   "sourceUrl": "https://budget.ontario.ca/2025/chapter-3.html",
+   "proof": [
+    "ontario retains a path to balance by 2027.28"
+   ],
+   "also": [
+    [
+     "https://budget.ontario.ca/2026/chapter-3.html",
+     [
+      "\\$6\\.1 billion in 2027.28 before planning for a surplus of \\$0\\.6 billion in 2028.29"
+     ]
+    ]
+   ]
+  }
+ ]
+}

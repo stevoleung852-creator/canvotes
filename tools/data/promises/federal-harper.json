@@ -1,0 +1,210 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "federal-harper",
+ "place": "federal",
+ "government": "Harper",
+ "party": "CON",
+ "from": "2006-02-06",
+ "to": "2015-11-04",
+ "promises": [
+  {
+   "id": "harper-gst-5",
+   "title": "Cut the GST from 7% to 5%",
+   "wording": "Reduce the GST from 7% to 6% to 5%",
+   "how": "quote",
+   "made": "2006-01-13",
+   "election": 2006,
+   "deadline": "2011-03-31",
+   "category": "Tax",
+   "measure": {
+    "series": "gstRate",
+    "kind": "level",
+    "target": 5,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2006-01-13",
+    "note": "The deadline is the end of 2010–11, the last year of the platform’s five-year costing."
+   },
+   "source": "Conservative Party fiscal plan, 13 January 2006 (Library and Archives Canada copy)",
+   "sourceUrl": "https://bac-lac.wayback.archive-it.org/web/20060127161451/http://www.conservative.ca/media/20060113-FiscalPlan.pdf",
+   "proof": [
+    "reduce the gst from 7% to 6% to 5%",
+    "2006-07 to 2010-11"
+   ]
+  },
+  {
+   "id": "harper-debt-25",
+   "title": "Federal debt down to 25% of GDP by 2012–13",
+   "wording": "Canada is on target to reach the objective of a 25 per cent debt-to-GDP ratio by 2012–13.",
+   "how": "quote",
+   "made": "2007-03-19",
+   "deadline": "2013-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "debtRatio2015",
+    "kind": "level",
+    "target": 25,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2007-03-19"
+   },
+   "source": "Budget 2007, Chapter 1",
+   "sourceUrl": "https://www.budget.canada.ca/2007/plan/bpc1-eng.html",
+   "proof": [
+    "on target to reach the objective of a 25 per cent debt-to-gdp ratio by 2012.13"
+   ]
+  },
+  {
+   "id": "harper-debt-paydown",
+   "title": "Pay down at least $3 billion of debt a year",
+   "wording": "annual debt reduction of at least $3 billion in 2007–08 and 2008–09",
+   "how": "quote",
+   "made": "2007-03-19",
+   "deadline": "2009-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "federalBalance",
+    "kind": "every",
+    "target": 3,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2007-03-31",
+    "note": "Debt falls when the budget is in surplus, so the check uses the surplus or deficit for each of the two years."
+   },
+   "source": "Budget 2007, Chapter 1",
+   "sourceUrl": "https://www.budget.canada.ca/2007/plan/bpc1-eng.html",
+   "proof": [
+    "annual debt reduction of at least \\$3 billion in 2007.08 and 2008.09"
+   ]
+  },
+  {
+   "id": "harper-corporate-15",
+   "title": "Cut the corporate tax rate to 15% by 2012",
+   "wording": "a long-term plan to reduce the federal corporate income tax rate to 15 per cent by 2012",
+   "how": "quote",
+   "made": "2007-10-30",
+   "deadline": "2012-12-31",
+   "category": "Tax",
+   "measure": {
+    "series": "corporateRate",
+    "kind": "level",
+    "target": 15,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2007-10-30",
+    "note": "First announced in the Economic Statement of 30 October 2007. The wording is from the Budget 2008 speech."
+   },
+   "source": "Budget 2008 speech",
+   "sourceUrl": "https://www.budget.canada.ca/2008/speech-discours/speech-discours-eng.html",
+   "proof": [
+    "last fall, we set out a long-term plan to reduce the federal corporate income tax rate to 15 per cent by 2012"
+   ],
+   "also": [
+    [
+     "https://www.canada.ca/en/news/archive/2007/11/government-canada-is-reducing-taxes-lowest-level-50-years.html",
+     [
+      "october 30, 2007 economic statement",
+      "general corporate income tax rate to 15 per cent by 2012"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "harper-deficit-2014",
+   "title": "Eliminate the deficit by 2014–15",
+   "wording": "eliminate the deficit by 2014-15, by controlling spending and cutting waste",
+   "how": "quote",
+   "made": "2011-04-08",
+   "election": 2011,
+   "deadline": "2015-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "federalBalance",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2011-04-08",
+    "note": "Uses the result published at the time, a surplus of $1.9 billion. A 2018 change in how pension costs are counted later restated 2014–15 to a deficit of about $0.6 billion."
+   },
+   "source": "Conservative platform 2011, Here for Canada",
+   "sourceUrl": "https://www.gerryritz.ca/media/ConservativePlatform2011_ENs.pdf",
+   "proof": [
+    "holplqdwhwkhghàflw by 2014-15, by controlling spending and cutting waste"
+   ],
+   "also": [
+    [
+     "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables/2026/part-1.html",
+     [
+      "2014-15 \\|[^\\n]{0,90}-5\\d\\d \\|",
+      "change in its methodology for the determination of the discount rate"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "harper-tfsa-double",
+   "title": "Double the TFSA limit to $10,000 a year",
+   "wording": "doubling the amount Canadians can save each year, to $10,000",
+   "how": "quote",
+   "made": "2011-04-08",
+   "election": 2011,
+   "category": "Tax",
+   "measure": {
+    "series": "tfsaLimit",
+    "kind": "level",
+    "target": 10000,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2011-04-08",
+    "note": "The platform set no date: it was to happen once the budget was balanced. The next government cut the limit back to $5,500 from 2016."
+   },
+   "source": "Conservative platform 2011, Here for Canada",
+   "sourceUrl": "https://www.gerryritz.ca/media/ConservativePlatform2011_ENs.pdf",
+   "proof": [
+    "doubling the amount canadians can save each year, to \\$10,000"
+   ]
+  },
+  {
+   "id": "harper-emissions-2020",
+   "title": "Cut emissions 17% below 2005 by 2020",
+   "wording": "Canada committed to reducing its emissions by 17% from 2005 levels by 2020",
+   "how": "quote",
+   "made": "2010-01-30",
+   "deadline": "2020-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "emissionsCA",
+    "kind": "level",
+    "targetOf": {
+     "series": "emissionsCA",
+     "date": "2005-12-31",
+     "times": 0.83
+    },
+    "baseOf": {
+     "series": "emissionsCA",
+     "date": "2005-12-31"
+    },
+    "unit": "Mt",
+    "direction": "atMost",
+    "start": "2010-01-30",
+    "note": "Emissions in 2020, after this government left, were lower because of the pandemic. Forests and land use aren’t counted in this total."
+   },
+   "source": "Canada’s Emissions Trends 2014, Executive Summary",
+   "sourceUrl": "https://www.canada.ca/en/environment-climate-change/services/climate-change/publications/emission-trends-2014/executive-summary.html",
+   "proof": [
+    "under the copenhagen accord, canada committed to reducing its emissions by 17% from 2005 levels by 2020"
+   ],
+   "also": [
+    [
+     "https://www.sbs.com.au/news/article/canada-matches-us-carbon-emissions-target/2u0nilm9p",
+     [
+      "published 1 february 2010",
+      "submitted to the united nations on saturday",
+      "17 per cent below 2005 levels"
+     ]
+    ]
+   ]
+  }
+ ]
+}

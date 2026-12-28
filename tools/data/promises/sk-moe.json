@@ -1,0 +1,127 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "sk-moe",
+ "place": "sk",
+ "government": "Moe",
+ "party": "SKP",
+ "from": "2018-02-02",
+ "to": null,
+ "promises": [
+  {
+   "id": "sk-moe-population",
+   "title": "Grow to 1.4 million people by 2030",
+   "wording": "30 goals for 2030, including key targets of a population of 1.4 million people, 100,000 new jobs, increasing exports by 50 per cent",
+   "how": "quote",
+   "made": "2019-11-14",
+   "deadline": "2030-12-31",
+   "category": "Population",
+   "measure": {
+    "series": "populationSK",
+    "kind": "level",
+    "target": 1400000,
+    "unit": "people",
+    "direction": "atLeast",
+    "start": "2019-11-14"
+   },
+   "source": "Government of Saskatchewan, news release of 14 November 2019",
+   "sourceUrl": "https://www.saskatchewan.ca/government/news-and-media/2019/november/14/plan-for-growth",
+   "proof": [
+    "a population of 1\\.4 million people"
+   ]
+  },
+  {
+   "id": "sk-moe-jobs",
+   "title": "Add 100,000 jobs by 2030",
+   "wording": "30 goals for 2030, including key targets of a population of 1.4 million people, 100,000 new jobs, increasing exports by 50 per cent",
+   "how": "quote",
+   "made": "2019-11-14",
+   "deadline": "2030-12-31",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "employmentSK",
+    "kind": "change",
+    "target": 100000,
+    "unit": "jobs",
+    "direction": "atLeast",
+    "start": "2019-11-14",
+    "note": "Counts everyone with a job, compared with October 2019. Monthly figures for one province move around, so small changes may not mean much."
+   },
+   "source": "Government of Saskatchewan, news release of 14 November 2019",
+   "sourceUrl": "https://www.saskatchewan.ca/government/news-and-media/2019/november/14/plan-for-growth",
+   "proof": [
+    "100,000 new jobs"
+   ]
+  },
+  {
+   "id": "sk-moe-exports",
+   "title": "Raise exports by 50% by 2030",
+   "wording": "30 goals for 2030, including key targets of a population of 1.4 million people, 100,000 new jobs, increasing exports by 50 per cent",
+   "how": "quote",
+   "made": "2019-11-14",
+   "deadline": "2030-12-31",
+   "category": "Trade",
+   "measure": {
+    "series": "exportsSK",
+    "kind": "changePct",
+    "target": 50,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2019-11-14",
+    "note": "Goods sold to other countries, in dollars of the day, compared with 2018. Crop, potash and oil prices move this figure a lot."
+   },
+   "source": "Government of Saskatchewan, news release of 14 November 2019",
+   "sourceUrl": "https://www.saskatchewan.ca/government/news-and-media/2019/november/14/plan-for-growth",
+   "proof": [
+    "increasing exports by 50 per cent"
+   ]
+  },
+  {
+   "id": "sk-moe-balance-2024",
+   "title": "Balance the budget by 2024–25",
+   "wording": "The 2020 platform set a goal to balance the budget by 2024–25.",
+   "how": "summary",
+   "made": "2020-10-09",
+   "election": 2020,
+   "deadline": "2025-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceSK",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2020-10-09"
+   },
+   "source": "CBC News, 9 October 2020",
+   "sourceUrl": "https://www.cbc.ca/1.5757666",
+   "proof": [
+    "a goal to balance the budget by 2024-25",
+    "oct\\. 9, 2020"
+   ]
+  },
+  {
+   "id": "sk-moe-surplus-2027",
+   "title": "Return to a surplus in 2027–28",
+   "wording": "The 2024 platform projected deficits for three years, then a small surplus in 2027.",
+   "how": "summary",
+   "made": "2024-10-12",
+   "election": 2024,
+   "deadline": "2028-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceSK",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2024-10-12"
+   },
+   "source": "CBC News (The Canadian Press), 12 October 2024",
+   "sourceUrl": "https://amp.cbc.ca/lite/story/1.7351278",
+   "proof": [
+    "projects deficits in the first three years, followed by a small surplus in 2027",
+    "october 12, 2024"
+   ]
+  }
+ ]
+}

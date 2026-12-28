@@ -1,0 +1,18 @@
+{
+ "_note": "Corrections to Wikidata, each checked against government releases or news reports on 28 Dec 2026. 'fix' changes fields of a term found by name; 'add' appends terms Wikidata lacks (skipped once Wikidata has the same person from that month).",
+ "bc": {"fix": {"David Eby": {"end": "2026-11-20"},
+                "Lorne Doerkson": {"party": "CON", "partyName": "Conservative Party of British Columbia"}}},
+ "ab": {"fix": {"Jason Kenney": {"party": "UCP", "partyName": "United Conservative Party"},
+                "Danielle Smith": {"party": "UCP", "partyName": "United Conservative Party"}}},
+ "qc": {"fix": {"Christine Fréchette": {"party": "CAQ", "partyName": "Coalition Avenir Québec"}}},
+ "pe": {"fix": {"Bloyce Thompson": {"end": "2026-02-09"}},
+        "add": [{"name": "Rob Lantz", "party": "PC", "partyName": "Progressive Conservative Party of Prince Edward Island", "start": "2026-02-09"}]},
+ "nl": {"fix": {"John Hogan": {"end": "2025-10-29"}},
+        "add": [{"name": "Tony Wakeham", "party": "PC", "partyName": "Progressive Conservative Party of Newfoundland and Labrador", "start": "2025-10-29"}]},
+ "yt": {"fix": {"Ranj Pillai": {"end": "2025-06-27"},
+                "Mike Pemberton": {"party": "LIB", "partyName": "Yukon Liberal Party", "start": "2025-06-27", "end": "2025-11-22"}},
+        "add": [{"name": "Currie Dixon", "party": "YP", "partyName": "Yukon Party", "start": "2025-11-22"}]},
+ "nt": {"add": [{"name": "Floyd Roland", "party": "NON", "partyName": "Non-partisan", "start": "2007-10-17", "end": "2011-10-26"}]},
+ "nu": {"fix": {"P.J. Akeeagok": {"end": "2025-11-20"}},
+        "add": [{"name": "John Main", "party": "NON", "partyName": "Non-partisan", "start": "2025-11-20"}]}
+}

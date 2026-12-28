@@ -1,0 +1,42 @@
+# Build output
+build/
+site/
+xcuserdata/
+.DS_Store
+__pycache__/
+data-build/
+tools/node_modules/
+
+# API keys, if any are added later
+tools/.*_key
+.env
+
+# Public returns that name individual donors: never commit or bundle these
+data-raw/donations/
+
+# Copies of other sites' pages and files. The scripts download them again; see README.
+data-raw/*
+!data-raw/economy/
+data-raw/economy/*
+# ...except the one workbook that has to be saved by hand
+!data-raw/economy/frt-2026.xlsx
+
+# Maps whose terms don't clearly allow passing them on, so a fresh copy of this project doesn't have them
+CanVotes/Resources/Data/geo-bc1999.json
+CanVotes/Resources/Data/geo-mb*.json
+CanVotes/Resources/Data/geo-nb.json
+CanVotes/Resources/Data/geo-nl*.json
+CanVotes/Resources/Data/geo-ns*.json
+CanVotes/Resources/Data/geo-nt*.json
+CanVotes/Resources/Data/geo-nu*.json
+CanVotes/Resources/Data/geo-on*.json
+CanVotes/Resources/Data/geo-pe*.json
+CanVotes/Resources/Data/geo-sk*.json
+
+# Waiting until YouTube's terms have been checked
+CanVotes/Resources/Data/videos.json
+
+# Waiting for the contact email to be confirmed
+web/index.html
+web/privacy/
+web/support/
