@@ -49,6 +49,7 @@ def fetch(url, data=None, headers=None, opener=None):
                 return r.read()
         except urllib.error.HTTPError as e:
             if e.code in (401, 403, 404) or attempt == 2:
+                e.add_note(f"Error fetching {url}")
                 raise
         except OSError:
             if attempt == 2:

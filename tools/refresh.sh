@@ -9,8 +9,13 @@ cd "$(dirname "$0")/.."
 failed=()
 run() {
   echo "== $*"
-  python3 -I "$@" 2>&1 | tail -4
-  [[ ${PIPESTATUS[0]} == 0 ]] && return 0
+  local out
+  if out=$(python3 -I "$@" 2>&1); then
+    tail -3 <<< "$out"
+    return 0
+  fi
+  grep -E "KEPT|STOPPED|Error" <<< "$out" | head -20
+  tail -6 <<< "$out"
   failed+=("$1")
   return 1
 }

@@ -12,7 +12,8 @@
     python3 -I tools/build_sittings.py             # uses files already in data-raw/watch/cal
     python3 -I tools/build_sittings.py --refresh   # downloads every calendar again
 
-Writes CanVotes/Resources/Data/sittings.json. If a check fails nothing is written and the script exits with an error.
+Writes CanVotes/Resources/Data/sittings.json. A calendar that can't be read, or whose PDF has changed, keeps the days it had
+and the exit code is 1. If a check of the days themselves fails, nothing is written.
 """
 import datetime as dt
 import hashlib
@@ -124,14 +125,18 @@ def new_brunswick():
             "note": "The calendar lists only the next few sitting days."}
 
 
-def by_hand():
+def by_hand(kept):
     chambers = []
     for entry in json.loads(HAND.read_text())["chambers"]:
         for f in entry.pop("files", []):
-            now = hashlib.sha256(fetch(f["url"], f["file"])).hexdigest()
+            try:
+                now = hashlib.sha256(fetch(f["url"], f["file"])).hexdigest()
+            except OSError as e:      # the days that were read still stand; only the check is missing
+                kept.append(f"{entry['calendar']}: couldn't check {f['url']} ({e})")
+                continue
             if now != f["sha256"]:
-                raise ValueError(f"{entry['calendar']}: {f['url']} has changed since it was read. Read it again, "
-                                 f"then update the days and sha256 ({now}) in tools/sittings.json")
+                kept.append(f"{entry['calendar']}: {f['url']} has changed since it was read. Read it again, "
+                            f"then update the days and sha256 ({now}) in tools/sittings.json")
         if "rules" in entry:
             entry["days"] = by_rules(entry)
             del entry["rules"], entry["except"]
@@ -172,12 +177,24 @@ def check(chambers):
 
 
 def main():
-    chambers = [house(), british_columbia(), new_brunswick(), *by_hand()]
+    kept, chambers = [], []
+    before = {(c["place"], c["chamber"]): c for c in json.loads(OUT.read_text())["chambers"]} if OUT.exists() else {}
+    for read, place in ((house, ("federal", "house")), (british_columbia, ("bc", "assembly")), (new_brunswick, ("nb", "assembly"))):
+        try:
+            chambers.append(read())
+        except Exception as e:  # noqa: BLE001
+            if place not in before:
+                raise
+            chambers.append(before[place])
+            kept.append(f"{before[place]['calendar']}: {getattr(e, 'url', '')} {e}")
+    chambers += by_hand(kept)
     problems = check(chambers)
     if problems:
         sys.exit("Not written:\n  " + "\n  ".join(problems))
     OUT.write_text(json.dumps({"read": json.loads(HAND.read_text())["read"], "chambers": chambers}, ensure_ascii=False, separators=(",", ":")))
     print(f"{len(chambers)} chambers, {OUT.stat().st_size // 1024} KB")
+    if kept:
+        sys.exit("KEPT WHAT IT HAD FOR:\n  " + "\n  ".join(kept))
 
 
 if __name__ == "__main__":
