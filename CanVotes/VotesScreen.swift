@@ -9,6 +9,8 @@ struct VotesScreen: View {
     @AppStorage("votes.lawsOnly") private var lawsOnly = false
     @State private var showSenate = UserDefaults.standard.string(forKey: "debug.votesPage")?.hasPrefix("senate") ?? false
     @State var place: Jurisdiction = UserDefaults.standard.string(forKey: "debug.votesPlace").flatMap(Jurisdiction.init(rawValue:)) ?? .federal
+    /// Opened from one legislature's tile, so there's no menu of the others.
+    var isFixed = false
     /// The legislature before the province's latest election.
     @State private var before = UserDefaults.standard.bool(forKey: "debug.votesBefore")
 
@@ -39,14 +41,16 @@ struct VotesScreen: View {
                                            description: Text("The voting data couldn't be loaded."))
                 }
             }
-            .navigationTitle("Votes")
+            .navigationTitle(isFixed && place != .federal ? place.label : "Votes")
+            .onAppear(perform: pickPeriod)
             .navigationBarTitleDisplayMode(.inline)
-            .onChange(of: place) { _, p in
-                search = ""
-                // Straight after an election there may be nothing to show but the last legislature's votes.
-                before = p != .federal && store.votes(in: p)?.votes.isEmpty == true && store.votes(in: p, previous: true) != nil
-            }
+            .onChange(of: place) { search = ""; before = false; pickPeriod() }
         }
+    }
+
+    /// Straight after an election there may be nothing to show but the last legislature's votes.
+    private func pickPeriod() {
+        if place != .federal, store.votes(in: place)?.votes.isEmpty == true, store.votes(in: place, previous: true) != nil { before = true }
     }
 
     /// Which votes the list holds.
@@ -80,8 +84,13 @@ struct VotesScreen: View {
         let days = Dictionary(grouping: shown, by: \.date).sorted { $0.key > $1.key }
         let people = members(data)
         return List {
+            if search.isEmpty, isFixed, place != .federal, let seats = ParliamentSeats(place, store: store) {
+                Section {
+                    NavigationLink { CurrentParliamentScreen(embedded: true, jurisdiction: place) } label: { ParliamentSummaryRow(seats: seats) }
+                }
+            }
             Section {
-                if !store.votingProvinces.isEmpty {
+                if !isFixed, !store.votingProvinces.isEmpty {
                     Picker("Legislature", selection: $place) {
                         Text("Parliament of Canada").tag(Jurisdiction.federal)
                         ForEach(store.votingProvinces) { Text($0.label).tag($0) }

@@ -52,6 +52,7 @@
 		C5023B7CE6C0B62EC8774C0B /* VideoFeed.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D725A57AFC6EF8E334719C1 /* VideoFeed.swift */; };
 		C6926C418DED38FAE511C70B /* EconomyScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3677BDA70B1C176615F7616C /* EconomyScreen.swift */; };
 		C7FD2A3D4465FCF5C304C4D0 /* DebugPages.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9452E37AC55A0794EA5B2F2 /* DebugPages.swift */; };
+		D3415E186AEA62E486E87F5A /* Parliaments.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46DA6EBE8A731F2BAB30F3F6 /* Parliaments.swift */; };
 		D5EBC09B5203406D7256611B /* Commons.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDF7F52DE2ABEE6464CC734A /* Commons.swift */; };
 		D87861BAA694A1C8507A3013 /* CyberSecurityScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EFCF44EC59E98A2C65F4595 /* CyberSecurityScreen.swift */; };
 		D9B9395186DDAA05B311322D /* AISettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3433540938E43863B69F70D /* AISettingsView.swift */; };
@@ -90,6 +91,7 @@
 		2DC62F355E7D5A38D1B26ABB /* ElectionGuide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ElectionGuide.swift; sourceTree = "<group>"; };
 		3677BDA70B1C176615F7616C /* EconomyScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EconomyScreen.swift; sourceTree = "<group>"; };
 		3F76419C1816551FD5D2645E /* PartiesScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PartiesScreen.swift; sourceTree = "<group>"; };
+		46DA6EBE8A731F2BAB30F3F6 /* Parliaments.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Parliaments.swift; sourceTree = "<group>"; };
 		4CE2B7B9DC04583A66B0F8BD /* PoliciesScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoliciesScreen.swift; sourceTree = "<group>"; };
 		4EFCF44EC59E98A2C65F4595 /* CyberSecurityScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CyberSecurityScreen.swift; sourceTree = "<group>"; };
 		5A2B226ED11B99021FF34466 /* RemoteData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteData.swift; sourceTree = "<group>"; };
@@ -185,6 +187,7 @@
 				C9F4C34A137F114102F34993 /* MemberPhotos.swift */,
 				F5855C54D539A50A154261F7 /* MemberProfileView.swift */,
 				DFB8C90F6A07EB7FDD5D09F9 /* Models.swift */,
+				46DA6EBE8A731F2BAB30F3F6 /* Parliaments.swift */,
 				3F76419C1816551FD5D2645E /* PartiesScreen.swift */,
 				4CE2B7B9DC04583A66B0F8BD /* PoliciesScreen.swift */,
 				2A174A93976920F8972EA77D /* PrivacyInfo.xcprivacy */,
@@ -384,6 +387,7 @@
 				349927E354502E2CF221C162 /* MemberPhotos.swift in Sources */,
 				5FE22000DEA1BCEA9359DE7F /* MemberProfileView.swift in Sources */,
 				4C90114B1495E939B35A01CC /* Models.swift in Sources */,
+				D3415E186AEA62E486E87F5A /* Parliaments.swift in Sources */,
 				04155C7A6440541EFAC2120B /* PartiesScreen.swift in Sources */,
 				F3C2C27E8377C909A09081B4 /* PoliciesScreen.swift in Sources */,
 				2D8C33EBD3730B682FA965A4 /* PolicyAssistant.swift in Sources */,
@@ -518,7 +522,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = CVVQ7AH93X;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -610,7 +614,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = CVVQ7AH93X;
 				ENABLE_NS_ASSERTIONS = NO;

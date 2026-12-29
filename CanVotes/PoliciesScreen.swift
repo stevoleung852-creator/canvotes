@@ -148,6 +148,10 @@ struct PoliciesScreen: View {
     @AppStorage("policies.hideRead") private var hideRead = false
     /// The policy open in the right-hand column on wide screens.
     @State private var selected: Int?
+    /// `selected` when the list of votes is open there instead of a policy.
+    private static let votesSelection = -1
+    /// Wide screens: goes back to the legislature tiles (narrow screens use the normal Back button).
+    var onBack: (() -> Void)? = nil
     private let partyChoices: [Party] = [.LIB, .CON, .BQ, .NDP, .GRN]
 
     var body: some View {
@@ -172,12 +176,17 @@ struct PoliciesScreen: View {
                                            description: Text("The policy data couldn't be loaded."))
                 }
             }
-            .navigationTitle("Policies")
+            .navigationTitle("Federal")
             .navigationBarTitleDisplayMode(.inline)
             .onChange(of: focusParty) { _, p in if p == nil && sort == .support { sort = .topic } }
             .navigationSplitViewColumnWidth(min: 360, ideal: 400, max: 460)
             .toolbar {
-                ToolbarItem(placement: .topBarLeading) {
+                if let onBack {
+                    ToolbarItem(placement: .topBarLeading) {
+                        Button("Parliaments", systemImage: "chevron.left", action: onBack)
+                    }
+                }
+                ToolbarItem(placement: .topBarTrailing) {
                     Menu {
                         Picker("Sort", selection: $sort) {
                             ForEach(PolicySort.allCases.filter { $0 != .support || focusParty != nil }) { s in
@@ -207,9 +216,10 @@ struct PoliciesScreen: View {
             if let data = store.policies, let commons = store.commons, let id = selected,
                let policy = data.policies.first(where: { $0.id == id }) {
                 NavigationStack { PolicyDetailView(policy: policy, data: data, commons: commons) }.id(id)
+            } else if selected == Self.votesSelection {
+                NavigationStack { VotesScreen(embedded: true, isFixed: true) }
             } else {
-                ContentUnavailableView("Pick a policy", systemImage: "checklist",
-                                       description: Text("See how each party and MP voted."))
+                NavigationStack { CurrentParliamentScreen(embedded: true, jurisdiction: .federal) }
             }
         }
     }
@@ -217,6 +227,27 @@ struct PoliciesScreen: View {
     private func list(_ data: PolicyData, _ commons: CommonsData) -> some View {
         let shown = filtered(data)
         return List {
+            if search.isEmpty, focusParty == nil {
+                if let seats = ParliamentSeats(.federal, store: store) {
+                    Section {
+                        topRow(nil) { ParliamentSummaryRow(seats: seats) } destination: {
+                            CurrentParliamentScreen(embedded: true, jurisdiction: .federal)
+                        }
+                    }
+                }
+                if let newest = commons.votes.first {
+                    Section {
+                        topRow(Self.votesSelection) {
+                            VStack(alignment: .leading, spacing: 3) {
+                                Label("Latest votes", systemImage: "list.bullet.rectangle").font(.headline)
+                                Text("\(commons.votes.count) in the House\(store.senate.map { ", \($0.votes.count) in the Senate" } ?? "") · newest \(newest.displayDate)")
+                                    .font(.caption).foregroundStyle(.secondary)
+                            }
+                            .padding(.vertical, 4)
+                        } destination: { VotesScreen(embedded: true, isFixed: true) }
+                    }
+                }
+            }
             Section {
                 Text(focusParty.map { "How \($0.name) MPs voted on each policy. Green means mostly for, red mostly against." }
                      ?? "What MPs have voted for and against in the House of Commons since 2016, policy by policy. Bars show how today's MPs voted: green mostly for, red mostly against, grey mixed.")
@@ -241,6 +272,24 @@ struct PoliciesScreen: View {
         }
         .listStyle(.insetGrouped)
         .searchable(text: $search, prompt: "Search policies")
+    }
+
+    /// A row above the policies: opens on its own page, or in the right-hand column on wide screens.
+    @ViewBuilder private func topRow(_ tag: Int?, @ViewBuilder label: () -> some View, destination: () -> some View) -> some View {
+        if sizeClass == .regular && !embedded {
+            Button { selected = tag } label: {
+                HStack {
+                    label()
+                    Spacer(minLength: 0)
+                    Image(systemName: "chevron.right").font(.caption.weight(.semibold)).foregroundStyle(.tertiary)
+                }
+                .contentShape(.rect)
+            }
+            .buttonStyle(.plain)
+            .listRowBackground(selected == tag ? Color.selectedRow : nil)
+        } else {
+            NavigationLink { destination() } label: { label() }
+        }
     }
 
     @ViewBuilder private func row(_ policy: Policy, _ data: PolicyData, _ commons: CommonsData) -> some View {

@@ -384,13 +384,24 @@ struct MapScreen: View {
         }
     }
 
-    /// Riding names that are on screen and big enough at this zoom to hold their label.
+    /// Riding names that are on screen and big enough at this zoom to hold their label, biggest ridings first,
+    /// leaving out any that would sit on top of one already placed.
     private func visibleLabels(_ election: Election?) -> [SeatShape] {
         guard let election, let rect = visibleRect else { return [] }
         let minWidth = rect.size.width * 0.12
-        return store.shapes(election.boundarySet).filter { s in
-            rect.contains(s.labelPoint) && s.labelRect.size.width >= minWidth
-        }
+        // Map points per screen point, taking a phone's width: on wider screens this only spaces labels further apart.
+        let scale = rect.size.width / 400
+        var placed: [MKMapRect] = []
+        return store.shapes(election.boundarySet)
+            .filter { rect.contains($0.labelPoint) && $0.labelRect.size.width >= minWidth }
+            .sorted { $0.labelRect.size.width * $0.labelRect.size.height > $1.labelRect.size.width * $1.labelRect.size.height }
+            .filter { s in
+                let w = (Double(s.name.count) * 6.8 + 12) * scale, h = 20 * scale
+                let box = MKMapRect(x: s.labelPoint.x - w / 2, y: s.labelPoint.y - h / 2, width: w, height: h)
+                guard !placed.contains(where: { $0.intersects(box) }) else { return false }
+                placed.append(box)
+                return true
+            }
     }
 
     private func pieces(for election: Election?) -> [MapPiece] {

@@ -2,7 +2,7 @@ import SwiftUI
 
 /// The app's sections. Each can be a tile on Home, a tab, or both.
 enum AppModule: String, CaseIterable, Identifiable, Hashable {
-    case map, results, history, votes, policies, economy, current, parties, taxes, promises, donations, cyber, watch
+    case map, results, history, policies, economy, parties, watch, taxes, promises, cyber, donations, current
     var id: String { rawValue }
 
     var title: String {
@@ -10,7 +10,6 @@ enum AppModule: String, CaseIterable, Identifiable, Hashable {
         case .map: "Map"
         case .results: "Results"
         case .history: "History"
-        case .votes: "Votes"
         case .policies: "Policies"
         case .economy: "Economy"
         case .current: "Current Parliament"
@@ -27,8 +26,6 @@ enum AppModule: String, CaseIterable, Identifiable, Hashable {
     var tabTitle: String {
         switch self {
         case .current: "Parliament"
-        case .taxes: "Tax"
-        case .promises: "Promises"
         case .donations: "Donations"
         default: title
         }
@@ -39,7 +36,6 @@ enum AppModule: String, CaseIterable, Identifiable, Hashable {
         case .map: "map"
         case .results: "chart.bar.xaxis"
         case .history: "clock.arrow.circlepath"
-        case .votes: "checkmark.rectangle.stack"
         case .policies: "checklist"
         case .economy: "chart.line.uptrend.xyaxis"
         case .current: "person.3.fill"
@@ -57,7 +53,6 @@ enum AppModule: String, CaseIterable, Identifiable, Hashable {
         case .map: .teal
         case .results: .blue
         case .history: .indigo
-        case .votes: .purple
         case .policies: .green
         case .economy: .orange
         case .current: Color(hex: 0x444F9D)
@@ -77,8 +72,7 @@ enum AppModule: String, CaseIterable, Identifiable, Hashable {
         case .map: MapScreen(embedded: embedded)
         case .results: ResultsScreen(embedded: embedded)
         case .history: HistoryScreen(embedded: embedded)
-        case .votes: VotesScreen(embedded: embedded)
-        case .policies: PoliciesScreen(embedded: embedded)
+        case .policies: ParliamentsScreen(embedded: embedded)
         case .economy: EconomyScreen(embedded: embedded)
         case .current: CurrentParliamentScreen(embedded: embedded)
         case .parties: PartiesScreen(embedded: embedded)
@@ -142,7 +136,7 @@ enum TabBarLayout {
     static let key = "tabs.order"
     /// Up to 4 tabs after Home, so iPhone never hides any behind "More".
     static let maximum = 4
-    static let defaults: [AppModule] = [.map, .results, .votes, .history]
+    static let defaults: [AppModule] = [.map, .results, .policies, .economy]
 
     static func tabs(_ saved: String) -> [AppModule] {
         guard !saved.isEmpty else { return defaults }
@@ -303,7 +297,7 @@ struct HomeScreen: View {
                     }
                     if let c = store.commons, !info.isProvisional {
                         // Today's House, where it differs from election night.
-                        Text("Seats as won at the election. Today: \(c.standings.prefix(5).map { "\($0.partyValue == .OTH ? $0.name : $0.partyValue.shortName) \($0.seats)" }.joined(separator: ", "))\(c.vacant > 0 ? ", vacant \(c.vacant)" : "") (see Votes).")
+                        Text("Seats as won at the election. Today: \(c.standings.prefix(5).map { "\($0.partyValue == .OTH ? $0.name : $0.partyValue.shortName) \($0.seats)" }.joined(separator: ", "))\(c.vacant > 0 ? ", vacant \(c.vacant)" : "") (see Policies).")
                             .font(.caption2).foregroundStyle(.secondary).multilineTextAlignment(.leading)
                     } else if !info.isProvisional {
                         Text("Seats as won at the election. By-elections and MPs who changed party since aren't counted.")
@@ -323,12 +317,12 @@ struct HomeScreen: View {
         let all = Jurisdiction.allCases.compactMap { GovernsChip(jurisdiction: $0, store: store) }
         if !all.isEmpty {
             VStack(alignment: .leading, spacing: 8) {
-                SectionHeader(title: "Who governs", action: "All members") { open(.current) }
+                SectionHeader(title: "Who governs", action: "All parliaments") { open(.policies) }
                 ScrollView(.horizontal, showsIndicators: false) {
                     HStack(alignment: .top, spacing: 10) {
                         ForEach(all, id: \.jurisdiction) { chip in
                             NavigationLink {
-                                CurrentParliamentScreen(embedded: true, jurisdiction: chip.jurisdiction)
+                                ParliamentPage(jurisdiction: chip.jurisdiction)
                             } label: { chip }
                             .buttonStyle(.plain)
                         }
@@ -353,7 +347,7 @@ struct HomeScreen: View {
                 }
             } label: {
                 VStack(alignment: .leading, spacing: 6) {
-                    Label("Latest vote", systemImage: "building.columns").font(.caption.weight(.semibold)).foregroundStyle(.purple)
+                    Label("Latest vote", systemImage: "building.columns").font(.caption.weight(.semibold)).foregroundStyle(.green)
                     Text(vote.title).font(.subheadline.weight(.semibold)).foregroundStyle(.primary)
                         .lineLimit(4).multilineTextAlignment(.leading)
                     // What was voted on: "Passed" on a debate motion doesn't mean the bill in the title passed.
@@ -415,13 +409,8 @@ struct HomeScreen: View {
         case .history:
             let first = store.elections.map(\.year).min()
             return "\(store.elections.count) elections" + (first.map { " since \(String($0))" } ?? "")
-        case .votes:
-            if let c = store.commons, let newest = c.votes.first {
-                return "\(c.votes.count) House votes · newest \(newest.displayDate)"
-            }
-            return "How MPs voted"
         case .policies:
-            return store.policies.map { "How parties voted on \($0.policies.count) policies" } ?? "How parties voted, by topic"
+            return store.policies.map { "Votes and \($0.policies.count) policies" } ?? "How each parliament votes"
         case .economy:
             if let r = EconomyStore.shared.data?.cashRate.latest {
                 return "Policy rate \(String(format: "%.2f", r.rate))%"

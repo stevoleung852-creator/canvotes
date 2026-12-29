@@ -1046,7 +1046,7 @@ struct EconomyScreen: View {
                             }
                         }
                     }
-                    .searchable(text: $query, isPresented: $searching, prompt: "Search figures, e.g. wage growth")
+                    .searchable(text: $query, isPresented: $searching, placement: .navigationBarDrawer(displayMode: .always), prompt: "Search figures, e.g. wage growth")
                     #if DEBUG
                     .onChange(of: jumpTo) { _, id in proxy.scrollTo(id, anchor: .top) }
                     #endif
