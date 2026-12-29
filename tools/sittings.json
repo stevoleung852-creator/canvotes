@@ -39,7 +39,7 @@
    "days": {"2026-11": "2-5, 16-19, 23-26", "2027-02": "15-18, 22-25", "2027-03": "1-4, 16-18, 22-25", "2027-04": "12-15, 19-22, 27-29", "2027-05": "10-13",
             "2027-11": "1-4, 8-10, 15-18, 29, 30", "2027-12": "1, 2"}},
   {"place": "nt", "chamber": "assembly", "calendar": "Northwest Territories sessional calendar", "page": "https://www.ntlegislativeassembly.ca/legislative-business/watch-session",
-   "files": [{"file": "nt.pdf", "url": "https://www.ntlegislativeassembly.ca/file/sessional-calendar", "sha256": "a22d212e34a510a776975395e3a101053f6edd50bdad8936133fd025018d6746"}],
+   "files": [{"file": "nt.pdf", "url": "https://www.ntlegislativeassembly.ca/file/sessional-calendar", "sha256": "a22d212e34a510a776975395e3a101053f6edd50bdad8936133fd025018d6746", "refusesGitHub": true}],
    "from": "2026-10-20", "to": "2027-08-31", "hours": "Monday to Thursday from 1:30 pm, Friday from 10 am",
    "days": {"2026-10": "20-23, 26-29", "2026-11": "3-6", "2027-02": "3-5, 8-11, 16-19, 22, 23", "2027-03": "2-5, 9-11", "2027-05": "26-28, 31",
             "2027-06": "1-4", "2027-08": "17-20, 23-26"}},

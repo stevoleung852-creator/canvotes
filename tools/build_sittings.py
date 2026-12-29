@@ -5,7 +5,8 @@
 - The Senate, Alberta, Saskatchewan, Manitoba, Newfoundland and Labrador, the Northwest Territories and Nunavut publish
   PDFs, and Quebec a page of rules. Their days were read by eye into tools/sittings.json. This script downloads each PDF
   again and stops if it is no longer the one that was read. Manitoba's is the exception: its site bars AI tools, so nothing
-  is downloaded, and a person has to check its days against the sessional calendar on the legislature's site.
+  is downloaded, and a person has to check its days against the sessional calendar on the legislature's site. The
+  Northwest Territories' site refuses GitHub's servers, so its PDF is only checked when this runs on a Mac.
 - Ontario, Prince Edward Island and Yukon refuse automated requests, and Nova Scotia publishes no list of sitting days,
   so the app shows no schedule for those four.
 
@@ -19,6 +20,7 @@ import datetime as dt
 import hashlib
 import html
 import json
+import os
 import re
 import sys
 import time
@@ -129,6 +131,9 @@ def by_hand(kept):
     chambers = []
     for entry in json.loads(HAND.read_text())["chambers"]:
         for f in entry.pop("files", []):
+            if f.get("refusesGitHub") and os.environ.get("GITHUB_ACTIONS"):
+                print(f"{entry['calendar']}: not checked here, because the site refuses GitHub's servers")
+                continue
             try:
                 now = hashlib.sha256(fetch(f["url"], f["file"])).hexdigest()
             except OSError as e:      # the days that were read still stand; only the check is missing

@@ -79,7 +79,7 @@ python3 -I tools/fetch_current.py        # members of the 13 provincial and terr
 - `tools/data/policies.json` is hand-made: Canada has no equivalent of They Vote For You. Each of the 81 policies lists its recorded votes and which side supported it. Every vote's wording and party split was read before it was added; votes on procedure and motions that mix several questions were left out. When a new vote belongs to a policy, add it there and rebuild.
 - A party's percentage counts every vote its MPs cast on the policy at the time. The for/against bar in the list counts today's MPs only.
 - Senators mostly sit in groups that don't tell them how to vote, so "voted against most of their group" is not breaking ranks.
-- `current.json` comes from each legislature's own member list, except Manitoba, Ontario, PEI and Yukon, whose sites refuse scripts or AI tools: those use Wikipedia's member tables (CC BY-SA 4.0, credited in the app). Run it before the provincial vote scripts, which match names against it.
+- `current.json` comes from each legislature's own member list, except Manitoba, Ontario, PEI, Yukon and the Northwest Territories, whose sites refuse scripts, AI tools or GitHub's servers: those use Wikipedia's member tables (CC BY-SA 4.0, credited in the app). Run it before the provincial vote scripts, which match names against it.
 
 ### Provincial votes
 
@@ -167,6 +167,8 @@ Videos with no known date are left out, and the app says how many. While Watch i
 **https://stevoleung852-creator.github.io/canvotes/v1/** (GitHub Pages, from this repository).
 
 GitHub runs `.github/workflows/update-data.yml` every day: `tools/refresh.sh` downloads new votes, members, cyber alerts, economy figures and sitting days, commits what changed, and publishes it. A push that changes the data publishes it straight away, without downloading anything. A source that fails its checks keeps its previous file, the rest are still published, and the run is marked as failed so GitHub emails the owner.
+
+The Northwest Territories' site refuses GitHub's servers, so its members come from Wikipedia and its sitting calendar is only checked for changes when `tools/build_sittings.py --refresh` runs on a Mac. The days in it run to 31 Aug 2027. Manitoba's calendar has to be checked by a person. A server that is merely down gets two more tries.
 
 ```sh
 tools/update_site.sh             # publish the data files as they are now, from a Mac

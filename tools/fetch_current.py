@@ -4,15 +4,15 @@
     python3 -I tools/fetch_current.py            # download, then build
     python3 -I tools/fetch_current.py --cached   # rebuild from data-raw/current/
 
-Each list is the legislature's own page, except Manitoba, Ontario, Prince Edward Island and Yukon, whose sites refuse
-automated requests or AI tools; those four use the member tables on Wikipedia (CC BY-SA 4.0). The House of Commons and the
-Senate have their own files (commons.json, senate.json).
+Each list is the legislature's own page, except Manitoba, Ontario, Prince Edward Island, Yukon and the Northwest
+Territories, whose sites refuse automated requests, AI tools or GitHub's servers; those five use the member tables on
+Wikipedia (CC BY-SA 4.0). The House of Commons and the Senate have their own files (commons.json, senate.json).
 
 Every member is matched to a riding from the newest election, and compared with who won it, which gives the
 app its "changed since the election" list. A legislature that fails its checks keeps its previous entry and the
 script exits 1.
 """
-import collections, datetime, html, json, pathlib, re, sys, time, unicodedata, urllib.request
+import collections, datetime, html, json, pathlib, re, sys, time, unicodedata, urllib.error, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 RAW = ROOT / "data-raw" / "current"
@@ -36,7 +36,7 @@ SOURCES = {
     "pe": ("pe.txt", WIKI + "67th_General_Assembly_of_Prince_Edward_Island", "https://en.wikipedia.org/wiki/67th_General_Assembly_of_Prince_Edward_Island", "Wikipedia"),
     "nl": ("nl.js", "https://www.assembly.nl.ca/js/members-index.js", "https://www.assembly.nl.ca/Members/members.aspx", "Newfoundland and Labrador House of Assembly"),
     "yt": ("yt.txt", WIKI + "Yukon_Legislative_Assembly", "https://en.wikipedia.org/wiki/Yukon_Legislative_Assembly", "Wikipedia"),
-    "nt": ("nt.html", "https://www.ntlegislativeassembly.ca/members/members-legislative-assembly/members", "https://www.ntlegislativeassembly.ca/members/members-legislative-assembly/members", "Legislative Assembly of the Northwest Territories"),
+    "nt": ("nt.txt", WIKI + "20th_Northwest_Territories_Legislative_Assembly", "https://en.wikipedia.org/wiki/20th_Northwest_Territories_Legislative_Assembly", "Wikipedia"),
     "nu": ("nu.html", "https://www.assembly.nu.ca/members/mla", "https://www.assembly.nu.ca/members/mla", "Legislative Assembly of Nunavut"),
 }
 # (text in the source's party label, lower case) -> party key, tried in order.
@@ -47,6 +47,8 @@ PARTIES = [("united conservative", "UCP"), ("ucp", "UCP"), ("uc", "UCP"), ("prog
            ("québec solidaire", "QS"), ("yukon", "YP"), ("parti conservateur", "CON"), ("conservative", "CON"), ("pc", "PC")]
 # What an abbreviation the source uses stands for.
 SPELLED = {"PTP": "Progressive Tory Party", "IND LIB": "Independent Liberal"}
+# Names Wikipedia spells differently from the legislature's own list, as it spelled them on 29 Dec 2026.
+OFFICIAL = {"nt": {"R. J. Simpson": "R.J. Simpson", "Jane Armstrong": "Jane Weyallon Armstrong", "Jay MacDonald": "Jay Macdonald"}}
 # Ridings added since the election by a change to the law, so they aren't in its results.
 ADDED = {"ns": {"Chéticamp-Margarees-Pleasant Bay": "New riding, first filled at a by-election on 23 Jun 2026"}}
 
@@ -83,8 +85,15 @@ def fetch(code):
     file, url, _, _ = SOURCES[code]
     data = json.dumps(BC_QUERY).encode() if code == "bc" else None
     headers = {"User-Agent": UA} | ({"Content-Type": "application/json"} if data else {})
-    with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=headers), timeout=60) as r:
-        (RAW / file).write_bytes(r.read())
+    for wait in (15, 60, None):     # a server that is down or drops the connection gets two more tries; a refusal doesn't
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=headers), timeout=60) as r:
+                (RAW / file).write_bytes(r.read())
+            return
+        except OSError as e:
+            if wait is None or (isinstance(e, urllib.error.HTTPError) and e.code < 500):
+                raise
+        time.sleep(wait)
 
 
 def wiki_name(cell):
@@ -139,7 +148,7 @@ def wiki_rows(text, start, order):
             if n > 1:
                 spans[col] = (n - 1, v)
             row[col] = v
-        if "name" in row and "riding" in row and "party" in row:
+        if all(col in row for col in order):
             row["note"] = " ".join(v for _, v in out[i:]) + " " + row["name"]
             rows[key(wiki_text(row["riding"]))] = row     # a later row for the same riding replaces the earlier one
     return list(rows.values())
@@ -176,9 +185,6 @@ def parse(code):
         for m in re.finditer(r"name: '(.*?)',\s*\n\s*district: '(.*?)',\s*\n\s*party: '(.*?)'", text):
             n, r, p = (plain(x.replace("\\'", "'")) for x in m.groups())
             out.append((n, p, r))
-    elif code == "nt":
-        for m in re.finditer(r'field--name-title[^>]*>([^<]*)</span>\s*<div class="field field--name-field-constituency[^>]*>(.*?)</div>', text, re.S):
-            out.append((plain(m.group(1)), "", plain(m.group(2))))
     elif code == "nu":
         seen = set()
         for m in re.finditer(r'views-field-field-member-name"><strong class="field-content">(.*?)</strong>.*?Constituency: </strong><div class="field-content">(.*?)</div>', text, re.S):
@@ -190,11 +196,12 @@ def parse(code):
         start, order = {"mb": ("== Members of the 43rd Legislative Assembly ==", ("name", "party", "riding")),
                         "on": ("! class=unsortable|\n! Electoral district !! Member", ("riding", "name", "party")),
                         "pe": ("==Members of the General Assembly==", ("name", "party", "riding")),
-                        "yt": ("==Current members==", ("name", "party", "riding"))}[code]
+                        "yt": ("==Current members==", ("name", "party", "riding")),
+                        "nt": ("== Membership ==", ("name", "riding"))}[code]     # no parties
         for r in wiki_rows(text, start, order):
-            if re.search(r"Resignation:|\(until |Death:|Died", r["note"]):
+            if re.search(r"Resignation:|\([Uu]ntil |Death:|Died", r["note"]):
                 continue     # left, and nobody listed after them: vacant
-            out.append((wiki_name(r["name"]), wiki_text(r["party"]), wiki_text(r["riding"])))
+            out.append((wiki_name(r["name"]), wiki_text(r.get("party", "")), wiki_text(r["riding"])))
     return out
 
 
@@ -219,7 +226,8 @@ def build(code, elections, old, today):
             problems.append(f"no riding called {riding!r}")
             continue
         p = "NON" if no_parties else party_of(label)
-        row = {"name": tidy(name), "riding": added or seat["name"], "party": p}
+        name = tidy(name)
+        row = {"name": OFFICIAL.get(code, {}).get(name, name), "riding": added or seat["name"], "party": p}
         if p == "OTH" or label in SPELLED:
             row["partyName"] = SPELLED.get(label, label)
         members.append(row)

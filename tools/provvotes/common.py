@@ -38,7 +38,7 @@ DELAY = {"nslegislature.ca": 10, "www.legnb.ca": 10}
 
 
 def fetch(url, data=None, headers=None, opener=None):
-    """One polite request (at most one a second, or as slow as the site asks), tried three times."""
+    """One polite request (at most one a second, or as slow as the site asks). If the server is down, two more tries."""
     wait = DELAY.get(urllib.parse.urlsplit(url).hostname, 1.0) - (time.time() - _last[0])
     if wait > 0:
         time.sleep(wait)
@@ -56,7 +56,7 @@ def fetch(url, data=None, headers=None, opener=None):
                 raise
         finally:
             _last[0] = time.time()
-        time.sleep(4 * (attempt + 1))
+        time.sleep((15, 60)[attempt])
 
 
 def get(url, path, fresh=False, **kw):
