@@ -7,7 +7,7 @@ only then replaces the file: a failed check stops the script with exit code 1 an
     python3 -I tools/provvotes/qc.py            # download what is new, then build
     python3 -I tools/provvotes/qc.py --cached   # rebuild from data-raw/provvotes/qc/ only
 """
-import collections, datetime, html, json, pathlib, re, subprocess, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request, zlib
+import collections, datetime, html, json, os, pathlib, re, subprocess, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request, zlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent.parent
 DATA = ROOT / "CanVotes" / "Resources" / "Data"
@@ -134,8 +134,15 @@ def iso(s):
 
 
 def pdf_text(path):
-    """The text of a PDF with its layout kept, read with macOS's PDFKit (tools/provvotes/pdftext.swift). Kept as .txt."""
+    """The text of a PDF with its layout kept, read with macOS's PDFKit (pdftext.swift) or, on other machines or with
+    PDF_READER=pdfium, with pdfium (pdftext.py). Both give the same vote files. Kept as .txt."""
     out = path.with_suffix(".txt")
+    if sys.platform != "darwin" or os.environ.get("PDF_READER") == "pdfium":
+        import pdftext
+        src = pathlib.Path(pdftext.__file__)
+        if not out.exists() or out.stat().st_mtime < max(path.stat().st_mtime, src.stat().st_mtime):
+            out.write_text(pdftext.pdftext(path), encoding="utf-8")
+        return out.read_text(encoding="utf-8")
     exe = ROOT / "data-raw" / "provvotes" / "pdftext"
     src = pathlib.Path(__file__).resolve().parent / "pdftext.swift"
     if not out.exists() or out.stat().st_mtime < max(path.stat().st_mtime, src.stat().st_mtime):

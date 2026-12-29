@@ -32,20 +32,23 @@ concurrency:
 
 jobs:
   build:
-    # Reading Alberta's and New Brunswick's PDFs needs a Mac; publishing alone doesn't.
-    runs-on: ${{ github.event_name == 'push' && 'ubuntu-latest' || 'macos-latest' }}
+    runs-on: ubuntu-latest
     timeout-minutes: 240   # about 15 minutes; the first run downloads every vote, at the pace the sites ask for
     outputs:
       refresh: ${{ steps.refresh.outcome }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.x"
 
+      - name: Install the PDF reader
+        if: github.event_name != 'push'
+        run: python3 -m pip install --quiet pypdfium2==5.16.1
+
       # Votes already read, so each run only downloads new ones.
-      - uses: actions/cache/restore@v4
+      - uses: actions/cache/restore@v6
         if: github.event_name != 'push'
         with:
           path: |
@@ -61,7 +64,7 @@ jobs:
         continue-on-error: true   # the last job reports it, once the rest is published
         run: tools/refresh.sh
 
-      - uses: actions/cache/save@v4
+      - uses: actions/cache/save@v6
         if: github.event_name != 'push' && !cancelled()
         with:
           path: |
@@ -85,7 +88,7 @@ jobs:
           curl -fsS -m 30 https://stevoleung852-creator.github.io/canvotes/v1/manifest.json -o site/v1/manifest.json || rm -rf site
           python3 -I tools/publish.py
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
 
@@ -97,7 +100,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
   report:
     needs: [build, deploy]

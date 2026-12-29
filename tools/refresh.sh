@@ -1,16 +1,16 @@
-#!/bin/zsh
+#!/bin/bash
 # Download new votes, members, cyber alerts, economy figures and sitting days into CanVotes/Resources/Data.
 # GitHub runs this every day (.github/workflows/update-data.yml); it also runs on a Mac. It publishes nothing.
 #
 # A source that can't be read or fails its checks keeps its previous file, is listed at the end, and makes this exit 1.
-# Needs macOS: two provinces' PDFs are read with Apple's PDFKit.
+# Three provinces publish PDFs: a Mac reads them with Apple's PDFKit, other machines need  pip install pypdfium2.
 set -u
-cd "${0:A:h}/.."
+cd "$(dirname "$0")/.."
 failed=()
 run() {
   echo "== $*"
   python3 -I "$@" 2>&1 | tail -4
-  [[ ${pipestatus[1]} == 0 ]] && return 0
+  [[ ${PIPESTATUS[0]} == 0 ]] && return 0
   failed+=("$1")
   return 1
 }
@@ -25,6 +25,6 @@ run tools/build_sittings.py --refresh
 run tools/keep_unchanged.py
 find tools -name __pycache__ -not -path '*/node_modules/*' -prune -exec rm -rf {} +
 
-(( ${#failed} == 0 )) && { echo "Everything refreshed."; exit 0; }
+(( ${#failed[@]} == 0 )) && { echo "Everything refreshed."; exit 0; }
 echo "KEPT THE OLD DATA, look at: ${failed[*]}"
 exit 1
