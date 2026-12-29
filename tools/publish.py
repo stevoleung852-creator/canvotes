@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Build the data site in site/, on this computer only. It uploads nothing (tools/update_site.sh does that).
 
-    python3 -I tools/publish.py [--pages] [--out folder]
+    python3 -I tools/publish.py [--out folder]
 
 site/v1/     the data files the app downloads, and manifest.json, which lists each with a hash, so the app only
              downloads what changed (CanVotes/RemoteData.swift)
-site/        README.md (sources and terms, from web/data-readme.md); with --pages, also the home, support and privacy
-             pages from web/ and the app's icon
+site/        the home, support and privacy pages from web/, the app's icon, and README.md (the data's sources and terms,
+             from web/data-readme.md)
 
 Left out:
 - results and maps that came with the app's first version (tools/data/first_version_files.json). The app never
@@ -30,7 +30,6 @@ LEFT_OUT = {"videos.json"} | set(json.loads((ROOT / "tools/data/first_version_fi
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--out", type=Path, default=ROOT / "site")
-    p.add_argument("--pages", action="store_true", help="also the home, support and privacy pages")
     a = p.parse_args()
     v1 = a.out / "v1"
     if a.out.exists() and not (v1 / "manifest.json").exists() and any(a.out.iterdir()):
@@ -39,9 +38,8 @@ def main():
 
     shutil.copy2(ROOT / "web/data-readme.md", a.out / "README.md")
     (a.out / ".nojekyll").touch()      # GitHub Pages: serve the files as they are
-    if a.pages:
-        shutil.copytree(ROOT / "web", a.out, dirs_exist_ok=True, ignore=shutil.ignore_patterns(".DS_Store", "data-readme.md"))
-        shutil.copy2(ICON, a.out / "icon.png")
+    shutil.copytree(ROOT / "web", a.out, dirs_exist_ok=True, ignore=shutil.ignore_patterns(".DS_Store", "data-readme.md"))
+    shutil.copy2(ICON, a.out / "icon.png")
 
     files = {}
     for f in sorted(DATA.glob("*.json")):

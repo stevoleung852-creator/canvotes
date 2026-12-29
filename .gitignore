@@ -35,8 +35,3 @@ CanVotes/Resources/Data/geo-sk*.json
 
 # Waiting until YouTube's terms have been checked
 CanVotes/Resources/Data/videos.json
-
-# Waiting for the contact email to be confirmed
-web/index.html
-web/privacy/
-web/support/

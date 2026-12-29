@@ -1,7 +1,7 @@
 # Keeps the CanVotes data site up to date: https://stevoleung852-creator.github.io/canvotes/v1/
 #  - every day: tools/refresh.sh downloads new votes, members, cyber alerts, economy figures and sitting days, commits
 #    what changed and publishes it
-#  - on every push of data: publishes it straight away, without downloading anything
+#  - on every push of data or web pages: publishes it straight away, without downloading anything
 #  - by hand, from the Actions page
 # A source that fails its checks keeps its previous file. The rest are still published, and the run is then marked as
 # failed, so GitHub emails the owner.
@@ -15,7 +15,7 @@ on:
       - "CanVotes/Resources/Data/**"
       - "tools/publish.py"
       - "tools/data/first_version_files.json"
-      - "web/data-readme.md"
+      - "web/**"
       - ".github/workflows/update-data.yml"
   schedule:
     - cron: "23 10 * * *"   # 5:23 or 6:23 am in Ottawa, after the evening's votes are posted

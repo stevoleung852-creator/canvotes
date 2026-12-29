@@ -180,7 +180,7 @@ Donations, taxes, promises, photos and leaders aren't in the daily run. Run thei
 - The app (`DATA_BASE_URL` in `project.yml`) checks the site's manifest and downloads only files that changed and differ from its own copy. It checks each download against the manifest, and picks up elections held since its version (results and, if the ridings were redrawn, the map).
 - A file where only the date of checking moved isn't published again for a week (`tools/keep_unchanged.py`), so apps don't download it for nothing.
 - `tools/publish.py` leaves out the results and maps the first version came with, because the app never downloads them, and `videos.json` until YouTube's terms are checked. Add a new election's files and they're published.
-- The home, support and privacy pages in `web/` aren't published yet: they show a contact email that needs confirming. `publish.py --pages` adds them.
+- The [home](https://stevoleung852-creator.github.io/canvotes/), [support](https://stevoleung852-creator.github.io/canvotes/support/) and [privacy](https://stevoleung852-creator.github.io/canvotes/privacy/) pages come from `web/` and are published the same way.
 - After any data change, check what the site serves, not just the app's own copy: `python3 -I tools/check_site.py <address of v1> site/v1`.
 - Sources and terms of the published data: `web/data-readme.md`.
 
@@ -188,7 +188,7 @@ Donations, taxes, promises, photos and leaders aren't in the daily run. Run thei
 
 `.gitignore` says why each is left out:
 
-- `videos.json`, the web pages above, and the maps whose terms don't clearly allow passing them on (Manitoba, Newfoundland and Labrador, Nova Scotia, the NWT, Nunavut, Ontario, PEI, Saskatchewan, New Brunswick 2024 and BC 2005). A build from a fresh copy works but has no map for those elections, and Watch has no recordings. **App Store builds need the full project folder.**
+- `videos.json`, and the maps whose terms don't clearly allow passing them on (Manitoba, Newfoundland and Labrador, Nova Scotia, the NWT, Nunavut, Ontario, PEI, Saskatchewan, New Brunswick 2024 and BC 2005). A build from a fresh copy works but has no map for those elections, and Watch has no recordings. **App Store builds need the full project folder.**
 - `data-raw/`, apart from one workbook. The scripts download it again. `data-raw/donations/` names individual donors and must never be added.
 
 ## Provinces and territories
