@@ -28,6 +28,293 @@
    "proof": [
     "putting our province on a responsible path to balance by 2027/28"
    ]
+  },
+  {
+   "id": "mb-kinew-fuel-tax",
+   "title": "Lift the fuel tax for a time",
+   "wording": "NDP Leader Wab Kinew says his party would temporarily eliminate the provincial gas tax if it wins the Oct. 3 provincial election.",
+   "how": "summary",
+   "made": "2023-08-21",
+   "election": 2023,
+   "deadline": "2024-06-30",
+   "category": "Cost of living",
+   "measure": {
+    "series": "fuelTaxMB",
+    "kind": "level",
+    "target": 0,
+    "unit": "cents a litre",
+    "direction": "atMost",
+    "start": "2023-08-21",
+    "note": "Judged at the end of June 2024: the party budgeted for about six months and the law first set January to June 2024. The tax stayed off until the end of 2024, then came back at 12.5 cents."
+   },
+   "source": "CBC News, 21 August 2023",
+   "sourceUrl": "https://amp.cbc.ca/lite/story/1.6942451",
+   "proof": [
+    "temporarily eliminate the provincial gas tax",
+    "august 21, 2023",
+    "estimated six-month period"
+   ]
+  },
+  {
+   "id": "mb-kinew-hydro-freeze",
+   "title": "Freeze electricity rates for one year",
+   "wording": "NDP commits to freezing electricity rates for 1 year",
+   "how": "summary",
+   "made": "2023-08-22",
+   "election": 2023,
+   "deadline": "2025-12-31",
+   "category": "Cost of living",
+   "measure": {
+    "series": "hydroRiseMB",
+    "kind": "level",
+    "target": 0,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2023-08-22",
+    "note": "The promise didn't name the year; the government later chose 2025, so that year is judged. Manitoba Hydro asked for no rise that year. Rates went up 4% in January 2026."
+   },
+   "source": "CBC News, 22 August 2023",
+   "sourceUrl": "https://amp.cbc.ca/lite/story/1.6943841",
+   "proof": [
+    "freezing electricity rates for 1 year",
+    "august 22, 2023"
+   ],
+   "also": [
+    [
+     "https://amp.cbc.ca/lite/story/1.7419227",
+     [
+      "a rate freeze on electricity in 2025 is achievable"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "mb-kinew-renters",
+   "title": "Raise the renters tax credit to $700",
+   "wording": "NDP Leader Wab Kinew says party would boost maximum renters credit to $700 a year if elected",
+   "how": "summary",
+   "made": "2023-08-25",
+   "election": 2023,
+   "category": "Cost of living",
+   "measure": {
+    "series": "rentersCreditMB",
+    "kind": "level",
+    "target": 700,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2023-08-25",
+    "note": "The most a renter can claim for a year. The 2026 budget set $675 for 2027."
+   },
+   "source": "The Canadian Press, 25 August 2023",
+   "sourceUrl": "https://amp.cbc.ca/lite/story/1.6947860",
+   "proof": [
+    "boost maximum renters credit to \\$700 a year if elected",
+    "august 25, 2023"
+   ]
+  },
+  {
+   "id": "mb-kinew-doctors",
+   "title": "Add 400 doctors in five years",
+   "wording": "He also promised to hire 400 physicians in five years.",
+   "how": "summary",
+   "made": "2023-08-28",
+   "election": 2023,
+   "deadline": "2028-10-18",
+   "category": "Health",
+   "measure": {
+    "series": "doctorsAddedMB",
+    "kind": "level",
+    "target": 400,
+    "unit": "doctors",
+    "direction": "atLeast",
+    "start": "2023-10-18",
+    "base": 0,
+    "note": "Counts doctors added after taking off those who left, since October 2023. The five years are counted from the day the government took office."
+   },
+   "source": "CBC News, 28 August 2023",
+   "sourceUrl": "https://amp.cbc.ca/lite/story/1.6949301",
+   "proof": [
+    "promised to hire 400 physicians in five years",
+    "august 28, 2023"
+   ]
+  },
+  {
+   "id": "mb-kinew-homeowners",
+   "title": "A $1,500 school tax credit for homeowners in 2025",
+   "wording": "a single credit of up to $1,500 to all homeowners, beginning in 2025",
+   "how": "summary",
+   "made": "2024-04-02",
+   "deadline": "2025-12-31",
+   "category": "Tax",
+   "measure": {
+    "series": "homeownersCreditMB",
+    "kind": "level",
+    "target": 1500,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2024-04-02",
+    "note": "The most a homeowner can get off school taxes on their main home. It replaced a 50% rebate, which was worth more on expensive homes."
+   },
+   "source": "CBC News, 2 April 2024",
+   "sourceUrl": "https://amp.cbc.ca/lite/story/1.7159693",
+   "proof": [
+    "a single credit of up to \\$1,500 to all homeowners, beginning in 2025",
+    "april 2, 2024"
+   ]
+  },
+  {
+   "id": "mb-kinew-health-workers",
+   "title": "Add 1,000 health-care workers in a year",
+   "wording": "The 2024 budget promised to hire 1,000 more health-care workers.",
+   "how": "summary",
+   "made": "2024-04-02",
+   "deadline": "2025-03-31",
+   "category": "Health",
+   "measure": {
+    "series": "healthWorkersMB",
+    "kind": "level",
+    "target": 1000,
+    "unit": "workers",
+    "direction": "atLeast",
+    "start": "2024-04-02",
+    "base": 0,
+    "note": "Counts workers added after taking off those who left, full time and part time, since April 2024. The government counts them; unions have questioned how much this eased shortages."
+   },
+   "source": "CBC News, 2 April 2024",
+   "sourceUrl": "https://amp.cbc.ca/lite/story/1.7159693",
+   "proof": [
+    "promise to hire 1,000 more health-care workers",
+    "over the next year",
+    "april 2, 2024"
+   ]
+  },
+  {
+   "id": "mb-kinew-nature",
+   "title": "Protect 30% of Manitoba by 2030",
+   "wording": "a collective commitment to work together toward conserving 30% of land and water within Manitoba, and within Canada, by 2030",
+   "how": "quote",
+   "made": "2025-03-07",
+   "deadline": "2030-12-31",
+   "category": "Environment",
+   "measure": {
+    "series": "conservedMB",
+    "kind": "level",
+    "target": 30,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2025-03-07",
+    "note": "A shared commitment with the federal government. Counts land and fresh water in parks, reserves and other conserved areas."
+   },
+   "source": "Governments of Canada and Manitoba, news release of 7 March 2025",
+   "sourceUrl": "https://www.canada.ca/en/environment-climate-change/news/2025/03/canada-and-manitoba-collaborating-to-advance-nature-protection-and-climate-adaptation.html",
+   "proof": [
+    "collective commitment to work together toward conserving 30% of land and water within manitoba, and within canada, by 2030",
+    "march 7, 2025"
+   ]
+  },
+  {
+   "id": "mb-kinew-pst-freeze",
+   "title": "Keep the sales tax at 7% or lower",
+   "wording": "Kinew said an NDP government would not raise the provincial sales tax.",
+   "how": "summary",
+   "made": "2023-08-09",
+   "election": 2023,
+   "category": "Tax",
+   "measure": {
+    "series": "pstMB",
+    "kind": "level",
+    "target": 7,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2023-08-09",
+    "note": "The general rate has been 7% since July 2019. The promise had no end date; it is judged up to the next election, due in October 2027."
+   },
+   "source": "Global News, August 2023",
+   "sourceUrl": "https://globalnews.ca/news/9886526/manitoba-ndp-promises-balanced-budget-no-tax-increase-if-elected",
+   "proof": [
+    "sales tax",
+    "august \\d+, 2023"
+   ],
+   "also": [
+    [
+     "https://newsinteractives.cbc.ca/features/2023/manitoba-party-platforms",
+     [
+      "not raising the provincial sales tax"
+     ]
+    ]
+   ],
+   "deadline": "2027-10-05"
+  },
+  {
+   "id": "mb-kinew-year-round-care",
+   "title": "$10-a-day child care on school holidays too",
+   "wording": "A Manitoba NDP government would expand the $10-a-day child care program to summer and statutory holidays.",
+   "how": "summary",
+   "made": "2023-08-20",
+   "election": 2023,
+   "category": "Cost of living",
+   "measure": {
+    "series": "childCareHolidayMB",
+    "kind": "level",
+    "target": 10,
+    "unit": "$",
+    "direction": "atMost",
+    "start": "2023-08-20",
+    "note": "The most a licensed centre can charge for a school-age child on a day with no school."
+   },
+   "source": "Global News, 20 August 2023",
+   "sourceUrl": "https://globalnews.ca/news/9908579/manitoba-election-ndp-year-round-10-a-day-child-care/",
+   "proof": [
+    "would expand the \\$10-a-day child care program to summer and statutory holidays",
+    "august 20, 2023"
+   ]
+  },
+  {
+   "id": "mb-kinew-rebate",
+   "title": "Keep the 50% school tax rebate",
+   "wording": "his party will retain a 50 per cent provincial property tax rebate",
+   "how": "quote",
+   "made": "2023-08-09",
+   "election": 2023,
+   "category": "Tax",
+   "measure": {
+    "series": "educationRebateMB",
+    "kind": "level",
+    "target": 50,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2023-08-09",
+    "note": "The 50% rebate was paid in 2024. In 2025 a flat $1,500 credit replaced it, so owners of more expensive homes get smaller rebates."
+   },
+   "source": "CBC News, 9 August 2023",
+   "sourceUrl": "https://www.cbc.ca/lite/story/1.6931503",
+   "proof": [
+    "his party will retain a 50 per cent provincial property tax rebate",
+    "august 9, 2023"
+   ]
+  },
+  {
+   "id": "mb-kinew-grocery-tax",
+   "title": "Take the sales tax off store-bought food in July 2026",
+   "wording": "Manitoba's 2026 budget will eliminate the PST on all grocery items starting July 1.",
+   "how": "quote",
+   "made": "2026-03-24",
+   "deadline": "2026-07-01",
+   "category": "Tax",
+   "measure": {
+    "series": "groceryTaxMB",
+    "kind": "level",
+    "target": 0,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2026-03-24",
+    "note": "Basic groceries such as milk and bread were already tax-free. This covers food such as snacks and prepared meals sold in stores, not restaurant meals."
+   },
+   "source": "CTV News, 24 March 2026",
+   "sourceUrl": "https://www.ctvnews.ca/winnipeg/article/manitoba-budget-removes-pst-on-groceries-reporting-498m-deficit-for-2026/",
+   "proof": [
+    "2026 budget will eliminate the pst on all grocery items starting july 1"
+   ]
   }
  ]
 }

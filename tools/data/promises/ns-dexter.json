@@ -1,0 +1,304 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "ns-dexter",
+ "place": "ns",
+ "government": "Dexter",
+ "party": "NDP",
+ "from": "2009-06-19",
+ "to": "2013-10-22",
+ "promises": [
+  {
+   "id": "ns-dexter-balance",
+   "title": "Balance the 2010–11 budget",
+   "wording": "The NDP promised a balanced budget for 2010/2011 if elected",
+   "how": "summary",
+   "made": "2009-05-17",
+   "election": 2009,
+   "deadline": "2011-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceNS",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2009-05-17",
+    "note": "The April 2010 budget planned a deficit of $222 million for 2010–11, but the year ended in surplus. The provincial sales tax went up two points in July 2010."
+   },
+   "source": "Canadian Political Science Review, citing CBC News of 17 May 2009",
+   "sourceUrl": "https://ojs.unbc.ca/index.php/cpsr/article/download/151/240/725",
+   "proof": [
+    "the ndp promised a balanced budget for 2010/2011 if elected",
+    "may 17, 2009"
+   ],
+   "also": [
+    [
+     "https://news.novascotia.ca/en/2010/04/06/2010-11-budget-overview",
+     [
+      "with a deficit of \\$222\\.1 million"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ns-dexter-balance4",
+   "title": "Return to a balanced budget within four years",
+   "wording": "This is the first year of a four-year fiscal plan to return to a balanced budget.",
+   "how": "quote",
+   "made": "2010-04-06",
+   "deadline": "2014-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceNS",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2010-04-06",
+    "note": "The fourth year was 2013–14. He left office in October 2013, before it ended."
+   },
+   "source": "Government of Nova Scotia, Budget 2010–11 overview",
+   "sourceUrl": "https://news.novascotia.ca/en/2010/04/06/2010-11-budget-overview",
+   "proof": [
+    "6 april 2010",
+    "this is the first year of a four-year fiscal plan to return to a balanced budget"
+   ]
+  },
+  {
+   "id": "ns-dexter-electricitytax",
+   "title": "Take provincial sales tax off home electricity",
+   "wording": "effective Oct. 1, government will remove the provincial portion of the HST from basic home electricity charges",
+   "how": "quote",
+   "made": "2009-09-10",
+   "deadline": "2009-10-01",
+   "category": "Tax",
+   "measure": {
+    "series": "nsHomeElectricityTax",
+    "kind": "level",
+    "target": 0,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2009-09-10",
+    "note": "Paid as a rebate on power bills."
+   },
+   "source": "Government of Nova Scotia, news release of 10 September 2009",
+   "sourceUrl": "https://news.novascotia.ca/en/2009/09/10/government-take-hst-home-electricity-starting-oct-1",
+   "proof": [
+    "effective oct\\. 1, government will remove the provincial portion of the hst from basic home electricity charges",
+    "10 september 2009"
+   ]
+  },
+  {
+   "id": "ns-dexter-hst",
+   "title": "Bring the HST back to 13% by 2015",
+   "wording": "bringing it back to 13 per cent in 2015",
+   "how": "quote",
+   "made": "2012-04-02",
+   "deadline": "2015-12-31",
+   "category": "Tax",
+   "measure": {
+    "series": "nsHST",
+    "kind": "level",
+    "target": 13,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2012-04-02",
+    "note": "His government had raised the rate from 13% to 15% in July 2010. It left office before the first cut was due in 2014."
+   },
+   "source": "Government of Nova Scotia, news release of 2 April 2012",
+   "sourceUrl": "https://news.novascotia.ca/en/2012/04/02/province-will-reduce-harmonized-sales-tax-2014-15",
+   "proof": [
+    "2 april 2012",
+    "bringing it back to 13 per cent in 2015"
+   ]
+  },
+  {
+   "id": "ns-dexter-smallbusiness45",
+   "title": "Cut the small business tax rate to 4.5% in 2011",
+   "wording": "the corporate income tax rate for small businesses will be reduced to 4.5 per cent effective Jan. 1, 2011",
+   "how": "quote",
+   "made": "2010-04-06",
+   "deadline": "2011-01-01",
+   "category": "Tax",
+   "measure": {
+    "series": "nsSmallBusinessRate",
+    "kind": "level",
+    "target": 4.5,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2010-04-06"
+   },
+   "source": "Government of Nova Scotia, Budget 2010–11 bulletin",
+   "sourceUrl": "https://news.novascotia.ca/en/2010/04/06/budget-bulletin-tax-changes-nova-scotia",
+   "proof": [
+    "the corporate income tax rate for small businesses will be reduced to 4\\.5 per cent effective jan\\. 1, 2011"
+   ]
+  },
+  {
+   "id": "ns-dexter-smallbusiness4",
+   "title": "Cut the small business tax rate to 4% in 2012",
+   "wording": "the corporate income tax rate for small business will be reduced by 0.5 per cent, bringing the rate down to four per cent",
+   "how": "quote",
+   "made": "2011-03-29",
+   "deadline": "2012-01-01",
+   "category": "Tax",
+   "measure": {
+    "series": "nsSmallBusinessRate",
+    "kind": "level",
+    "target": 4,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2011-03-29"
+   },
+   "source": "Government of Nova Scotia, news release of 29 March 2011",
+   "sourceUrl": "https://news.novascotia.ca/en/2011/03/29/finance-minister-announces-reduction-small-business-tax",
+   "proof": [
+    "29 march 2011",
+    "the corporate income tax rate for small business will be reduced by 0\\.5 per cent, bringing the rate down to four per cent"
+   ]
+  },
+  {
+   "id": "ns-dexter-smallbusiness3",
+   "title": "Cut the small business tax rate to 3% in 2014",
+   "wording": "the rate of corporate income tax for small businesses will drop to three per cent from 3.5 per cent",
+   "how": "quote",
+   "made": "2013-04-04",
+   "deadline": "2014-01-01",
+   "category": "Tax",
+   "measure": {
+    "series": "nsSmallBusinessRate",
+    "kind": "level",
+    "target": 3,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2013-04-04",
+    "note": "He left office in October 2013, before the date it was due."
+   },
+   "source": "Government of Nova Scotia, Budget 2013–14 news release",
+   "sourceUrl": "https://news.novascotia.ca/en/2013/04/04/budget-2013-brings-province-back-balance",
+   "proof": [
+    "4 april 2013",
+    "the rate of corporate income tax for small businesses will drop to three per cent from 3\\.5 per cent"
+   ]
+  },
+  {
+   "id": "ns-dexter-wage",
+   "title": "Raise the minimum wage to $10 in October 2011",
+   "wording": "is increasing to $10.00 per hour on Oct. 1",
+   "how": "quote",
+   "made": "2011-05-10",
+   "deadline": "2011-10-01",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "nsMinimumWage",
+    "kind": "level",
+    "target": 10,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2011-05-10"
+   },
+   "source": "Government of Nova Scotia, news release of 10 May 2011",
+   "sourceUrl": "https://news.novascotia.ca/en/2011/05/10/minimum-wage-increase-oct-1",
+   "proof": [
+    "10 may 2011",
+    "is increasing to \\$10\\.00 per hour on oct\\. 1"
+   ]
+  },
+  {
+   "id": "ns-dexter-renewables25",
+   "title": "Get 25% of electricity from renewables by 2015",
+   "wording": "government's commitment to 25 per cent renewable electricity by 2015 will become law",
+   "how": "quote",
+   "made": "2010-04-23",
+   "deadline": "2015-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "renewableShareNS",
+    "kind": "level",
+    "target": 25,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2010-04-23",
+    "note": "The newest figure found from his time in office is for 2010. Nova Scotia Power reported 26.6% for 2015, under the next government."
+   },
+   "source": "Government of Nova Scotia, news release of 23 April 2010",
+   "sourceUrl": "https://news.novascotia.ca/en/2010/04/23/new-renewable-plan-create-jobs-stable-electricity-prices-cleaner-environment",
+   "proof": [
+    "23 april 2010",
+    "government's commitment to 25 per cent renewable electricity by 2015 will become law"
+   ]
+  },
+  {
+   "id": "ns-dexter-renewables40",
+   "title": "Get 40% of electricity from renewables by 2020",
+   "wording": "a goal of 40 per cent of electricity coming from renewable sources by 2020",
+   "how": "quote",
+   "made": "2010-04-23",
+   "deadline": "2020-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "renewableShareNS",
+    "kind": "level",
+    "target": 40,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2010-04-23",
+    "note": "The newest figure found from his time in office is for 2010."
+   },
+   "source": "Government of Nova Scotia, news release of 23 April 2010",
+   "sourceUrl": "https://news.novascotia.ca/en/2010/04/23/new-renewable-plan-create-jobs-stable-electricity-prices-cleaner-environment",
+   "proof": [
+    "23 april 2010",
+    "a goal of 40 per cent of electricity coming from renewable sources by 2020"
+   ]
+  },
+  {
+   "id": "ns-dexter-immigration",
+   "title": "Welcome 7,200 immigrants a year by 2020",
+   "wording": "a target of 7,200 new immigrants by 2020",
+   "how": "quote",
+   "made": "2011-04-29",
+   "deadline": "2020-12-31",
+   "category": "Immigration",
+   "measure": {
+    "series": "immigrantsYearNS",
+    "kind": "level",
+    "target": 7200,
+    "unit": "people",
+    "direction": "atLeast",
+    "start": "2011-04-29",
+    "note": "Counts new permanent residents in each calendar year."
+   },
+   "source": "Government of Nova Scotia, news release of 29 April 2011",
+   "sourceUrl": "https://news.novascotia.ca/en/2011/04/29/new-immigration-strategy-will-help-employers-communities",
+   "proof": [
+    "29 april 2011",
+    "a target of 7,200 new immigrants by 2020"
+   ]
+  },
+  {
+   "id": "ns-dexter-protected",
+   "title": "Protect 13% of the province's land by 2015",
+   "wording": "will protect 13 per cent of the province's lands by 2015",
+   "how": "quote",
+   "made": "2013-08-01",
+   "deadline": "2015-12-31",
+   "category": "Environment",
+   "measure": {
+    "series": "protectedShareNS",
+    "kind": "level",
+    "target": 13,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2013-08-01",
+    "note": "He left office 12 weeks after this plan came out."
+   },
+   "source": "Government of Nova Scotia, news release of 1 August 2013",
+   "sourceUrl": "https://news.novascotia.ca/en/2013/08/01/province-surpass-land-protection-goal-protect-parks-future",
+   "proof": [
+    "1 august 2013",
+    "will protect 13 per cent of the province's lands by 2015"
+   ]
+  }
+ ]
+}

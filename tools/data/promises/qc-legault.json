@@ -1,0 +1,302 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "qc-legault",
+ "place": "qc",
+ "government": "Legault",
+ "party": "CAQ",
+ "from": "2018-10-18",
+ "to": "2026-04-15",
+ "promises": [
+  {
+   "id": "qc-legault-immigration",
+   "title": "Cut immigration by 20%",
+   "wording": "immigration levels: a 20% reduction, to welcome immigrants better",
+   "how": "translation",
+   "made": "2018-08-27",
+   "election": 2018,
+   "deadline": "2019-12-31",
+   "category": "Immigration",
+   "measure": {
+    "series": "immigrantsYearQC",
+    "kind": "changePct",
+    "target": -20,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2018-12-31",
+    "note": "Put in the campaign as about 40,000 people in 2019. Compares 2019 with 2018; the number has since risen again."
+   },
+   "source": "CAQ platform, 2018",
+   "sourceUrl": "https://www.poltext.org/sites/poltext.org/files/plateformesV2/Quebec/QC_PL_2018_CAQ_fr.pdf",
+   "proof": [
+    "seuils d.immigration une réduction de 20 % pour mieux accueillir les immigrants"
+   ],
+   "also": [
+    [
+     "https://ici.radio-canada.ca/nouvelle/1127459/engagements-coalition-avenir-quebec-election",
+     [
+      "réduire de 52 000 à 40 000 le nombre d.immigrants admis annuellement"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "qc-legault-school-tax",
+   "title": "Bring school tax down to the lowest rate",
+   "wording": "Over four years, gradually bring the school tax rate to $0.10 per $100 of property value, the lowest now in force.",
+   "how": "translation",
+   "made": "2018-08-27",
+   "election": 2018,
+   "deadline": "2022-10-18",
+   "category": "Tax",
+   "measure": {
+    "series": "qcSchoolTax",
+    "kind": "level",
+    "target": 10.54,
+    "unit": "cents",
+    "direction": "atMost",
+    "start": "2018-08-27",
+    "note": "The lowest rate in force in 2018, in the Laurentides region, was 10.54 cents, which the party rounded to 10. The four years are counted from the day it took office."
+   },
+   "source": "CAQ platform, 2018",
+   "sourceUrl": "https://www.poltext.org/sites/poltext.org/files/plateformesV2/Quebec/QC_PL_2018_CAQ_fr.pdf",
+   "proof": [
+    "sur une période de quatre ans, à ramener progressivement le taux de taxation scolaire à 0,10 \\$ par tranche de 100 \\$ d.évaluation foncière, soit le plus bas"
+   ]
+  },
+  {
+   "id": "qc-legault-kindergarten",
+   "title": "Open 5,000 kindergarten classes for 4-year-olds",
+   "wording": "It promised to open 5,000 classes for four-year-olds within five years.",
+   "how": "summary",
+   "made": "2018-08-25",
+   "election": 2018,
+   "deadline": "2023-10-18",
+   "category": "Education",
+   "measure": {
+    "series": "qcKindergarten4",
+    "kind": "level",
+    "target": 5000,
+    "unit": "classes",
+    "direction": "atLeast",
+    "start": "2018-08-25",
+    "note": "The government later lowered the goal to 2,600 classes by 2025–26. The five years are counted from the day it took office."
+   },
+   "source": "Global News, 22 February 2023",
+   "sourceUrl": "https://globalnews.ca/news/9504306/quebec-pre-kindergarten-shortfall-election-promise",
+   "proof": [
+    "originally promised to open 5,000 classes for four-year-olds within five years"
+   ]
+  },
+  {
+   "id": "qc-legault-child-care",
+   "title": "Create 37,000 child care places by 2024–25",
+   "wording": "commits to making 37,000 more subsidized places available by 2024–2025",
+   "how": "translation",
+   "made": "2021-10-21",
+   "deadline": "2025-03-31",
+   "category": "Child care",
+   "measure": {
+    "series": "qcChildCarePlaces",
+    "kind": "level",
+    "target": 37000,
+    "base": 0,
+    "unit": "places",
+    "direction": "atLeast",
+    "start": "2021-10-21",
+    "note": "Read as by the end of the 2024–25 budget year. The government's count includes places changed from unsubsidized ones."
+   },
+   "source": "Quebec plan to complete the child care network, 2021",
+   "sourceUrl": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/famille/publications-adm/guichet_unique/plan-action-grand-chantier.pdf",
+   "proof": [
+    "s.engage à rendre disponibles 37 000 places subventionnées additionnelles d.ici 2024-2025"
+   ]
+  },
+  {
+   "id": "qc-legault-emissions",
+   "title": "Cut emissions 37.5% below 1990 levels by 2030",
+   "wording": "reduce its greenhouse gas emissions by 37.5% by 2030 compared with their 1990 level",
+   "how": "translation",
+   "made": "2020-11-16",
+   "deadline": "2030-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "emissionsQC",
+    "kind": "level",
+    "targetOf": {
+     "series": "emissionsQC",
+     "date": "1990-12-31",
+     "times": 0.625
+    },
+    "baseOf": {
+     "series": "emissionsQC",
+     "date": "1990-12-31"
+    },
+    "unit": "Mt",
+    "direction": "atMost",
+    "start": "2020-11-16",
+    "note": "The previous government set this target in 2015. Quebec's own count also subtracts credits bought in the carbon market; this one doesn't."
+   },
+   "source": "Government of Quebec, 2030 Plan for a Green Economy",
+   "sourceUrl": "https://www.quebec.ca/nouvelles/actualites/details/le-gouvernement-du-quebec-lance-le-plan-pour-une-economie-verte-2030/",
+   "proof": [
+    "37,5 % d.ici 2030 par rapport à leur niveau de 1990"
+   ]
+  },
+  {
+   "id": "qc-legault-electric-cars",
+   "title": "Get 1.5 million electric cars on the road by 2030",
+   "wording": "The government's goal is to see 1.5 million electric vehicles on Quebec's roads in 2030.",
+   "how": "translation",
+   "made": "2020-11-16",
+   "deadline": "2030-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "qcElectricCars",
+    "kind": "level",
+    "target": 1500000,
+    "unit": "vehicles",
+    "direction": "atLeast",
+    "start": "2020-11-16"
+   },
+   "source": "Government of Quebec, 19 May 2021",
+   "sourceUrl": "https://www.quebec.ca/nouvelles/actualites/details/le-quebec-franchit-le-cap-des-100-000-vehicules-electriques-et-hybrides-rechargeables-31556",
+   "proof": [
+    "objectif de voir 1,5 million de ve sur les routes du québec en 2030"
+   ]
+  },
+  {
+   "id": "qc-legault-electric-cars-2023",
+   "title": "Get 2 million electric cars on the road by 2030",
+   "wording": "two million electric cars will be on Quebec's roads in 2030",
+   "how": "translation",
+   "made": "2023-04-21",
+   "deadline": "2030-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "qcElectricCars",
+    "kind": "level",
+    "target": 2000000,
+    "unit": "vehicles",
+    "direction": "atLeast",
+    "start": "2023-04-21",
+    "note": "This raised the earlier goal."
+   },
+   "source": "Government of Quebec, 21 April 2023",
+   "sourceUrl": "https://www.quebec.ca/nouvelles/actualites/details/norme-vehicules-zero-emission-le-gouvernement-veut-augmenter-loffre-de-vehicules-electriques-au-quebec-47226",
+   "proof": [
+    "deux millions de voitures électriques circuleront sur les routes du québec en 2030",
+    "21 avril 2023"
+   ]
+  },
+  {
+   "id": "qc-legault-income-tax",
+   "title": "Cut the lowest income tax rate by one point",
+   "wording": "reducing the first two tax brackets by 1% from 2023",
+   "how": "translation",
+   "made": "2022-09-13",
+   "election": 2022,
+   "deadline": "2023-12-31",
+   "category": "Tax",
+   "measure": {
+    "series": "qcLowestRate",
+    "kind": "level",
+    "target": 14,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2022-09-13",
+    "note": "Checks the first bracket, which went from 15% to 14%. The second went from 20% to 19% the same day."
+   },
+   "source": "CAQ financial framework, 2022",
+   "sourceUrl": "https://coalitionavenirquebec.org/wp-content/uploads/2022/09/caq-cadre-financier-coalition-avenir-quebec-2022-13-sept.pdf",
+   "proof": [
+    "réduisant les deux premiers paliers d.imposition de 1 % dès 2023"
+   ],
+   "also": [
+    [
+     "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Budget/2324/Budget2324_AdditionalInfo.pdf",
+     [
+      "from 20% to 19%"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "qc-legault-seniors",
+   "title": "Give people aged 70 and over up to $2,000 a year",
+   "wording": "increase support from $411 to $2,000 for people aged 70 and over",
+   "how": "translation",
+   "made": "2022-09-13",
+   "election": 2022,
+   "category": "Cost of living",
+   "measure": {
+    "series": "qcSeniorsCredit",
+    "kind": "level",
+    "target": 2000,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2022-09-13",
+    "note": "The credit shrinks as income rises. The increase was applied back to the 2022 tax year."
+   },
+   "source": "CAQ financial framework, 2022",
+   "sourceUrl": "https://coalitionavenirquebec.org/wp-content/uploads/2022/09/caq-cadre-financier-coalition-avenir-quebec-2022-13-sept.pdf",
+   "proof": [
+    "411 \\$ à 2 000 \\$"
+   ]
+  },
+  {
+   "id": "qc-legault-balance",
+   "title": "Balance the budget by 2027–28",
+   "wording": "a return to a balanced budget in 2027–28",
+   "how": "translation",
+   "made": "2022-09-13",
+   "election": 2022,
+   "deadline": "2028-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceQC",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2022-09-13"
+   },
+   "source": "CAQ financial framework, 2022",
+   "sourceUrl": "https://coalitionavenirquebec.org/wp-content/uploads/2022/09/caq-cadre-financier-coalition-avenir-quebec-2022-13-sept.pdf",
+   "proof": [
+    "retour à l.équilibre budgétaire en 2027- ?28"
+   ]
+  },
+  {
+   "id": "qc-legault-hydro",
+   "title": "Hold household power rate rises to 3% a year",
+   "wording": "a cap of 3% on government rates for the next four years",
+   "how": "translation",
+   "made": "2022-09-17",
+   "election": 2022,
+   "deadline": "2026-04-01",
+   "category": "Cost of living",
+   "measure": {
+    "series": "qcHydroRise",
+    "kind": "every",
+    "target": 3,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2022-09-17",
+    "note": "Judged on the four yearly rises from April 2023 to April 2026. Checks household electricity, the biggest of the rates covered. Business rates rose by more."
+   },
+   "source": "CAQ platform, 2022",
+   "sourceUrl": "https://coalitionavenirquebec.org/wp-content/uploads/2022/09/17-sept-caq-plateforme-coalition-avenir-quebec-2022.pdf",
+   "proof": [
+    "plafonnement des tarifs gouvernementaux a un maximum de 3 % pour les quatre prochaines années"
+   ],
+   "also": [
+    [
+     "https://www.quebec.ca/nouvelles/actualites/details/adoption-du-projet-de-loi-no-2-hausse-des-tarifs-dhydro-quebec-limitee-a-3-pour-les-quebecois-45784",
+     [
+      "plafond de 3 %"
+     ]
+    ]
+   ]
+  }
+ ]
+}

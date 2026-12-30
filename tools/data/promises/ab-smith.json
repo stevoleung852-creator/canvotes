@@ -52,6 +52,114 @@
    "proof": [
     "a heritage fund of between \\$250 and \\$400 billion dollars by the year 2050"
    ]
+  },
+  {
+   "id": "ab-smith-oil",
+   "title": "Six million barrels of oil a day by 2030",
+   "wording": "Produce 6 million barrels of oil per day by 2030 with an increase to 8 million barrels per day by 2035.",
+   "how": "quote",
+   "made": "2025-11-27",
+   "deadline": "2030-12-31",
+   "category": "Energy",
+   "measure": {
+    "series": "abOil",
+    "kind": "level",
+    "target": 6,
+    "unit": "million barrels a day",
+    "direction": "atLeast",
+    "start": "2025-11-27",
+    "note": "Crude oil of all kinds, oil sands included. Output varies through the year with maintenance."
+   },
+   "source": "Alberta government, on its agreement with Ottawa",
+   "sourceUrl": "https://www.alberta.ca/federal-provincial-energy-partnership",
+   "proof": [
+    "the goal is to produce 6 million barrels of oil per day by 2030 with an increase to 8 million barrels per day by 2035"
+   ]
+  },
+  {
+   "id": "ab-smith-tourism",
+   "title": "Visitor spending of $25 billion by 2035",
+   "wording": "Grow the visitor economy to $25 billion in annual spending by 2035.",
+   "how": "quote",
+   "made": "2024-02-14",
+   "deadline": "2035-12-31",
+   "category": "Economy",
+   "measure": {
+    "series": "abTourism",
+    "kind": "level",
+    "target": 25,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2024-02-14",
+    "note": "In dollars of the day, so price rises count towards it."
+   },
+   "source": "Alberta tourism strategy",
+   "sourceUrl": "https://www.alberta.ca/alberta-tourism-strategy",
+   "proof": [
+    "grow the visitor economy to \\$25 billion in annual spending by 2035"
+   ],
+   "also": [
+    [
+     "https://edmonton.ctvnews.ca/growing-rural-tourism-increasing-air-and-road-access-part-of-new-alberta-tourism-strategy-1.6769103",
+     [
+      "published: february 14, 2024"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ab-smith-child-care",
+   "title": "$10-a-day child care by 2026",
+   "wording": "All Albertans have access to $10-a-day daycare by 2026.",
+   "how": "quote",
+   "made": "2023-04-17",
+   "election": 2023,
+   "deadline": "2026-12-31",
+   "category": "Child care",
+   "measure": {
+    "series": "abChildCareFee",
+    "kind": "level",
+    "target": 10,
+    "unit": "$ a day",
+    "direction": "atMost",
+    "start": "2023-04-17"
+   },
+   "source": "United Conservative Party",
+   "sourceUrl": "https://unitedconservative.ca/annoucement/childcare/",
+   "proof": [
+    "access to \\$10-a-day daycare by 2026"
+   ],
+   "also": [
+    [
+     "https://lethbridgenewsnow.com/?p=532999",
+     [
+      "april 17, 2023"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ab-smith-balance",
+   "title": "Balanced budgets required by law",
+   "wording": "Create legislation requiring balanced budgets.",
+   "how": "summary",
+   "made": "2023-02-28",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceAB",
+    "kind": "every",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2023-04-01",
+    "note": "Every full year from 2023–24. The law lets the government run a deficit after an emergency, a disaster or a sharp fall in revenue."
+   },
+   "source": "Global News, on Budget 2023",
+   "sourceUrl": "https://globalnews.ca/news/9518244/alberta-budget-2023-balanced-legislation",
+   "proof": [
+    "province to create legislation requiring balanced budgets",
+    "posted february 28, 2023"
+   ]
   }
  ]
 }

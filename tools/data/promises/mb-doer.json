@@ -1,0 +1,99 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "mb-doer",
+ "place": "mb",
+ "government": "Doer",
+ "party": "NDP",
+ "from": "1999-10-05",
+ "to": "2009-10-19",
+ "promises": [
+  {
+   "id": "mb-doer-corporate-tax",
+   "title": "Cut the corporate tax rate to 12% by July 2009",
+   "wording": "The general rate will fall to 13% in July 2008, then to 12% effective July 1, 2009.",
+   "how": "summary",
+   "made": "2007-04-04",
+   "deadline": "2009-07-01",
+   "category": "Tax",
+   "measure": {
+    "series": "corporateRateMB",
+    "kind": "level",
+    "target": 12,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2007-04-04"
+   },
+   "source": "Manitoba budget 2007, as summarized by TaxTips.ca",
+   "sourceUrl": "https://www.taxtips.ca/mbtax/budget-2007.htm",
+   "proof": [
+    "from 14% to 13% effective july 1, 2008, then to 12% effective july 1, 2009"
+   ]
+  },
+  {
+   "id": "mb-doer-small-business",
+   "title": "Cut the small business tax rate to 1% by 2009",
+   "wording": "The small business rate will fall to 2% in January 2008, and to 1% effective January 1, 2009.",
+   "how": "summary",
+   "made": "2007-04-04",
+   "deadline": "2009-01-01",
+   "category": "Tax",
+   "measure": {
+    "series": "smallBusinessMB",
+    "kind": "level",
+    "target": 1,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2007-04-04"
+   },
+   "source": "Manitoba budget 2007, as summarized by TaxTips.ca",
+   "sourceUrl": "https://www.taxtips.ca/mbtax/budget-2007.htm",
+   "proof": [
+    "from 3% to 2% effective january 1, 2008, and to 1% effective january 1, 2009"
+   ]
+  },
+  {
+   "id": "mb-doer-emissions",
+   "title": "Cut emissions 6% below 1990 by 2012",
+   "wording": "Manitoba's climate law set a goal of cutting emissions to 6 per cent below 1990 levels by 2012.",
+   "how": "summary",
+   "made": "2008-04-11",
+   "deadline": "2012-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "emissionsMB",
+    "kind": "level",
+    "target": 17.5,
+    "unit": "Mt",
+    "direction": "atMost",
+    "start": "2008-04-11",
+    "note": "The auditor general put the goal at 17.5 million tonnes. Judged on the last year before Doer left. In 2012 Manitoba emitted about 20.6 million tonnes."
+   },
+   "source": "CBC News, 6 December 2011",
+   "sourceUrl": "https://www.cbc.ca/lite/story/1.1067180",
+   "proof": [
+    "to cut emissions to 6 per cent below 1990 levels by 2012"
+   ],
+   "also": [
+    [
+     "https://amp.cbc.ca/lite/story/1.4371662",
+     [
+      "17\\.5 megatonnes"
+     ]
+    ],
+    [
+     "https://www.electricityforum.com/news-archive/apr08/ManitobaKyotobillfirstinCanada",
+     [
+      "first province to legislate its commitment"
+     ]
+    ],
+    [
+     "https://www.mondaq.com/canada/energy-law/59680/government-of-manitoba-proposes-legislation-of-kyoto-commitment",
+     [
+      "on april 11 2008",
+      "at least 6% less than manitoba's total 1990 ghg emissions"
+     ]
+    ]
+   ]
+  }
+ ]
+}

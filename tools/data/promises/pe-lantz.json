@@ -30,6 +30,163 @@
     "grow housing starts to new levels towards the required average annual 2,000 units",
     "september 2025"
    ]
+  },
+  {
+   "id": "pe-lantz-basic",
+   "title": "Raise the tax-free basic amount to $15,000",
+   "wording": "The 2025 budget said the basic personal amount would rise to $14,650 for 2025 and $15,000 for 2026.",
+   "how": "summary",
+   "made": "2025-04-10",
+   "deadline": "2026-01-01",
+   "category": "Tax",
+   "measure": {
+    "series": "peBasicAmount",
+    "kind": "level",
+    "target": 15000,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2025-04-10",
+    "note": "In effect from 1 January 2026. The previous government had promised $15,000 within four years in 2023."
+   },
+   "source": "EY summary of the Prince Edward Island budget 2025–26",
+   "sourceUrl": "https://taxnews.ey.com/news/2025-0902",
+   "proof": [
+    "to ca\\$14,650 and to ca\\$15,000 for 2025 and 2026",
+    "on 10 april 2025"
+   ]
+  },
+  {
+   "id": "pe-lantz-corporate",
+   "title": "Cut the corporate tax rate to 15%",
+   "wording": "The budget proposes to decrease the general corporate income tax rate from 16% to 15%, effective 1 July 2025.",
+   "how": "summary",
+   "made": "2025-04-10",
+   "deadline": "2025-07-01",
+   "category": "Tax",
+   "measure": {
+    "series": "peCorporateRate",
+    "kind": "level",
+    "target": 15,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2025-04-10",
+    "note": "The general rate, paid on profits above the small business limit."
+   },
+   "source": "EY summary of the Prince Edward Island budget 2025–26",
+   "sourceUrl": "https://taxnews.ey.com/news/2025-0902",
+   "proof": [
+    "effective 1 july 2025, the budget proposes to decrease the general corporate income tax rate from 16% to 15%"
+   ]
+  },
+  {
+   "id": "pe-lantz-small-business",
+   "title": "Raise the small business limit to $600,000",
+   "wording": "The budget proposes to increase the $500,000 small-business limit to $600,000, effective 1 July 2025.",
+   "how": "summary",
+   "made": "2025-04-10",
+   "deadline": "2025-07-01",
+   "category": "Tax",
+   "measure": {
+    "series": "peSmallBusinessLimit",
+    "kind": "level",
+    "target": 600000,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2025-04-10",
+    "note": "Profits up to this limit are taxed at the 1% small business rate instead of the general rate."
+   },
+   "source": "EY summary of the Prince Edward Island budget 2025–26",
+   "sourceUrl": "https://taxnews.ey.com/news/2025-0902",
+   "proof": [
+    "increase the ca\\$500,000 small-business limit to ca\\$600,000"
+   ]
+  },
+  {
+   "id": "pe-lantz-minimum-wage-17",
+   "title": "Raise the minimum wage to $17 by April 2026",
+   "wording": "The minimum wage will rise to $16.50 by 1 October 2025, then to $17 an hour on 1 April 2026.",
+   "how": "summary",
+   "made": "2025-04-15",
+   "deadline": "2026-04-01",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "peMinimumWage",
+    "kind": "level",
+    "target": 17,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2025-04-15",
+    "note": "The government sets the rate after a yearly recommendation from the Employment Standards Board. Dated by the news report."
+   },
+   "source": "HCAMag, 15 April 2025",
+   "sourceUrl": "https://www.hcamag.com/ca/specialization/leadership/province-announces-1-increase-to-minimum-wage-rate-over-next-year/532291",
+   "proof": [
+    "the minimum pay will be \\$17 per hour effective april 1, 2026",
+    "15 apr\\. 2025"
+   ]
+  },
+  {
+   "id": "pe-lantz-minimum-wage-1760",
+   "title": "Raise the minimum wage to $17.60 by April 2027",
+   "wording": "The minimum wage will rise to $17.30 on 1 October 2026 and to $17.60 on 1 April 2027.",
+   "how": "summary",
+   "made": "2026-04-02",
+   "deadline": "2027-04-01",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "peMinimumWage",
+    "kind": "level",
+    "target": 17.6,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2026-04-02",
+    "note": "The first step, to $17.30, took effect on 1 October 2026. Dated by the news report."
+   },
+   "source": "To Do Canada, 2 April 2026",
+   "sourceUrl": "https://www.todocanada.ca/p-e-i-sets-path-to-17-60-minimum-wage-by-2027/",
+   "proof": [
+    "on april 1, 2027, it will increase again to \\$17\\.60 per hour",
+    "april 2, 2026"
+   ],
+   "also": [
+    [
+     "https://www.cfib-fcei.ca/en/media/pei-minimum-wage-rises-to-17.30-remains-highest-in-atlantic-canada",
+     [
+      "another increase to \\$17\\.60 already scheduled for april 1, 2027"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "pe-lantz-top-rate",
+   "title": "Create a 20% tax rate on income over $200,000",
+   "wording": "Beginning this year, a new personal income tax bracket will apply to income over $200,000.",
+   "how": "quote",
+   "made": "2026-04-14",
+   "category": "Tax",
+   "measure": {
+    "series": "peTopRate",
+    "kind": "level",
+    "target": 20,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2025-12-31",
+    "note": "The budget papers first gave a start date of January 2027. The government corrected that to 1 January 2026, so the rate covers all of 2026."
+   },
+   "source": "Prince Edward Island Budget Address 2026",
+   "sourceUrl": "https://www.princeedwardisland.ca/en/information/finance-and-affordability/budget-address-2026",
+   "proof": [
+    "beginning this year, a new personal income tax bracket will apply to income over \\$200,000"
+   ],
+   "also": [
+    [
+     "https://assets.kpmg.com/content/dam/kpmgsites/ca/pdf/tnf/2026/04/ca-pei-rolls-back-effective-date-of-new-top-personal-tax-rate.pdf.coredownload.inline.pdf",
+     [
+      "new 20% top personal income tax rate on income over \\$200,000 is effective january 1, 2026",
+      "announced on april 14, 2026"
+     ]
+    ]
+   ]
   }
  ]
 }

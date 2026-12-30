@@ -1,0 +1,256 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "on-wynne",
+ "place": "on",
+ "government": "Wynne",
+ "party": "LIB",
+ "from": "2013-02-11",
+ "to": "2018-06-06",
+ "promises": [
+  {
+   "id": "on-wynne-balance",
+   "title": "Balance the budget by 2017–18",
+   "wording": "continued commitment to balance the budget by 2017–18",
+   "how": "quote",
+   "made": "2016-02-25",
+   "deadline": "2018-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceON",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2016-02-25",
+    "note": "The government first set this date in 2010 and repeated it each year. It presented a balanced budget for that year; the official figure used here, updated since, shows a deficit."
+   },
+   "source": "Ontario Budget 2016, Chapter 2",
+   "sourceUrl": "https://budget.ontario.ca/2016/chapter-2a.html",
+   "proof": [
+    "continued commitment to balance the budget by 2017-18"
+   ]
+  },
+  {
+   "id": "on-wynne-minimum-wage-14",
+   "title": "Raise the minimum wage to $14 in January 2018",
+   "wording": "The minimum wage would go up, rising to $14 an hour on Jan. 1, 2018.",
+   "how": "summary",
+   "made": "2017-05-30",
+   "deadline": "2018-01-01",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "onMinimumWage",
+    "kind": "level",
+    "target": 14,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2017-05-30"
+   },
+   "source": "CBC News, 30 May 2017",
+   "sourceUrl": "https://www.cbc.ca/1.4137339",
+   "proof": [
+    "rising to \\$14 an hour on jan\\. 1, 2018"
+   ]
+  },
+  {
+   "id": "on-wynne-minimum-wage-15",
+   "title": "Raise the minimum wage to $15 by January 2019",
+   "wording": "The minimum wage would rise to $15 an hour by Jan. 1, 2019.",
+   "how": "summary",
+   "made": "2017-05-30",
+   "deadline": "2019-01-01",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "onMinimumWage",
+    "kind": "level",
+    "target": 15,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2017-05-30",
+    "note": "The next government cancelled this step before it took effect."
+   },
+   "source": "CBC News, 30 May 2017",
+   "sourceUrl": "https://www.cbc.ca/1.4137339",
+   "proof": [
+    "\\$15 an hour by jan\\. 1, 2019"
+   ]
+  },
+  {
+   "id": "on-wynne-small-business",
+   "title": "Cut the small business tax rate to 3.5%",
+   "wording": "from 4.5 per cent to 3.5 per cent, effective January 1, 2018",
+   "how": "quote",
+   "made": "2017-11-14",
+   "deadline": "2018-01-01",
+   "category": "Tax",
+   "measure": {
+    "series": "onSmallBusinessRate",
+    "kind": "level",
+    "target": 3.5,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2017-11-14"
+   },
+   "source": "Ontario Economic Outlook 2017, Chapter 5",
+   "sourceUrl": "https://budget.ontario.ca/2017/fallstatement/chapter-5a.html",
+   "proof": [
+    "from 4\\.5 per cent to 3\\.5 per cent, effective january 1, 2018"
+   ],
+   "also": [
+    [
+     "https://www.cbc.ca/1.4401555",
+     [
+      "nov\\. 14, 2017"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "on-wynne-auto-insurance",
+   "title": "Cut car insurance rates by 15% by August 2015",
+   "wording": "The Liberals promised in 2013 to cut auto insurance premiums an average of 15 per cent by August 2015.",
+   "how": "summary",
+   "made": "2013-05-02",
+   "deadline": "2015-08-31",
+   "category": "Cost of living",
+   "measure": {
+    "series": "onAutoInsurance",
+    "kind": "level",
+    "target": -15,
+    "base": 0,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2013-05-02",
+    "note": "Dated to the 2013 budget. The last figure before the deadline is from June 2015."
+   },
+   "source": "CBC News",
+   "sourceUrl": "https://www.cbc.ca/news/canada/toronto/auto-insurance-rates-1.3939215",
+   "proof": [
+    "promised in 2013 to cut auto insurance premiums an average of 15 per cent by august 2015"
+   ]
+  },
+  {
+   "id": "on-wynne-hydro",
+   "title": "Cut household power bills by 25%",
+   "wording": "a proposal to reduce electricity bills for all residential customers by an average of 25%, starting in the summer of 2017",
+   "how": "summary",
+   "made": "2017-03-02",
+   "category": "Cost of living",
+   "measure": {
+    "series": "onHydroCut",
+    "kind": "level",
+    "target": -25,
+    "base": 0,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2017-03-02",
+    "note": "Part of the cut was paid for by borrowing, to be repaid through later bills."
+   },
+   "source": "Financial Accountability Office of Ontario",
+   "sourceUrl": "https://fao-on.org/en/report/Fair_hydro/",
+   "proof": [
+    "reduce electricity bills for all residential customers by an average of 25%, starting in the summer of 2017"
+   ],
+   "also": [
+    [
+     "https://www.airdberlis.com/insights/publications/publication/ontario-announces-fair-hydro-plan-to-reduce-electricity-bills",
+     [
+      "on march 2, 2017, premier wynne announced the fair hydro plan"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "on-wynne-emissions-2020",
+   "title": "Cut emissions 15% below 1990 levels by 2020",
+   "wording": "15 per cent below 1990 levels by 2020 and 37 per cent below 1990 levels by 2030",
+   "how": "quote",
+   "made": "2015-11-24",
+   "deadline": "2020-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "emissionsON",
+    "kind": "level",
+    "targetOf": {
+     "series": "emissionsON",
+     "date": "1990-12-31",
+     "times": 0.85
+    },
+    "baseOf": {
+     "series": "emissionsON",
+     "date": "1990-12-31"
+    },
+    "unit": "Mt",
+    "direction": "atMost",
+    "start": "2015-11-24",
+    "note": "The 2020 goal dates from 2007; this strategy kept it."
+   },
+   "source": "Ontario's Climate Change Strategy",
+   "sourceUrl": "https://www.ontario.ca/files/2025-10/climate-change-strategy-en.pdf",
+   "proof": [
+    "15 per cent below 1990 levels by 2020 and 37 per cent below 1990 levels by 2030"
+   ]
+  },
+  {
+   "id": "on-wynne-emissions-2030",
+   "title": "Cut emissions 37% below 1990 levels by 2030",
+   "wording": "37 per cent below 1990 levels by 2030",
+   "how": "quote",
+   "made": "2015-05-14",
+   "deadline": "2030-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "emissionsON",
+    "kind": "level",
+    "targetOf": {
+     "series": "emissionsON",
+     "date": "1990-12-31",
+     "times": 0.63
+    },
+    "baseOf": {
+     "series": "emissionsON",
+     "date": "1990-12-31"
+    },
+    "unit": "Mt",
+    "direction": "atMost",
+    "start": "2015-05-14"
+   },
+   "source": "Ontario's Climate Change Strategy",
+   "sourceUrl": "https://www.ontario.ca/files/2025-10/climate-change-strategy-en.pdf",
+   "proof": [
+    "37 per cent below 1990 levels by 2030"
+   ],
+   "also": [
+    [
+     "https://www.cbc.ca/lite/story/1.3074911",
+     [
+      "37 per cent"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "on-wynne-child-benefit",
+   "title": "Raise the child benefit to $1,310 in July 2014",
+   "wording": "increase will take effect in July 2014, raising the Ontario Child Benefit by another $100 per year to $1,310 per child per year",
+   "how": "quote",
+   "made": "2013-12-31",
+   "deadline": "2014-07-31",
+   "category": "Poverty",
+   "measure": {
+    "series": "onChildBenefit",
+    "kind": "level",
+    "target": 1310,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2013-12-31",
+    "note": "The report covers 2013 and has no exact date, so the end of 2013 is shown. The last government first set this goal in 2008."
+   },
+   "source": "Ontario Poverty Reduction Strategy, 2013 report",
+   "sourceUrl": "https://www.ontario.ca/files/2025-04/2013-annual-report.pdf",
+   "proof": [
+    "increase will take effect in july 2014, raising the ontario child benefit by another \\$100 per year to \\$1,310 per child per year"
+   ]
+  }
+ ]
+}

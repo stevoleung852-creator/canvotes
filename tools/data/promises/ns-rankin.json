@@ -1,0 +1,60 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "ns-rankin",
+ "place": "ns",
+ "government": "Rankin",
+ "party": "LIB",
+ "from": "2021-02-23",
+ "to": "2021-08-31",
+ "promises": [
+  {
+   "id": "ns-rankin-balance",
+   "title": "Balance the budget in four years",
+   "wording": "providing a path to balance in four years",
+   "how": "quote",
+   "made": "2021-03-25",
+   "deadline": "2025-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceNS",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2021-03-25",
+    "note": "Four years is read as 2024–25. He left office five months after this budget."
+   },
+   "source": "Government of Nova Scotia, Budget 2021–22 news release",
+   "sourceUrl": "https://news.novascotia.ca/en/2021/03/25/government-releases-budget-2021-22-fair-and-prosperous-future-path-balance",
+   "proof": [
+    "25 march 2021",
+    "providing a path to balance in four years"
+   ]
+  },
+  {
+   "id": "ns-rankin-electricity",
+   "title": "Get 80% of electricity from renewables by 2030",
+   "wording": "80 per cent of the province's energy come from renewable sources by that time",
+   "how": "summary",
+   "made": "2021-08-03",
+   "election": 2021,
+   "deadline": "2030-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "renewableShareNS",
+    "kind": "level",
+    "target": 80,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2021-08-03",
+    "note": "Judged on electricity: the promise was made with one to stop burning coal for power by 2030. The next government put the same target in law."
+   },
+   "source": "Liberal platform 2021, as reported by Global News",
+   "sourceUrl": "https://globalnews.ca/news/8081970/ns-liberals-environmental-platform/amp",
+   "proof": [
+    "posted august 3, 2021",
+    "to have 80 per cent of the province's energy come from renewable sources by that time"
+   ]
+  }
+ ]
+}

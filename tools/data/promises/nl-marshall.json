@@ -1,0 +1,65 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "nl-marshall",
+ "place": "nl",
+ "government": "Marshall",
+ "party": "PC",
+ "from": "2014-01-24",
+ "to": "2014-09-26",
+ "promises": [
+  {
+   "id": "nl-marshall-smallbusiness",
+   "title": "Cut the small business tax rate to 3%",
+   "wording": "effective July 1, 2014, the Provincial Government will decrease the small business corporate income tax rate to three per cent",
+   "how": "quote",
+   "made": "2014-03-27",
+   "deadline": "2014-07-01",
+   "category": "Tax",
+   "measure": {
+    "series": "nlSmallBusinessRate",
+    "kind": "level",
+    "target": 3,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2014-03-27"
+   },
+   "source": "Government of Newfoundland and Labrador, news release of 27 March 2014",
+   "sourceUrl": "https://www.releases.gov.nl.ca/releases/2014/fin/0327n04.htm",
+   "proof": [
+    "march 27, 2014",
+    "effective july 1, 2014, the provincial government will decrease the small business corporate income tax rate to three per cent"
+   ]
+  },
+  {
+   "id": "nl-marshall-surplus",
+   "title": "Return to a surplus in 2015–16",
+   "wording": "We will return to surplus in 2015-16, and we expect to continue in surplus in 2016-17 also.",
+   "how": "quote",
+   "made": "2014-03-27",
+   "deadline": "2016-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceNL",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2014-03-27",
+    "note": "The goal was first set in the 2013 budget. He left office six months after repeating it."
+   },
+   "source": "Newfoundland and Labrador Budget 2014, budget speech",
+   "sourceUrl": "https://www.releases.gov.nl.ca/releases/2014/fin/0327n01.htm",
+   "proof": [
+    "we will return to surplus in 2015-16, and we expect to continue in surplus in 2016-17 also"
+   ],
+   "also": [
+    [
+     "https://www.releases.gov.nl.ca/releases/2014/fin/0327n04.htm",
+     [
+      "march 27, 2014"
+     ]
+    ]
+   ]
+  }
+ ]
+}

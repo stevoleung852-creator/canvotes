@@ -1,0 +1,190 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "nb-graham",
+ "place": "nb",
+ "government": "Graham",
+ "party": "LIB",
+ "from": "2006-10-03",
+ "to": "2010-10-12",
+ "promises": [
+  {
+   "id": "nb-graham-gas-tax",
+   "title": "Cut the gas tax by 3.8 cents a litre",
+   "wording": "An immediate cut of 3.8 cents per litre from the provincial gasoline tax.",
+   "how": "quote",
+   "made": "2006-09-18",
+   "election": 2006,
+   "category": "Tax",
+   "measure": {
+    "series": "nbGasTax",
+    "kind": "level",
+    "target": 10.7,
+    "unit": "cents a litre",
+    "direction": "atMost",
+    "start": "2006-09-18",
+    "note": "The cut took the tax from 14.5 to 10.7 cents a litre the day after the government took office. The next government raised it in 2011."
+   },
+   "source": "CBC News, 18 September 2006",
+   "sourceUrl": "https://www.cbc.ca/news/canada/new-brunswick/liberals-topple-lord-s-tories-in-new-brunswick-1.609194",
+   "proof": [
+    "an immediate cut of 3\\.8 cents per litre from the provincial gasoline tax",
+    "sept\\. 18, 2006"
+   ]
+  },
+  {
+   "id": "nb-graham-first-year-grant",
+   "title": "Give first-year university students $2,000",
+   "wording": "A bursary of $2,000 to first-year university students.",
+   "how": "quote",
+   "made": "2006-09-18",
+   "election": 2006,
+   "category": "Education",
+   "measure": {
+    "series": "nbFirstYearGrant",
+    "kind": "level",
+    "target": 2000,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2006-09-18",
+    "note": "Announced in December 2006 for students starting the next year. It covered new students at the province’s four public universities."
+   },
+   "source": "CBC News, 18 September 2006",
+   "sourceUrl": "https://www.cbc.ca/news/canada/new-brunswick/liberals-topple-lord-s-tories-in-new-brunswick-1.609194",
+   "proof": [
+    "a bursary of \\$2,000 to first-year university students"
+   ],
+   "also": [
+    [
+     "https://legnb.ca/content/house_business/56/1/throne_speech/speech-e.pdf",
+     [
+      "grants were created for first-year university students"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "nb-graham-population",
+   "title": "Add 100,000 people by 2026",
+   "wording": "Your government is committed to achieve a net population increase of 100,000 people by 2026.",
+   "how": "quote",
+   "made": "2007-11-27",
+   "deadline": "2026-12-31",
+   "category": "Population",
+   "measure": {
+    "series": "populationNB",
+    "kind": "change",
+    "target": 100000,
+    "unit": "people",
+    "direction": "atLeast",
+    "start": "2007-11-27",
+    "note": "Part of the plan to make the province self-sufficient by 2026. Counted from the population when this throne speech was read."
+   },
+   "source": "New Brunswick Speech from the Throne, 27 November 2007",
+   "sourceUrl": "https://www.legnb.ca/content/house_business/56/2/throne_speech/SFT2007-2008-e.pdf",
+   "proof": [
+    "committed to achieve a net population increase of 100,000 people by 2026",
+    "november 27, 2007"
+   ]
+  },
+  {
+   "id": "nb-graham-minimum-wage",
+   "title": "Raise the minimum wage to $7.75 by April 2008",
+   "wording": "By April of next year the minimum wage will have gone up by $1.05, to $7.75 an hour.",
+   "how": "summary",
+   "made": "2007-11-27",
+   "deadline": "2008-04-30",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "nbMinimumWage",
+    "kind": "level",
+    "target": 7.75,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2007-11-27",
+    "note": "The last step, from $7.25 to $7.75, took effect on 31 March 2008."
+   },
+   "source": "New Brunswick Speech from the Throne, 27 November 2007",
+   "sourceUrl": "https://www.legnb.ca/content/house_business/56/2/throne_speech/SFT2007-2008-e.pdf",
+   "proof": [
+    "increased the minimum wage by \\$1\\.05, to \\$7\\.75 per hour"
+   ]
+  },
+  {
+   "id": "nb-graham-top-rate",
+   "title": "Cut the top income tax rate to 12% by 2012",
+   "wording": "Four personal income tax rates will be replaced by two, 9% and 12%, by 2012.",
+   "how": "summary",
+   "made": "2009-03-17",
+   "deadline": "2012-01-01",
+   "category": "Tax",
+   "measure": {
+    "series": "nbTopTaxRate",
+    "kind": "level",
+    "target": 12,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2009-03-17",
+    "note": "The rate fell from 17.95% in 2008 to 14.3% in 2010. The next government stopped the later cuts, so the 12% rate never took effect."
+   },
+   "source": "National Post, on the 2009 New Brunswick budget",
+   "sourceUrl": "https://www.aims.ca/in-the-media/n-b-cuts-taxes-runs-deficit-to-spur-economy/",
+   "proof": [
+    "to two rates of 9% and 12% by 2012"
+   ],
+   "also": [
+    [
+     "https://www.taxtips.ca/nbtax/budget2009.htm",
+     [
+      "in 2012, the four-bracket structure will be replaced with two brackets"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "nb-graham-corporate-rate",
+   "title": "Cut the general business tax rate to 8% by 2012",
+   "wording": "Effective July 1, 2012, the tax payable by a corporation is 8% of its taxable income earned in New Brunswick.",
+   "how": "summary",
+   "made": "2009-03-17",
+   "deadline": "2012-07-01",
+   "category": "Tax",
+   "measure": {
+    "series": "nbCorporateRate",
+    "kind": "level",
+    "target": 8,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2009-03-17",
+    "note": "Set in law in steps from 13%: 12%, 11%, 10%, then 8%. The first two took effect under this government. The next one stopped at 10%."
+   },
+   "source": "Bill 46, An Act to Amend the New Brunswick Income Tax Act, 2009",
+   "sourceUrl": "https://legnb.ca/content/house_business/56/3/bills/Bill-46-e.htm",
+   "proof": [
+    "effective july 1, 2012, the tax payable by a corporation under this part for a taxation year is 8% of"
+   ]
+  },
+  {
+   "id": "nb-graham-balance",
+   "title": "Balance the budget by 2012-13",
+   "wording": "The government outlined a plan to return to balanced budgets by 2012-13.",
+   "how": "summary",
+   "made": "2009-03-17",
+   "deadline": "2013-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceNB",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2009-03-17",
+    "note": "A plan made during the 2008-09 financial crisis. The government left office two and a half years before the target year ended."
+   },
+   "source": "National Post, on the 2009 New Brunswick budget",
+   "sourceUrl": "https://www.aims.ca/in-the-media/n-b-cuts-taxes-runs-deficit-to-spur-economy/",
+   "proof": [
+    "outlined a plan to return to balanced budgets by 2012-13"
+   ]
+  }
+ ]
+}

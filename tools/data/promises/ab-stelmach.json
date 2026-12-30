@@ -1,0 +1,88 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "ab-stelmach",
+ "place": "ab",
+ "government": "Ed Stelmach",
+ "party": "PC",
+ "from": "2006-12-14",
+ "to": "2011-10-07",
+ "promises": [
+  {
+   "id": "ab-stelmach-premiums",
+   "title": "End health care premiums within four years",
+   "wording": "This legislation will lay out a plan for the elimination of premiums within four years.",
+   "how": "quote",
+   "made": "2008-02-04",
+   "deadline": "2012-02-04",
+   "category": "Health",
+   "measure": {
+    "series": "abHealthPremium",
+    "kind": "level",
+    "target": 0,
+    "unit": "$ a year",
+    "direction": "atMost",
+    "start": "2008-02-04"
+   },
+   "source": "Speech from the Throne, 4 February 2008",
+   "sourceUrl": "https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_26/session_4/20080204_1500_01_han.pdf",
+   "proof": [
+    "this legislation will lay out a plan for the elimina- ?tion of premiums within four years"
+   ]
+  },
+  {
+   "id": "ab-stelmach-child-care",
+   "title": "14,000 new child care spaces in three years",
+   "wording": "Create 14,000 new child care spaces over three years.",
+   "how": "summary",
+   "made": "2008-02-08",
+   "election": 2008,
+   "deadline": "2011-05-31",
+   "category": "Child care",
+   "measure": {
+    "series": "abNewSpaces2008",
+    "kind": "level",
+    "target": 14000,
+    "unit": "spaces",
+    "direction": "atLeast",
+    "start": "2008-02-08"
+   },
+   "source": "Edmonton Journal, through Child Care Canada",
+   "sourceUrl": "https://childcarecanada.org/node/1844",
+   "proof": [
+    "pcs pledge 14,000 new day-care spaces",
+    "8 feb 2008"
+   ],
+   "also": [
+    [
+     "https://childcarecanada.org/node/4215",
+     [
+      "three-year goal of 14,000 new spaces"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ab-stelmach-homes",
+   "title": "11,000 affordable homes in five years",
+   "wording": "Create more than 11,000 new affordable housing units over five years.",
+   "how": "quote",
+   "made": "2008-02-04",
+   "deadline": "2012-12-31",
+   "category": "Housing",
+   "measure": {
+    "series": "abAffordableUnits",
+    "kind": "level",
+    "target": 11000,
+    "unit": "homes",
+    "direction": "atLeast",
+    "start": "2008-02-04",
+    "note": "Counts homes funded, not finished. The goal was to be met by 2012. The next government reported 11,636 in November 2011."
+   },
+   "source": "Speech from the Throne, 4 February 2008",
+   "sourceUrl": "https://docs.assembly.ab.ca/LADDAR_files/docs/hansards/han/legislature_26/session_4/20080204_1500_01_han.pdf",
+   "proof": [
+    "pledge to create more than 11,000 new affordable housing units over five years"
+   ]
+  }
+ ]
+}

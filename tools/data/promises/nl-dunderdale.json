@@ -1,0 +1,124 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "nl-dunderdale",
+ "place": "nl",
+ "government": "Dunderdale",
+ "party": "PC",
+ "from": "2010-12-03",
+ "to": "2014-01-24",
+ "promises": [
+  {
+   "id": "nl-dunderdale-energytax",
+   "title": "Rebate the 8% sales tax on home energy",
+   "wording": "a tax rebate equal to the eight per cent provincial portion of HST on residential electricity and heating",
+   "how": "quote",
+   "made": "2011-04-19",
+   "deadline": "2011-10-01",
+   "category": "Tax",
+   "measure": {
+    "series": "nlHomeEnergyTax",
+    "kind": "level",
+    "target": 0,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2011-04-19",
+    "note": "A later government ended the rebate in July 2015."
+   },
+   "source": "Government of Newfoundland and Labrador, news release of 19 April 2011",
+   "sourceUrl": "https://www.releases.gov.nl.ca/releases/2011/fin/0419n03.html",
+   "proof": [
+    "april 19, 2011",
+    "a tax rebate equal to the eight per cent provincial portion of hst on residential electricity and heating"
+   ]
+  },
+  {
+   "id": "nl-dunderdale-surplus",
+   "title": "Return to a surplus in three years",
+   "wording": "the elimination of deficits and a return to a surplus budget in three years",
+   "how": "quote",
+   "made": "2013-03-26",
+   "deadline": "2016-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceNL",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2013-03-26",
+    "note": "The next budget gave the year as 2015–16. She left office in January 2014."
+   },
+   "source": "Government of Newfoundland and Labrador, news release of 26 March 2013",
+   "sourceUrl": "https://www.releases.gov.nl.ca/releases/2013/exec/0326n02.htm",
+   "proof": [
+    "march 26, 2013",
+    "the elimination of deficits and a return to a surplus budget in three years"
+   ],
+   "also": [
+    [
+     "https://www.releases.gov.nl.ca/releases/2014/fin/0327n01.htm",
+     [
+      "in budget 2013",
+      "committed to return to surplus in 2015-16"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "nl-dunderdale-wage",
+   "title": "Raise the minimum wage to $10.25 in October 2014",
+   "wording": "Effective October 1, 2014, the provincial minimum wage will increase by 25 cents to $10.25 per hour.",
+   "how": "quote",
+   "made": "2013-11-01",
+   "deadline": "2014-10-01",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "nlMinimumWage",
+    "kind": "level",
+    "target": 10.25,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2013-11-01",
+    "note": "She left office before the date it was due. The increase went ahead."
+   },
+   "source": "Government of Newfoundland and Labrador, news release of 1 November 2013",
+   "sourceUrl": "https://www.releases.gov.nl.ca/releases/2013/just/1101n13.htm",
+   "proof": [
+    "november 1, 2013",
+    "effective october 1, 2014, the provincial minimum wage will increase by 25 cents to \\$10\\.25 per hour"
+   ]
+  },
+  {
+   "id": "nl-dunderdale-emissions",
+   "title": "Cut emissions 10% below 1990 by 2020",
+   "wording": "reducing provincial greenhouse gas emissions by 10 per cent below 1990 levels by 2020",
+   "how": "quote",
+   "made": "2011-08-16",
+   "deadline": "2020-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "emissionsNL",
+    "kind": "level",
+    "targetOf": {
+     "series": "emissionsNL",
+     "date": "1990-12-31",
+     "times": 0.9
+    },
+    "baseOf": {
+     "series": "emissionsNL",
+     "date": "1990-12-31"
+    },
+    "unit": "Mt",
+    "direction": "atMost",
+    "start": "2011-08-16",
+    "note": "Repeated the target in the 2007 energy plan. Forests and land use aren't counted in this total."
+   },
+   "source": "Government of Newfoundland and Labrador, news release of 16 August 2011",
+   "sourceUrl": "https://www.releases.gov.nl.ca/releases/2011/env/0816n05.htm",
+   "proof": [
+    "august 16, 2011",
+    "reducing provincial greenhouse gas emissions by 10 per cent below 1990 levels by 2020"
+   ]
+  }
+ ]
+}

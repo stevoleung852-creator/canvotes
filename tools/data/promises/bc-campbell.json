@@ -1,0 +1,133 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "bc-campbell",
+ "place": "bc",
+ "government": "Gordon Campbell",
+ "party": "LIB",
+ "from": "2001-06-05",
+ "to": "2011-03-14",
+ "promises": [
+  {
+   "id": "bc-campbell-emissions",
+   "title": "Cut emissions 33% by 2020",
+   "wording": "Reduce B.C.'s greenhouse gas emissions by at least 33 per cent below current levels by 2020.",
+   "how": "quote",
+   "made": "2007-02-13",
+   "deadline": "2020-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "emissionsBC",
+    "kind": "level",
+    "unit": "Mt",
+    "direction": "atMost",
+    "start": "2007-02-13",
+    "note": "Compared with 2007, the year later written into law. Offsets, which the law also counts, are left out.",
+    "baseOf": {
+     "series": "emissionsBC",
+     "date": "2007-12-31"
+    },
+    "targetOf": {
+     "series": "emissionsBC",
+     "date": "2007-12-31",
+     "times": 0.67
+    }
+   },
+   "source": "B.C. Ministry of Environment service plan, February 2007",
+   "sourceUrl": "https://www.bcbudget.gov.bc.ca/2007/sp/env/default.aspx?hash=1",
+   "proof": [
+    "greenhouse gas emissions by at least 33 per cent below current levels by 2020"
+   ]
+  },
+  {
+   "id": "bc-campbell-carbon",
+   "title": "A carbon tax rising to $30 by 2012",
+   "wording": "Rise by $5 a year for the next four years - reaching $30 per tonne by 2012.",
+   "how": "quote",
+   "made": "2008-02-19",
+   "deadline": "2012-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "bcCarbonTax",
+    "kind": "level",
+    "target": 30,
+    "unit": "$ a tonne",
+    "direction": "atLeast",
+    "start": "2008-02-19",
+    "note": "The last step came in July 2012, after the government left office."
+   },
+   "source": "B.C. Budget 2008 backgrounder",
+   "sourceUrl": "https://www.bcbudget.gov.bc.ca/2008/backgrounders/backgrounder_carbon_tax.htm",
+   "proof": [
+    "rise by \\$5 a year for the next four years - reaching \\$30 per tonne by 2012"
+   ]
+  },
+  {
+   "id": "bc-campbell-corporate",
+   "title": "Cut the corporate tax rate to 10% by 2011",
+   "wording": "By 2011, British Columbia's general corporate income tax rate will be 10 per cent.",
+   "how": "quote",
+   "made": "2009-02-17",
+   "deadline": "2011-12-31",
+   "category": "Tax",
+   "measure": {
+    "series": "bcCorporateRate",
+    "kind": "level",
+    "target": 10,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2009-02-17"
+   },
+   "source": "B.C. Budget 2009 highlights",
+   "sourceUrl": "https://www.bcbudget.gov.bc.ca/2009/highlights/2009_Highlights.pdf",
+   "proof": [
+    "by 2011, british columbia's general corporate income tax rate will be 10 per cent"
+   ]
+  },
+  {
+   "id": "bc-campbell-small-business",
+   "title": "End small business income tax by 2012",
+   "wording": "The government intends to reduce the rate to zero by April 1, 2012.",
+   "how": "summary",
+   "made": "2009-09-01",
+   "deadline": "2012-04-01",
+   "category": "Tax",
+   "measure": {
+    "series": "bcSmallBusinessRate",
+    "kind": "level",
+    "target": 0,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2009-09-01",
+    "note": "The rate stayed at 2.5% until 2017."
+   },
+   "source": "B.C. September 2009 budget update highlights",
+   "sourceUrl": "https://www.bcbudget.gov.bc.ca/2009_Sept_Update/highlights/Highlights_Sept_2009.pdf",
+   "proof": [
+    "the government intends to reduce the rate to zero",
+    "by april 1, 2012"
+   ]
+  },
+  {
+   "id": "bc-campbell-balance",
+   "title": "Balance the budget by 2011–12",
+   "wording": "Returning to a balanced budget by 2011/12.",
+   "how": "quote",
+   "made": "2009-02-17",
+   "deadline": "2012-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceBC2017",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2009-02-17"
+   },
+   "source": "B.C. Budget 2009 fiscal plan",
+   "sourceUrl": "https://www.bcbudget.gov.bc.ca/2009/bfp/2009_Budget_Fiscal_Plan.pdf",
+   "proof": [
+    "returning to a balanced budget by 2011/12"
+   ]
+  }
+ ]
+}

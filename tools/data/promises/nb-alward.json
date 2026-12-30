@@ -1,0 +1,250 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "nb-alward",
+ "place": "nb",
+ "government": "Alward",
+ "party": "PC",
+ "from": "2010-10-12",
+ "to": "2014-10-07",
+ "promises": [
+  {
+   "id": "nb-alward-child-care",
+   "title": "Reach 30,000 licensed child care spaces",
+   "wording": "Expand child care spaces in the province from 19,913 to 30,000 in the first term.",
+   "how": "summary",
+   "made": "2010-08-31",
+   "election": 2010,
+   "deadline": "2014-09-22",
+   "category": "Child care",
+   "measure": {
+    "series": "nbChildCareSpaces",
+    "kind": "level",
+    "target": 30000,
+    "unit": "spaces",
+    "direction": "atLeast",
+    "start": "2010-08-31",
+    "note": "The figure for the end of the term is from May 2014. The province passed 30,000 in June 2019, under a later government."
+   },
+   "source": "CBC News, reported by the Childcare Resource and Research Unit",
+   "sourceUrl": "https://childcarecanada.org/printpdf/8069",
+   "proof": [
+    "from 19,913 to 30,000 in his first term"
+   ],
+   "also": [
+    [
+     "https://childcarecanada.org/printpdf/4962",
+     [
+      "bringing the total to 30,000"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "nb-alward-balance",
+   "title": "Balance the budget in four years",
+   "wording": "The Tories have promised to balance the budget in four years.",
+   "how": "quote",
+   "made": "2010-09-27",
+   "election": 2010,
+   "deadline": "2014-09-27",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceNB",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2010-09-27",
+    "note": "Judged on 2013-14, the last full budget year before the four years ran out. The deficit had been $0.7 billion in 2009-10."
+   },
+   "source": "CBC News, 28 September 2010",
+   "sourceUrl": "https://www.cbc.ca/news/canada/new-brunswick/alward-faces-tough-challenges-after-n-b-win-1.931735",
+   "proof": [
+    "the tories have promised to balance the budget in four years"
+   ]
+  },
+  {
+   "id": "nb-alward-power-freeze",
+   "title": "Freeze power rates until March 2013",
+   "wording": "Energy bills for residential and industrial customers would hold until March 2013.",
+   "how": "summary",
+   "made": "2010-08-24",
+   "election": 2010,
+   "deadline": "2013-03-31",
+   "category": "Cost of living",
+   "measure": {
+    "series": "nbPowerRateRise",
+    "kind": "every",
+    "target": 0,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2010-10-12",
+    "note": "NB Power’s rates didn’t rise in 2011 or 2012. The next increase came in October 2013."
+   },
+   "source": "The Canadian Press, 24 August 2010",
+   "sourceUrl": "https://ep.probeinternational.org/2010/08/24/n-b-tories-promise-energy-rate-freeze-expert-questions-wisdom-behind-plan/",
+   "proof": [
+    "energy bills for residential and industrial customers would hold until march 2013",
+    "august 24, 2010"
+   ]
+  },
+  {
+   "id": "nb-alward-cabinet",
+   "title": "Cut the cabinet to 15 ministers",
+   "wording": "Cut the cabinet from 20 ministers plus the premier to 15 plus the premier.",
+   "how": "summary",
+   "made": "2010-09-27",
+   "election": 2010,
+   "deadline": "2010-12-31",
+   "category": "Government",
+   "measure": {
+    "series": "nbCabinet",
+    "kind": "level",
+    "target": 15,
+    "unit": "ministers",
+    "direction": "atMost",
+    "start": "2010-09-27",
+    "note": "One of ten promises due by the end of 2010. Counts ministers other than the premier when the new cabinet took office."
+   },
+   "source": "CBC News, 28 September 2010",
+   "sourceUrl": "https://www.cbc.ca/news/canada/new-brunswick/alward-faces-tough-challenges-after-n-b-win-1.931735",
+   "proof": [
+    "from 20 plus the premier to 15 cabinet ministers plus the premier"
+   ]
+  },
+  {
+   "id": "nb-alward-small-business",
+   "title": "Halve the small business tax rate to 2.5%",
+   "wording": "Reduce by 50% the small business tax rate during our four-year term.",
+   "how": "quote",
+   "made": "2010-11-23",
+   "deadline": "2014-09-22",
+   "category": "Tax",
+   "measure": {
+    "series": "nbSmallBusinessRate",
+    "kind": "level",
+    "target": 2.5,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2010-11-23",
+    "note": "Cut once, from 5% to 4.5% in January 2012. The throne speech called 2.5% the eventual rate; the platform set the four-year term. Dated by the throne speech."
+   },
+   "source": "Progressive Conservative platform 2010, quoted by Bond Papers",
+   "sourceUrl": "https://bondpapers.blogspot.ca/2010/09/when-status-quo-is-not-option.html",
+   "proof": [
+    "reduce by 50% the small business tax rate during our four-year term"
+   ],
+   "also": [
+    [
+     "https://legnb.ca/content/house_business/57/1/throne_speech/Thronespeech-e.pdf",
+     [
+      "from the current five per cent to an eventual tax rate of 2\\.5 per cent"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "nb-alward-corporate-rate",
+   "title": "Cut the general business tax rate to 10%",
+   "wording": "The scheduled general corporate income tax rate reduction to 10 per cent on July 1, 2011, will proceed.",
+   "how": "quote",
+   "made": "2010-11-23",
+   "deadline": "2011-07-01",
+   "category": "Tax",
+   "measure": {
+    "series": "nbCorporateRate",
+    "kind": "level",
+    "target": 10,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2010-11-23",
+    "note": "The cut was already in law from the last government. This one kept it and cancelled the next step, to 8%."
+   },
+   "source": "New Brunswick Speech from the Throne, 23 November 2010",
+   "sourceUrl": "https://legnb.ca/content/house_business/57/1/throne_speech/Thronespeech-e.pdf",
+   "proof": [
+    "corporate income tax rate reduction to 10 per cent on july 1, 2011, will proceed"
+   ]
+  },
+  {
+   "id": "nb-alward-population",
+   "title": "Add 5,000 people in three years",
+   "wording": "The province wants to increase the population by 5,000 people over the next three years.",
+   "how": "quote",
+   "made": "2014-07-03",
+   "deadline": "2017-07-03",
+   "category": "Population",
+   "measure": {
+    "series": "populationNB",
+    "kind": "change",
+    "target": 5000,
+    "unit": "people",
+    "direction": "atLeast",
+    "start": "2014-07-03",
+    "note": "Announced three months before the government left office."
+   },
+   "source": "Global News, 3 July 2014",
+   "sourceUrl": "https://globalnews.ca/news/1430899/province-aims-to-increase-population-by-5000-over-3-years/",
+   "proof": [
+    "the province wants to increase the population by 5,000 people over the next three years",
+    "july 3, 2014"
+   ]
+  },
+  {
+   "id": "nb-alward-renewables",
+   "title": "Get 40% of power from renewables by 2020",
+   "wording": "Ensure that a minimum of 40% of NB Power’s in-province sales come from renewable resources by 2020.",
+   "how": "quote",
+   "made": "2014-08-11",
+   "deadline": "2020-12-31",
+   "category": "Energy",
+   "measure": {
+    "series": "nbRenewableShare",
+    "kind": "level",
+    "target": 40,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2014-08-11",
+    "note": "A legal standard for NB Power. It was met under later governments: 40% in 2018-19 and 44% in 2019-20."
+   },
+   "source": "Electrical Business, 11 August 2014",
+   "sourceUrl": "https://ebmag.com/40-of-nb-powers-in-province-sales-to-come-from-renewables-16300",
+   "proof": [
+    "ensure that a minimum of 40% of nb power's in-province sales come from renewable resources by 2020",
+    "august 11, 2014"
+   ]
+  },
+  {
+   "id": "nb-alward-emissions",
+   "title": "Cut emissions 10% below 1990 levels by 2020",
+   "wording": "Reducing greenhouse gas emissions to 10 per cent below 1990 levels by 2020.",
+   "how": "quote",
+   "made": "2014-06-02",
+   "deadline": "2020-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "emissionsNB",
+    "kind": "level",
+    "target": 14.5,
+    "unit": "Mt",
+    "direction": "atMost",
+    "start": "2014-06-02",
+    "note": "First set in the 2007 climate plan and repeated in this government’s 2014 plan. CBC News gives the target as 14.5 million tonnes."
+   },
+   "source": "Global News, 2 June 2014",
+   "sourceUrl": "https://globalnews.ca/news/1368671/new-n-b-climate-change-plan-for-sets-2050-greenhouse-gas-target",
+   "proof": [
+    "reducing greenhouse gas emissions to 10 per cent below 1990 levels by 2020",
+    "june 2, 2014"
+   ],
+   "also": [
+    [
+     "https://amp.cbc.ca/news/canada/new-brunswick/new-brunswick-lags-on-greenhouse-gas-emissions-target-1.2975342",
+     [
+      "which would be 14\\.5 megatonnes"
+     ]
+    ]
+   ]
+  }
+ ]
+}

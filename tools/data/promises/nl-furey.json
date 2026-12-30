@@ -1,0 +1,223 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "nl-furey",
+ "place": "nl",
+ "government": "Furey",
+ "party": "LIB",
+ "from": "2020-08-19",
+ "to": "2025-05-09",
+ "promises": [
+  {
+   "id": "nl-furey-immigration",
+   "title": "Welcome 5,100 newcomers a year by 2026",
+   "wording": "triple our provincial immigration target from 1,700 to 5,100 newcomers per year by 2026",
+   "how": "quote",
+   "made": "2021-02-04",
+   "election": 2021,
+   "deadline": "2026-12-31",
+   "category": "Immigration",
+   "measure": {
+    "series": "immigrantsYearNL",
+    "kind": "level",
+    "target": 5100,
+    "unit": "people",
+    "direction": "atLeast",
+    "start": "2021-02-04",
+    "note": "Counts new permanent residents in each calendar year."
+   },
+   "source": "Liberal platform 2021",
+   "sourceUrl": "https://nlliberals.ca/site/uploads/2021/02/nl-liberals-platform-document-feb-2021-02-03-21.pdf",
+   "proof": [
+    "triple our provincial immigration target from 1,700 to 5,100 newcomers per year by 2026"
+   ],
+   "also": [
+    [
+     "https://www.cbc.ca/news/canada/newfoundland-labrador/liberals-release-platform-1.5900996",
+     [
+      "feb\\. 4, 2021"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "nl-furey-wage",
+   "title": "Raise the minimum wage to $15 by October 2023",
+   "wording": "On October 1, 2023, the minimum wage will increase by another 50 cents, bringing it to $15.00 per hour.",
+   "how": "quote",
+   "made": "2022-05-26",
+   "deadline": "2023-10-01",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "nlMinimumWage",
+    "kind": "level",
+    "target": 15,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2022-05-26"
+   },
+   "source": "Government of Newfoundland and Labrador, news release of 26 May 2022",
+   "sourceUrl": "https://www.gov.nl.ca/releases/2022/ecc/0526n05/",
+   "proof": [
+    "may 26, 2022",
+    "on october 1, 2023, the minimum wage will increase by another 50 cents, bringing it to \\$15\\.00 per hour"
+   ]
+  },
+  {
+   "id": "nl-furey-childcare",
+   "title": "Bring child care to $10 a day in 2023",
+   "wording": "reduction to an average of $10 a day in 2023",
+   "how": "quote",
+   "made": "2021-07-28",
+   "deadline": "2023-12-31",
+   "category": "Child care",
+   "measure": {
+    "series": "childCareFeeNL",
+    "kind": "level",
+    "target": 10,
+    "unit": "$",
+    "direction": "atMost",
+    "start": "2021-07-28",
+    "note": "A joint promise with the federal government, which paid for much of it. Measured by the daily fee in child care that gets the province's operating grant."
+   },
+   "source": "Governments of Canada and Newfoundland and Labrador, 28 July 2021",
+   "sourceUrl": "https://pm.gc.ca/en/news/news-releases/2021/07/28/10-day-child-care-families-newfoundland-and-labrador",
+   "proof": [
+    "july 28, 2021",
+    "reduction to an average of \\$10 a day in 2023"
+   ]
+  },
+  {
+   "id": "nl-furey-balance",
+   "title": "Return to a surplus by 2026–27",
+   "wording": "the target of a surplus position by 2026-27",
+   "how": "quote",
+   "made": "2021-05-31",
+   "deadline": "2027-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceNL",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2021-05-31"
+   },
+   "source": "Newfoundland and Labrador Budget 2021, news release",
+   "sourceUrl": "https://www.gov.nl.ca/budget/2021/?p=549",
+   "proof": [
+    "with the target of a surplus position by 2026-27"
+   ]
+  },
+  {
+   "id": "nl-furey-smallbusiness",
+   "title": "Cut the small business tax rate to 2.5%",
+   "wording": "Reduction in the small business corporate income tax rate from 3 per cent to 2.5 per cent, effective January 1, 2024.",
+   "how": "quote",
+   "made": "2024-03-21",
+   "category": "Tax",
+   "measure": {
+    "series": "nlSmallBusinessRate",
+    "kind": "level",
+    "target": 2.5,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2023-12-31",
+    "note": "Announced in the budget of 21 March 2024 and backdated to 1 January. The legislature approved it in May 2024."
+   },
+   "source": "Government of Newfoundland and Labrador, news release of 17 May 2024",
+   "sourceUrl": "https://www.gov.nl.ca/releases/2024/fin/0517n06/",
+   "proof": [
+    "this tax reduction was announced in budget 2024",
+    "from 3 per cent to 2\\.5 per cent, effective january 1, 2024"
+   ],
+   "also": [
+    [
+     "https://www.gov.nl.ca/releases/2024/fin/0321n01",
+     [
+      "march 21, 2024"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "nl-furey-travel",
+   "title": "Cut the medical travel deductible to 500 km",
+   "wording": "the private vehicle deductible will be reduced from 1,500 kilometres to 500 kilometres",
+   "how": "quote",
+   "made": "2021-01-15",
+   "deadline": "2021-04-30",
+   "category": "Health",
+   "measure": {
+    "series": "nlTravelDeductible",
+    "kind": "level",
+    "target": 500,
+    "unit": "km",
+    "direction": "atMost",
+    "start": "2021-01-15",
+    "note": "The distance a patient drives for care in a year before the Medical Transportation Assistance Program starts paying."
+   },
+   "source": "Government of Newfoundland and Labrador, news release of 15 January 2021",
+   "sourceUrl": "https://www.gov.nl.ca/releases/2021/health/0115n12/",
+   "proof": [
+    "january 15, 2021",
+    "starting in april, the private vehicle deductible will be reduced from 1,500 kilometres to 500 kilometres"
+   ]
+  },
+  {
+   "id": "nl-furey-food",
+   "title": "Grow 20% of the province's own food by 2022",
+   "wording": "meet the goal of increasing provincial food security to 20 percent by 2022",
+   "how": "quote",
+   "made": "2021-02-04",
+   "election": 2021,
+   "deadline": "2022-12-31",
+   "category": "Farming and food",
+   "measure": {
+    "series": "nlFoodShare",
+    "kind": "level",
+    "target": 20,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2021-02-04",
+    "note": "The goal was set by the previous government in 2017. The province measures it for fruit and vegetables only."
+   },
+   "source": "Liberal platform 2021",
+   "sourceUrl": "https://nlliberals.ca/site/uploads/2021/02/nl-liberals-platform-document-feb-2021-02-03-21.pdf",
+   "proof": [
+    "meet the goal of increasing provincial food security to 20 percent by 2022"
+   ],
+   "also": [
+    [
+     "https://www.cbc.ca/news/canada/newfoundland-labrador/liberals-release-platform-1.5900996",
+     [
+      "feb\\. 4, 2021"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "nl-furey-gastax",
+   "title": "Cut the gas tax by 7 cents a litre in 2022",
+   "wording": "a reduction in the provincial tax on gasoline and diesel by 7 cents per litre",
+   "how": "quote",
+   "made": "2022-05-26",
+   "deadline": "2022-12-31",
+   "category": "Tax",
+   "measure": {
+    "series": "nlGasTax",
+    "kind": "level",
+    "target": 7.5,
+    "unit": "cents",
+    "direction": "atMost",
+    "start": "2022-05-26",
+    "note": "The gasoline tax was 14.5 cents a litre, so a cut of 7 cents makes 7.5. It was first set to end on 1 January 2023 and was later extended."
+   },
+   "source": "Government of Newfoundland and Labrador, news release of 26 May 2022",
+   "sourceUrl": "https://www.gov.nl.ca/releases/2022/exec/0526n03/",
+   "proof": [
+    "may 26, 2022",
+    "a reduction in the provincial tax on gasoline and diesel by 7 cents per litre"
+   ]
+  }
+ ]
+}

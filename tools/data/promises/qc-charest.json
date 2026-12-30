@@ -1,0 +1,192 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "qc-charest",
+ "place": "qc",
+ "government": "Charest",
+ "party": "LIB",
+ "from": "2003-04-29",
+ "to": "2012-09-19",
+ "promises": [
+  {
+   "id": "qc-charest-protected-8",
+   "title": "Protect 8% of Quebec by the end of 2008",
+   "wording": "The Charest government committed to reaching the 8% goal this year.",
+   "how": "summary",
+   "made": "2008-05-15",
+   "deadline": "2008-12-31",
+   "category": "Environment",
+   "measure": {
+    "series": "qcProtectedLand",
+    "kind": "level",
+    "target": 8,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2008-05-15",
+    "note": "The goal is older; this is the date of the report used here."
+   },
+   "source": "Radio-Canada, 15 May 2008",
+   "sourceUrl": "https://ici.radio-canada.ca/nouvelle/396671/aires-protegees",
+   "proof": [
+    "s.est engagé à atteindre l.objectif de 8 % dès cette année",
+    "15 mai 2008"
+   ]
+  },
+  {
+   "id": "qc-charest-protected-12",
+   "title": "Protect 12% of Quebec by 2015",
+   "wording": "our objective of establishing protected areas over 12% of Québec by 2015",
+   "how": "quote",
+   "made": "2010-05-20",
+   "deadline": "2015-12-31",
+   "category": "Environment",
+   "measure": {
+    "series": "qcProtectedLand",
+    "kind": "level",
+    "target": 12,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2010-05-20"
+   },
+   "source": "Quebec Ministry of the Environment, 20 May 2010",
+   "sourceUrl": "https://www.environnement.gouv.qc.ca/communiques_en/2010/c20100520-airesprot.htm",
+   "proof": [
+    "our objective of establishing protected areas over 12% of québec by 2015"
+   ]
+  },
+  {
+   "id": "qc-charest-emissions-2012",
+   "title": "Cut emissions 6% below 1990 levels by 2012",
+   "wording": "Quebec will reduce its greenhouse gas emissions by 6% from the 1990 level by 2012.",
+   "how": "translation",
+   "made": "2007-02-17",
+   "election": 2007,
+   "deadline": "2012-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "emissionsQC",
+    "kind": "level",
+    "targetOf": {
+     "series": "emissionsQC",
+     "date": "1990-12-31",
+     "times": 0.94
+    },
+    "baseOf": {
+     "series": "emissionsQC",
+     "date": "1990-12-31"
+    },
+    "unit": "Mt",
+    "direction": "atMost",
+    "start": "2007-02-17",
+    "note": "The party adopted this platform on 17 February 2007. The government left three months before the deadline."
+   },
+   "source": "Quebec Liberal platform, 2007",
+   "sourceUrl": "https://www.poltext.org/sites/poltext.org/files/plateformesV2/Quebec/QC_PL_2007_LIB_fr.pdf",
+   "proof": [
+    "le québec réduira de 6 % ses émissions de gaz à effet de serre par rapport au niveau de 1990 d.ici 2012"
+   ]
+  },
+  {
+   "id": "qc-charest-emissions-2020",
+   "title": "Cut emissions 20% below 1990 levels by 2020",
+   "wording": "By targeting a 20% reduction below 1990 levels, Québec has set a goal similar to the target established by the European Union.",
+   "how": "quote",
+   "made": "2009-11-23",
+   "deadline": "2020-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "emissionsQC",
+    "kind": "level",
+    "targetOf": {
+     "series": "emissionsQC",
+     "date": "1990-12-31",
+     "times": 0.8
+    },
+    "baseOf": {
+     "series": "emissionsQC",
+     "date": "1990-12-31"
+    },
+    "unit": "Mt",
+    "direction": "atMost",
+    "start": "2009-11-23",
+    "note": "Quebec's own count also subtracts credits bought in the carbon market; this one doesn't."
+   },
+   "source": "Quebec Ministry of the Environment, 23 November 2009",
+   "sourceUrl": "https://www.environnement.gouv.qc.ca/communiques_en/2009/c20091123-cibleges.htm",
+   "proof": [
+    "by targeting a 20% reduction below 1990 levels, québec has set a goal similar",
+    "november 23, 2009"
+   ]
+  },
+  {
+   "id": "qc-charest-minimum-wage",
+   "title": "Raise the minimum wage to $9.50 in 2010",
+   "wording": "We will raise the minimum wage by $0.50 an hour in 2009 and by the same in 2010, to bring it to $9.50.",
+   "how": "translation",
+   "made": "2008-11-05",
+   "election": 2008,
+   "deadline": "2010-12-31",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "qcMinimumWage",
+    "kind": "level",
+    "target": 9.5,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2008-11-05",
+    "note": "The platform isn't dated; the start of the 2008 campaign is shown."
+   },
+   "source": "Quebec Liberal platform, 2008",
+   "sourceUrl": "https://www.poltext.org/sites/poltext.org/files/plateformesV2/Quebec/QC_PL_2008_LIB_fr.pdf",
+   "proof": [
+    "nous augmenterons le salaire minimum de 0,50 \\$ l.heure en 2009 et d.autant en 2010 pour le porter à 9,50 \\$ l.heure"
+   ]
+  },
+  {
+   "id": "qc-charest-tuition",
+   "title": "Raise university tuition by $100 a year to 2012",
+   "wording": "raise tuition each year from 2007 to 2012 by an amount equal to $50 per session",
+   "how": "translation",
+   "made": "2007-02-17",
+   "election": 2007,
+   "deadline": "2012-08-31",
+   "category": "Education",
+   "measure": {
+    "series": "qcTuition",
+    "kind": "change",
+    "target": 500,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2007-02-17",
+    "note": "The party adopted this platform on 17 February 2007. $100 a year for five years adds up to $500."
+   },
+   "source": "Quebec Liberal platform, 2007",
+   "sourceUrl": "https://www.poltext.org/sites/poltext.org/files/plateformesV2/Quebec/QC_PL_2007_LIB_fr.pdf",
+   "proof": [
+    "50 \\$ par session pour 15 crédits \\(100 \\$ pour deux sessions de 15 crédits\\)"
+   ]
+  },
+  {
+   "id": "qc-charest-balance",
+   "title": "Balance the budget by 2013–14",
+   "wording": "the announced year of a return to a balanced budget, 2013–2014",
+   "how": "summary",
+   "made": "2009-03-19",
+   "deadline": "2014-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceQC",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2009-03-19",
+    "note": "Set out in the March 2009 budget, when Quebec went back into deficit."
+   },
+   "source": "Policy Options, May 2011",
+   "sourceUrl": "https://policyoptions.irpp.org/2011/05/garder-le-cap-le-defi-de-lequilibre-budgetaire-du-quebec/",
+   "proof": [
+    "l.année du retour annoncé de l.équilibre budgétaire, 2013-2014"
+   ]
+  }
+ ]
+}

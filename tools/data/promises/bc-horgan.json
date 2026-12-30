@@ -1,0 +1,415 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "bc-horgan",
+ "place": "bc",
+ "government": "John Horgan",
+ "party": "NDP",
+ "from": "2017-07-18",
+ "to": "2022-11-18",
+ "promises": [
+  {
+   "id": "bc-horgan-wage",
+   "title": "A $15 minimum wage by 2021",
+   "wording": "Bring in a $15/hour minimum wage by 2021, with increases each year.",
+   "how": "quote",
+   "made": "2017-04-13",
+   "election": 2017,
+   "deadline": "2021-12-31",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "bcMinWage",
+    "kind": "level",
+    "target": 15,
+    "unit": "$ an hour",
+    "direction": "atLeast",
+    "start": "2017-07-18"
+   },
+   "source": "BC NDP platform 2017 (extract)",
+   "sourceUrl": "https://4163.cupe.ca/files/2017/04/NDP-Post-Secondary-Platform-2017.pdf",
+   "proof": [
+    "will bring in a \\$15/hour minimum wage by 2021, with increases each year"
+   ]
+  },
+  {
+   "id": "bc-horgan-msp",
+   "title": "End health premiums within four years",
+   "wording": "Completely eliminate the fee within four years.",
+   "how": "quote",
+   "made": "2017-04-13",
+   "election": 2017,
+   "deadline": "2021-07-18",
+   "category": "Health",
+   "measure": {
+    "series": "bcMSP",
+    "kind": "level",
+    "target": 0,
+    "unit": "$ a month",
+    "direction": "atMost",
+    "start": "2017-07-18",
+    "note": "An employer health tax replaced part of the money from January 2019."
+   },
+   "source": "BC NDP answers to election questions, 2017",
+   "sourceUrl": "https://www.bcnu.org/sites/default/files/2022-11/BCNDP_Answers_to_2017_Election_Questions.pdf",
+   "proof": [
+    "completely eliminate the fee within four years"
+   ]
+  },
+  {
+   "id": "bc-horgan-tolls",
+   "title": "End tolls on two bridges",
+   "wording": "Eliminate all tolls for the Port Mann and Golden Ears bridges.",
+   "how": "summary",
+   "made": "2017-04-13",
+   "election": 2017,
+   "category": "Transport",
+   "measure": {
+    "series": "bcBridgeToll",
+    "kind": "level",
+    "target": 0,
+    "unit": "$ a crossing",
+    "direction": "atMost",
+    "start": "2017-07-18"
+   },
+   "source": "Daily Hive, on the BC NDP platform",
+   "sourceUrl": "https://dailyhive.com/vancouver/bc-election-2017-bc-ndp-affordability",
+   "proof": [
+    "eliminate all tolls for the port mann and golden ears bridges"
+   ]
+  },
+  {
+   "id": "bc-horgan-corporate",
+   "title": "Raise the corporate tax rate to 12%",
+   "wording": "Increase corporate income tax by a percentage point from 11 to 12 per cent.",
+   "how": "summary",
+   "made": "2017-04-13",
+   "election": 2017,
+   "category": "Tax",
+   "measure": {
+    "series": "bcCorporateRate",
+    "kind": "level",
+    "target": 12,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2017-07-18"
+   },
+   "source": "Global News, on the BC NDP platform",
+   "sourceUrl": "https://globalnews.ca/news/3428046/bc-election-2017-what-you-need-to-know-about-the-bc-ndp-platform",
+   "proof": [
+    "increase it by a percentage point from 11 to 12 per cent"
+   ]
+  },
+  {
+   "id": "bc-horgan-top-rate",
+   "title": "Bring back the 16.8% top tax rate",
+   "wording": "Introduce a new top personal income tax rate of 16.8% for taxable income in excess of $150,000.",
+   "how": "summary",
+   "made": "2017-09-11",
+   "deadline": "2018-01-01",
+   "category": "Tax",
+   "measure": {
+    "series": "bcTopRate",
+    "kind": "level",
+    "target": 16.8,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2017-09-11",
+    "note": "The platform promised to restore the bracket; the September 2017 budget set the rate. A 20.5% rate on higher incomes was added in 2020."
+   },
+   "source": "TaxTips.ca, on the September 2017 budget",
+   "sourceUrl": "https://www.taxtips.ca/bctax/bc-budgets/bc-2017-sep-budget.htm",
+   "proof": [
+    "new top personal income tax rate of 16\\.8% for taxable income in excess of \\$150,000, effective january 1, 2018"
+   ],
+   "also": [
+    [
+     "https://dailyhive.com/vancouver/bc-election-2017-bc-ndp-platform",
+     [
+      "reinstate top tax bracket for incomes over \\$150,000"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "bc-horgan-disability",
+   "title": "Raise disability assistance by $100 a month",
+   "wording": "Immediately raise all income assistance and disability rates by $100 per month.",
+   "how": "quote",
+   "made": "2017-04-13",
+   "election": 2017,
+   "category": "Benefits",
+   "measure": {
+    "series": "bcDisabilityRate",
+    "kind": "change",
+    "target": 100,
+    "unit": "$ a month",
+    "direction": "atLeast",
+    "start": "2017-07-18",
+    "note": "This follows the rate for a single person on disability assistance. Income assistance rose by the same $100."
+   },
+   "source": "BC NDP answers to election questions, 2017",
+   "sourceUrl": "https://www.bcnu.org/sites/default/files/2022-11/BCNDP_Answers_to_2017_Election_Questions.pdf",
+   "proof": [
+    "raise all income assistance and disability rates by \\$100 per month"
+   ]
+  },
+  {
+   "id": "bc-horgan-renters",
+   "title": "Give renters $400 a year",
+   "wording": "Provide a $400/year renters grant.",
+   "how": "quote",
+   "made": "2017-04-13",
+   "election": 2017,
+   "category": "Housing",
+   "measure": {
+    "series": "bcRenterCredit",
+    "kind": "level",
+    "target": 400,
+    "unit": "$ a year",
+    "direction": "atLeast",
+    "start": "2017-07-18",
+    "note": "Promised for all renters in 2017 and, in the 2020 platform, for households with lower incomes. It began under the next government."
+   },
+   "source": "BC NDP answers to election questions, 2017",
+   "sourceUrl": "https://www.bcnu.org/sites/default/files/2022-11/BCNDP_Answers_to_2017_Election_Questions.pdf",
+   "proof": [
+    "provide a \\$400/year renters grant"
+   ],
+   "also": [
+    [
+     "https://www.pembina.org/reports/bcndp-platform-2020-final.pdf",
+     [
+      "income-tested renter's rebate of \\$400 a year"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "bc-horgan-balance",
+   "title": "Balance the budget in 2017–18",
+   "wording": "Balance the budget in 2017/18.",
+   "how": "summary",
+   "made": "2017-04-13",
+   "election": 2017,
+   "deadline": "2018-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceBC",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2017-07-18"
+   },
+   "source": "Daily Hive, on the BC NDP platform",
+   "sourceUrl": "https://dailyhive.com/vancouver/bc-election-2017-bc-ndp-platform",
+   "proof": [
+    "balance the budget in 2017/18"
+   ]
+  },
+  {
+   "id": "bc-horgan-carbon",
+   "title": "Raise the carbon tax to $50 by April 2021",
+   "wording": "Increase carbon tax rates $5 per tonne annually until rates equal $50 per tonne on April 1, 2021.",
+   "how": "summary",
+   "made": "2017-09-11",
+   "deadline": "2021-04-01",
+   "category": "Climate",
+   "measure": {
+    "series": "bcCarbonTax",
+    "kind": "level",
+    "target": 50,
+    "unit": "$ a tonne",
+    "direction": "atLeast",
+    "start": "2017-09-11",
+    "note": "The 2020 increase was put off because of the pandemic."
+   },
+   "source": "TaxTips.ca, on the September 2017 budget",
+   "sourceUrl": "https://www.taxtips.ca/bctax/bc-budgets/bc-2017-sep-budget.htm",
+   "proof": [
+    "starting april 1, 2018, until rates equal \\$50 per tonne on april 1, 2021"
+   ]
+  },
+  {
+   "id": "bc-horgan-emissions-2030",
+   "title": "Cut emissions 40% by 2030",
+   "wording": "A 40% reduction in carbon emissions from 2007 levels by 2030.",
+   "how": "quote",
+   "made": "2018-05-07",
+   "deadline": "2030-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "emissionsBC",
+    "kind": "level",
+    "unit": "Mt",
+    "direction": "atMost",
+    "start": "2018-05-07",
+    "note": "Compared with 2007, as the law says. Offsets, which the law also counts, are left out.",
+    "baseOf": {
+     "series": "emissionsBC",
+     "date": "2007-12-31"
+    },
+    "targetOf": {
+     "series": "emissionsBC",
+     "date": "2007-12-31",
+     "times": 0.6
+    }
+   },
+   "source": "B.C. government news release",
+   "sourceUrl": "https://news.gov.bc.ca/releases/2018ENV0021-000860",
+   "proof": [
+    "40% reduction in carbon emissions from 2007 levels by 2030",
+    "may 7, 2018"
+   ]
+  },
+  {
+   "id": "bc-horgan-emissions-2025",
+   "title": "Cut emissions 16% by 2025",
+   "wording": "The new emission target requires greenhouse gases in B.C. to be 16% below 2007 levels by 2025.",
+   "how": "quote",
+   "made": "2020-12-16",
+   "deadline": "2025-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "emissionsBC",
+    "kind": "level",
+    "unit": "Mt",
+    "direction": "atMost",
+    "start": "2020-12-16",
+    "note": "Compared with 2007. Offsets, which the law also counts, are left out.",
+    "baseOf": {
+     "series": "emissionsBC",
+     "date": "2007-12-31"
+    },
+    "targetOf": {
+     "series": "emissionsBC",
+     "date": "2007-12-31",
+     "times": 0.84
+    }
+   },
+   "source": "B.C. government news release",
+   "sourceUrl": "https://news.gov.bc.ca/releases/2020ENV0061-002075",
+   "proof": [
+    "16% below 2007 levels by 2025",
+    "december 16, 2020"
+   ]
+  },
+  {
+   "id": "bc-horgan-zev",
+   "title": "10% of new vehicles zero-emission by 2025",
+   "wording": "By 2025, 10% of new light-duty passenger vehicle sales in B.C. will be zero-emission vehicles.",
+   "how": "quote",
+   "made": "2018-11-20",
+   "deadline": "2025-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "zevShareBC",
+    "kind": "level",
+    "target": 10,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2018-11-20",
+    "note": "The share of new vehicles registered in a calendar year. The plan also set 30% by 2030 and 100% by 2040."
+   },
+   "source": "B.C. government news release",
+   "sourceUrl": "https://news.gov.bc.ca/releases/2018PREM0082-002226",
+   "proof": [
+    "by 2025, 10% of new light-duty passenger vehicle sales in b\\.c\\. will be zero-emission",
+    "november 20, 2018"
+   ]
+  },
+  {
+   "id": "bc-horgan-poverty",
+   "title": "Cut poverty by 25% by 2024",
+   "wording": "Reduce the overall poverty rate by at least 25% over five years, using a 2016 baseline.",
+   "how": "summary",
+   "made": "2019-03-18",
+   "deadline": "2024-12-31",
+   "category": "Poverty",
+   "measure": {
+    "series": "bcPovertyCut",
+    "kind": "level",
+    "target": -25,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2019-03-18",
+    "note": "From the March 2019 plan. The figure is the change since 2016. For 2024, under the next government, it was −27.0%, which met the target."
+   },
+   "source": "TogetherBC, B.C.’s poverty reduction strategy",
+   "sourceUrl": "https://socialwork.ubc.ca/wp-content/uploads/sites/32/2021/03/togetherbc.pdf",
+   "proof": [
+    "reduce the overall poverty rate by at least 25% and for children by 50% over five years, using a 2016 baseline"
+   ]
+  },
+  {
+   "id": "bc-horgan-child-poverty",
+   "title": "Cut child poverty by 50% by 2024",
+   "wording": "Reduce the poverty rate for children by 50% over five years, using a 2016 baseline.",
+   "how": "summary",
+   "made": "2019-03-18",
+   "deadline": "2024-12-31",
+   "category": "Poverty",
+   "measure": {
+    "series": "bcChildPovertyCut",
+    "kind": "level",
+    "target": -50,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2019-03-18",
+    "note": "From the March 2019 plan. The figure is the change since 2016. For 2024, under the next government, it was −41.2%, which missed the target."
+   },
+   "source": "TogetherBC, B.C.’s poverty reduction strategy",
+   "sourceUrl": "https://socialwork.ubc.ca/wp-content/uploads/sites/32/2021/03/togetherbc.pdf",
+   "proof": [
+    "reduce the overall poverty rate by at least 25% and for children by 50% over five years, using a 2016 baseline"
+   ]
+  },
+  {
+   "id": "bc-horgan-care",
+   "title": "3.36 hours of daily care for seniors by 2021",
+   "wording": "Increase the direct care seniors receive to 3.36 hours per-resident day, on average, in each health authority, by 2021.",
+   "how": "quote",
+   "made": "2018-09-25",
+   "deadline": "2021-12-31",
+   "category": "Health",
+   "measure": {
+    "series": "bcCareHours",
+    "kind": "level",
+    "target": 3.36,
+    "unit": "hours",
+    "direction": "atLeast",
+    "start": "2018-09-25",
+    "note": "This is the average for the whole province and counts hours funded, not hours checked in each home."
+   },
+   "source": "B.C. government news release",
+   "sourceUrl": "https://news.gov.bc.ca/18116",
+   "proof": [
+    "increase the direct care seniors receive to 3\\.36 hours per-resident day, on average, in each health authority, by 2021",
+    "september 25, 2018"
+   ]
+  },
+  {
+   "id": "bc-horgan-child-care",
+   "title": "12,500 child care spaces at $10 a day by 2022",
+   "wording": "Expand $10-a-day child care spaces from 2,500 currently to 12,500 by December 2022.",
+   "how": "summary",
+   "made": "2021-07-20",
+   "deadline": "2022-12-31",
+   "category": "Child care",
+   "measure": {
+    "series": "bcTenDollarSpaces",
+    "kind": "level",
+    "target": 12500,
+    "unit": "spaces",
+    "direction": "atLeast",
+    "start": "2021-07-20",
+    "note": "The next government reported 12,700 spaces in January 2023."
+   },
+   "source": "B.C. government news release",
+   "sourceUrl": "https://news.gov.bc.ca/releases/2021cfd0059-001393",
+   "proof": [
+    "from 2,500 currently to 12,500 by december 2022",
+    "july 20, 2021"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "bc-eby",
+ "place": "bc",
+ "government": "David Eby",
+ "party": "NDP",
+ "from": "2022-11-18",
+ "to": "2026-11-20",
+ "promises": [
+  {
+   "id": "bc-eby-basic",
+   "title": "Make another $10,000 of income tax-free",
+   "wording": "Exempt an additional $10,000 of individual income from tax every year.",
+   "how": "quote",
+   "made": "2024-09-29",
+   "election": 2024,
+   "category": "Tax",
+   "measure": {
+    "series": "bcBasicAmount",
+    "kind": "change",
+    "target": 10000,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2024-09-29",
+    "note": "Counted from the 2024 amount. CBC News reported in March 2025 that the government had dropped the plan. The amount’s other rises follow prices."
+   },
+   "source": "BC NDP news release",
+   "sourceUrl": "https://www.bcndp.ca/releases/david-eby-deliver-1000-year-household-relief-starting-immediately",
+   "proof": [
+    "exempt an additional \\$10,000 of individual income from tax every year"
+   ],
+   "also": [
+    [
+     "https://amp.cbc.ca/lite/story/1.7470947",
+     [
+      "already backtracked on its signature election promise, the \\$1,000 grocery rebate and middle-class tax cut"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "bc-eby-speculation",
+   "title": "Double the speculation tax to 1%",
+   "wording": "Increase the speculation and vacancy tax to 1% for residents of Canada and 3% for foreign owners starting in 2025.",
+   "how": "summary",
+   "made": "2024-10-04",
+   "election": 2024,
+   "deadline": "2025-12-31",
+   "category": "Housing",
+   "measure": {
+    "series": "bcSpeculationTax",
+    "kind": "level",
+    "target": 1,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2024-10-04",
+    "note": "This follows the rate for residents of Canada. It rose to 1% in 2026, a year after the date promised. The rate for foreign owners went from 2% to 3% on the same day."
+   },
+   "source": "BC NDP news release",
+   "sourceUrl": "https://bcndp.ca/releases/david-ebys-plan-takes-new-action-crack-down-speculators",
+   "proof": [
+    "increased to 1% for residents of canada and 3% for foreign owners starting in 2025"
+   ]
+  },
+  {
+   "id": "bc-eby-carbon",
+   "title": "End the consumer carbon tax",
+   "wording": "We'll remove the carbon tax for everyday British Columbians.",
+   "how": "quote",
+   "made": "2024-09-12",
+   "category": "Tax",
+   "measure": {
+    "series": "bcCarbonTax",
+    "kind": "level",
+    "target": 0,
+    "unit": "$ a tonne",
+    "direction": "atMost",
+    "start": "2024-09-12",
+    "note": "The promise applied once Ottawa dropped its rule that provinces must have the tax. Ottawa ended its own charge on the same day as B.C."
+   },
+   "source": "The Canadian Press, on CBC News",
+   "sourceUrl": "https://amp.cbc.ca/lite/story/1.7322033",
+   "proof": [
+    "we'll remove the carbon tax for everyday british columbians",
+    "september 12, 2024"
+   ]
+  },
+  {
+   "id": "bc-eby-zev",
+   "title": "26% of new vehicles zero-emission by 2026",
+   "wording": "Reach 26% of light-duty vehicle sales by 2026, 90% by 2030 and 100% by 2035.",
+   "how": "summary",
+   "made": "2023-10-24",
+   "deadline": "2026-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "zevShareBC",
+    "kind": "level",
+    "target": 26,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2023-10-24",
+    "note": "Leases count as sales. The figure is the share of new vehicles registered in a calendar year; 2026 is not complete yet."
+   },
+   "source": "B.C. government news release",
+   "sourceUrl": "https://news.gov.bc.ca/releases/2023EMLI0043-001640",
+   "proof": [
+    "reaching 26% of light-duty vehicle sales by 2026, 90% by 2030 and 100% by 2035",
+    "october 24, 2023"
+   ]
+  },
+  {
+   "id": "bc-eby-land",
+   "title": "Protect 30% of B.C.’s land by 2030",
+   "wording": "Protect thirty percent of lands in B.C. by 2030.",
+   "how": "summary",
+   "made": "2023-11-03",
+   "deadline": "2030-12-31",
+   "category": "Environment",
+   "measure": {
+    "series": "bcProtectedLand",
+    "kind": "level",
+    "target": 30,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2023-11-03"
+   },
+   "source": "B.C. government news release",
+   "sourceUrl": "https://news.gov.bc.ca/29800",
+   "proof": [
+    "goal of protecting thirty percent of lands in b\\.c\\. by 2030",
+    "november 3, 2023"
+   ]
+  },
+  {
+   "id": "bc-eby-poverty",
+   "title": "Cut overall poverty by 60% in ten years",
+   "wording": "Reduce overall poverty by 60% from 2016 levels over the next 10 years.",
+   "how": "summary",
+   "made": "2024-03-05",
+   "deadline": "2034-03-31",
+   "category": "Poverty",
+   "measure": {
+    "series": "bcPovertyCut",
+    "kind": "level",
+    "target": -60,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2024-03-05",
+    "note": "The bill to put this in law was announced the same day. The figure is the change since 2016, so −60% is the target."
+   },
+   "source": "B.C. government news release",
+   "sourceUrl": "https://news.gov.bc.ca/releases/2024SDPR0006-000284",
+   "proof": [
+    "reduce overall poverty by 60%, child poverty by 75% and seniors' poverty by 50% \\(from 2016 levels\\), over the next 10 years"
+   ]
+  },
+  {
+   "id": "bc-eby-child-poverty",
+   "title": "Cut child poverty by 75% in ten years",
+   "wording": "Reduce child poverty by 75% from 2016 levels over the next 10 years.",
+   "how": "summary",
+   "made": "2024-03-05",
+   "deadline": "2034-03-31",
+   "category": "Poverty",
+   "measure": {
+    "series": "bcChildPovertyCut",
+    "kind": "level",
+    "target": -75,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2024-03-05",
+    "note": "The bill to put this in law was announced the same day. The figure is the change since 2016, so −75% is the target."
+   },
+   "source": "B.C. government news release",
+   "sourceUrl": "https://news.gov.bc.ca/releases/2024SDPR0006-000284",
+   "proof": [
+    "reduce overall poverty by 60%, child poverty by 75% and seniors' poverty by 50% \\(from 2016 levels\\), over the next 10 years"
+   ]
+  },
+  {
+   "id": "bc-eby-senior-poverty",
+   "title": "Cut seniors’ poverty by 50% in ten years",
+   "wording": "Reduce seniors’ poverty by 50% from 2016 levels over the next 10 years.",
+   "how": "summary",
+   "made": "2024-03-05",
+   "deadline": "2034-03-31",
+   "category": "Poverty",
+   "measure": {
+    "series": "bcSeniorPovertyCut",
+    "kind": "level",
+    "target": -50,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2024-03-05",
+    "note": "The bill to put this in law was announced the same day. The figure is the change since 2016, so −50% is the target."
+   },
+   "source": "B.C. government news release",
+   "sourceUrl": "https://news.gov.bc.ca/releases/2024SDPR0006-000284",
+   "proof": [
+    "reduce overall poverty by 60%, child poverty by 75% and seniors' poverty by 50% \\(from 2016 levels\\), over the next 10 years"
+   ]
+  },
+  {
+   "id": "bc-eby-exports",
+   "title": "Double exports beyond the U.S. in ten years",
+   "wording": "Double exports to non-U.S. markets over 10 years.",
+   "how": "summary",
+   "made": "2025-11-17",
+   "deadline": "2035-12-31",
+   "category": "Trade",
+   "measure": {
+    "series": "bcNonUSExports",
+    "kind": "changePct",
+    "target": 100,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2025-11-17",
+    "note": "Counted from 2024, the last full year before the plan. Goods made in B.C. only, in dollars of the day; the plan does not say how it will be measured."
+   },
+   "source": "Look West strategy, B.C. government",
+   "sourceUrl": "https://www2.gov.bc.ca/gov/content/employment-business/look-west-strategy/diversifying-markets-and-growing-targeted-sectors",
+   "proof": [
+    "10-year target: doubling throughput and exports to non-u\\.s\\. markets"
+   ],
+   "also": [
+    [
+     "https://globalnews.ca/news/11529786/look-west-bc-government-plan-us-tariffs",
+     [
+      "posted november 17, 2025"
+     ]
+    ]
+   ]
+  }
+ ]
+}

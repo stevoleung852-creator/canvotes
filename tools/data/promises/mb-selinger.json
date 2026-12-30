@@ -1,0 +1,135 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "mb-selinger",
+ "place": "mb",
+ "government": "Selinger",
+ "party": "NDP",
+ "from": "2009-10-19",
+ "to": "2016-05-03",
+ "promises": [
+  {
+   "id": "mb-selinger-pst",
+   "title": "Don't raise the sales tax",
+   "wording": "In the 2011 campaign, the NDP promised not to raise the provincial sales tax.",
+   "how": "summary",
+   "made": "2011-09-23",
+   "election": 2011,
+   "deadline": "2015-10-03",
+   "category": "Tax",
+   "measure": {
+    "series": "pstMB",
+    "kind": "level",
+    "target": 7,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2011-09-23",
+    "note": "The promise had no end date; it is judged over the four years after the October 2011 election. The rate rose from 7% to 8% in July 2013, which the government said would pay for infrastructure."
+   },
+   "source": "Global News (The Canadian Press)",
+   "sourceUrl": "https://globalnews.ca/news/1223180/manitoba-analyzed-sales-tax-hike-before-election/",
+   "proof": [
+    "a campaign in which it promised not to raise the pst"
+   ],
+   "also": [
+    [
+     "https://darpanmagazine.com/news/national/manitoba-election-tory-ad-warning-of-tax-hike-goes-under-the-microscope",
+     [
+      "sept 23, 2011, televised leaders debate"
+     ]
+    ],
+    [
+     "https://globalnews.ca/news/1046446/manitoba-premier-says-no-major-tax-hikes-in-2014/",
+     [
+      "during the 2011 election campaign as \"ridiculous,\""
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "mb-selinger-exemption",
+   "title": "Raise the tax-free amount by $1,000 over four years",
+   "wording": "The basic personal amount will be increased by $250 per year for 4 years beginning in 2011.",
+   "how": "summary",
+   "made": "2011-04-12",
+   "deadline": "2014-12-31",
+   "category": "Tax",
+   "measure": {
+    "series": "basicAmountMB",
+    "kind": "change",
+    "target": 1000,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2010-12-31",
+    "note": "Income a person can earn before provincial income tax starts, compared with 2010."
+   },
+   "source": "Manitoba budget 2011, as summarized by TaxTips.ca",
+   "sourceUrl": "https://www.taxtips.ca/mbtax/budget-2011.htm",
+   "proof": [
+    "increased by \\$250 per year for 4 years beginning in 2011"
+   ]
+  },
+  {
+   "id": "mb-selinger-balance-2015",
+   "title": "Balance the budget by 2014–15",
+   "wording": "The party originally promised to balance the budget by 2014/15.",
+   "how": "summary",
+   "made": "2010-03-23",
+   "deadline": "2015-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceMB",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2010-03-23",
+    "note": "The government later moved the date back to 2016–17, and then to 2020. The date made is the 2010 budget, which said the deficit would be gone by 2014."
+   },
+   "source": "CBC News",
+   "sourceUrl": "https://www.cbc.ca/lite/story/1.3481874",
+   "proof": [
+    "the party originally promised to balance the budget by 2014/15"
+   ],
+   "also": [
+    [
+     "https://www.hrreporter.com/news/hr-news/manitoba-releases-2010-budget/312912",
+     [
+      "the deficit will be eliminated by 2014"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "mb-selinger-emissions",
+   "title": "Cut emissions by a third by 2030",
+   "wording": "The province will aim to reduce greenhouse gases by one-third by 2030.",
+   "how": "summary",
+   "made": "2015-12-03",
+   "deadline": "2030-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "emissionsMB",
+    "kind": "changePct",
+    "target": -33.3,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2005-12-31",
+    "note": "Compared with 2005. Selinger left office five months after setting this target."
+   },
+   "source": "CBC News, 3 December 2015",
+   "sourceUrl": "https://www.cbc.ca/lite/story/1.3348572",
+   "proof": [
+    "reduce greenhouse gases by one-third by 2030",
+    "december 3, 2015"
+   ],
+   "also": [
+    [
+     "https://icapcarbonaction.com/en/node/335",
+     [
+      "by a third by 2030 from 2005 levels"
+     ]
+    ]
+   ]
+  }
+ ]
+}

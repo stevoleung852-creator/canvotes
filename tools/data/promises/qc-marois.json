@@ -1,0 +1,120 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "qc-marois",
+ "place": "qc",
+ "government": "Marois",
+ "party": "PQ",
+ "from": "2012-09-19",
+ "to": "2014-04-23",
+ "promises": [
+  {
+   "id": "qc-marois-health-tax",
+   "title": "End the health tax",
+   "wording": "abolition of the health tax of $400 per family",
+   "how": "summary",
+   "made": "2012-08-24",
+   "election": 2012,
+   "category": "Tax",
+   "measure": {
+    "series": "qcHealthTax",
+    "kind": "level",
+    "target": 0,
+    "unit": "$",
+    "direction": "atMost",
+    "start": "2012-08-24",
+    "note": "The charge was a flat $200 an adult. From 2013 it varied with income instead: lower or the same for most people, higher at the top."
+   },
+   "source": "Radio-Canada, 2012 party platforms",
+   "sourceUrl": "https://ici.radio-canada.ca/nouvelle/572106/plateformes-electorales-parti-quebecois",
+   "proof": [
+    "abolition de la taxe santé de 400 \\$ par famille"
+   ]
+  },
+  {
+   "id": "qc-marois-top-tax",
+   "title": "Tax the highest incomes at 31%",
+   "wording": "An election promise to introduce tax brackets for incomes over $130,000 and over $250,000, with rates expected to be 28% and 31%.",
+   "how": "summary",
+   "made": "2012-08-24",
+   "election": 2012,
+   "category": "Tax",
+   "measure": {
+    "series": "qcTopRate",
+    "kind": "level",
+    "target": 31,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2012-08-24",
+    "note": "Checks the top rate. The government added one new bracket, 25.75% on income over $100,000, instead of two."
+   },
+   "source": "Knowledge Bureau, 26 September 2012",
+   "sourceUrl": "https://www.knowledgebureau.com/site/KBR/quebecs-and-frances-intentions-to-tax-les-riches",
+   "proof": [
+    "election promise to introduce provincial tax brackets for incomes over \\$130,000 and over \\$250,000, with provincial tax rates expected to be 28% and 31% respectively"
+   ],
+   "also": [
+    [
+     "https://ici.radio-canada.ca/nouvelle/572106/plateformes-electorales-parti-quebecois",
+     [
+      "deux nouveaux paliers d.imposition"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "qc-marois-balance",
+   "title": "Balance the budget in 2013–14",
+   "wording": "take the steps needed to reach a balanced budget in 2013–2014 and keep it afterwards",
+   "how": "translation",
+   "made": "2012-11-20",
+   "deadline": "2014-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceQC",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2012-11-20"
+   },
+   "source": "Quebec Budget 2013–14, news release 3",
+   "sourceUrl": "https://newswire.ca/fr/news-releases/budget-2013-2014---communique-n3-de-4---lequilibre-budgetaire-en-2013-2014-511200691.html",
+   "proof": [
+    "atteindre l.équilibre en 2013-2014",
+    "20 nov, 2012"
+   ]
+  },
+  {
+   "id": "qc-marois-emissions",
+   "title": "Cut emissions 25% below 1990 levels by 2020",
+   "wording": "reach, by 2020, a target of cutting greenhouse gas emissions by at least 25% from the 1990 level",
+   "how": "translation",
+   "made": "2014-03-05",
+   "election": 2014,
+   "deadline": "2020-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "emissionsQC",
+    "kind": "level",
+    "targetOf": {
+     "series": "emissionsQC",
+     "date": "1990-12-31",
+     "times": 0.75
+    },
+    "baseOf": {
+     "series": "emissionsQC",
+     "date": "1990-12-31"
+    },
+    "unit": "Mt",
+    "direction": "atMost",
+    "start": "2014-03-05",
+    "note": "From the platform for the 2014 election, which the party lost. It isn't dated; the start of the campaign is shown."
+   },
+   "source": "Parti Québécois platform, 2014",
+   "sourceUrl": "https://www.poltext.org/sites/poltext.org/files/plateformesV2/Quebec/QC_PL_2014_PQ_fr.pdf",
+   "proof": [
+    "d.ici 2020, une cible de réduction des émissions de gaz à effet de serre d.au moins 25 % par rapport au niveau de 1990"
+   ]
+  }
+ ]
+}

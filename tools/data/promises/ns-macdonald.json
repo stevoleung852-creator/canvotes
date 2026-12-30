@@ -1,0 +1,234 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "ns-macdonald",
+ "place": "ns",
+ "government": "MacDonald",
+ "party": "PC",
+ "from": "2006-02-24",
+ "to": "2009-06-19",
+ "promises": [
+  {
+   "id": "ns-macdonald-energytax",
+   "title": "Rebate the provincial sales tax on home power",
+   "wording": "The sales tax rebate for electricity and natural gas will come into force on Jan. 1, 2007.",
+   "how": "quote",
+   "made": "2006-10-30",
+   "deadline": "2007-01-01",
+   "category": "Tax",
+   "measure": {
+    "series": "nsHomeElectricityTax",
+    "kind": "level",
+    "target": 0,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2006-10-30",
+    "note": "Part of a rebate on all home energy first set out in the May 2006 budget. From 15 May 2008 the government stopped the rebate on electricity not used for heating, which is the part shown here."
+   },
+   "source": "Government of Nova Scotia, news release of 30 October 2006",
+   "sourceUrl": "https://news.novascotia.ca/en/2006/10/30/your-energy-rebate-coming-friday-dec-1",
+   "proof": [
+    "30 october 2006",
+    "the sales tax rebate for electricity and natural gas will come into force on jan\\. 1, 2007"
+   ],
+   "also": [
+    [
+     "https://bac-lac.wayback.archive-it.org/web/20080207002517/http:/www.gov.ns.ca/premier/publications/ProgressReport-June-2007.pdf",
+     [
+      "remove the provincial portion of the harmonized sales tax on all household energy costs by january 1, 2007"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ns-macdonald-basic",
+   "title": "Raise the basic amount to $8,231 by 2010",
+   "wording": "until it reaches $8,231 by 2010 - an increase of $1000 over 2006",
+   "how": "quote",
+   "made": "2007-06-01",
+   "deadline": "2010-01-01",
+   "category": "Tax",
+   "measure": {
+    "series": "nsBasicAmountLow",
+    "kind": "level",
+    "target": 8231,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2007-06-01",
+    "note": "First set out in the 2006 budget, in yearly steps of $250. He left office before the last step, which the next government carried out."
+   },
+   "source": "Government of Nova Scotia, progress report on commitments, June 2007",
+   "sourceUrl": "https://bac-lac.wayback.archive-it.org/web/20080207002517/http:/www.gov.ns.ca/premier/publications/ProgressReport-June-2007.pdf",
+   "proof": [
+    "until it reaches \\$8,231 by 2010 - an increase of \\$1000 over 2006"
+   ]
+  },
+  {
+   "id": "ns-macdonald-firefighters",
+   "title": "Raise the firefighter tax credit to $500 by 2009",
+   "wording": "This tax credit will increase to $375 in 2008 and to $500 in 2009.",
+   "how": "quote",
+   "made": "2007-03-23",
+   "deadline": "2009-01-01",
+   "category": "Tax",
+   "measure": {
+    "series": "nsFirefighterCredit",
+    "kind": "level",
+    "target": 500,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2007-01-01"
+   },
+   "source": "Government of Nova Scotia, Budget 2007–08 bulletin",
+   "sourceUrl": "https://news.novascotia.ca/en/2007/03/23/budget-bulletin-key-tax-measures",
+   "proof": [
+    "23 march 2007",
+    "this tax credit will increase to \\$375 in 2008 and to \\$500 in 2009"
+   ]
+  },
+  {
+   "id": "ns-macdonald-police",
+   "title": "Add 250 police officers in four years",
+   "wording": "the province announced 250 new officers to be added over four years, starting in spring 2007",
+   "how": "quote",
+   "made": "2006-11-16",
+   "deadline": "2011-03-31",
+   "category": "Public safety",
+   "measure": {
+    "series": "policeOfficersNS",
+    "kind": "change",
+    "target": 250,
+    "unit": "officers",
+    "direction": "atLeast",
+    "start": "2006-11-16",
+    "note": "Counts every police officer in the province, including those paid for by towns and the federal government. A 2009 news release said the province had paid for 150 extra officers by then."
+   },
+   "source": "Government of Nova Scotia, news release of 16 November 2006",
+   "sourceUrl": "https://news.novascotia.ca/en/2006/11/16/province-and-police-finalize-initial-new-officer-allocation",
+   "proof": [
+    "16 november 2006",
+    "the province announced 250 new officers to be added over four years, starting in spring 2007"
+   ],
+   "also": [
+    [
+     "https://news.novascotia.ca/en/2009/11/23/more-police-officers-help-make-community-safer",
+     [
+      "provided funding for an additional 150 enforcement officers"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ns-macdonald-emissions",
+   "title": "Cut emissions 10% below 1990 by 2020",
+   "wording": "reducing greenhouse-gas emissions to 10 per cent less than 1990 levels",
+   "how": "quote",
+   "made": "2007-03-22",
+   "deadline": "2020-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "emissionsNS",
+    "kind": "level",
+    "targetOf": {
+     "series": "emissionsNS",
+     "date": "1990-12-31",
+     "times": 0.9
+    },
+    "baseOf": {
+     "series": "emissionsNS",
+     "date": "1990-12-31"
+    },
+    "unit": "Mt",
+    "direction": "atMost",
+    "start": "2007-03-22",
+    "note": "Set in the Environmental Goals and Sustainable Prosperity Act, with 2020 as the date. Forests and land use aren't counted in this total."
+   },
+   "source": "Government of Nova Scotia, news release of 22 March 2007",
+   "sourceUrl": "https://news.novascotia.ca/en/2007/03/22/government-sets-new-goals-environment-prosperity",
+   "proof": [
+    "22 march 2007",
+    "reducing greenhouse-gas emissions to 10 per cent less than 1990 levels"
+   ],
+   "also": [
+    [
+     "https://nslegislature.ca/legc/bills/60th_1st/3rd_read/b146.htm",
+     [
+      "ten per cent below the levels that were emitted in the year 1990 by the year 2020"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ns-macdonald-renewables",
+   "title": "Get 18.5% of electricity from renewables by 2013",
+   "wording": "ensuring 18.5 per cent of electricity will come from renewable sources by 2013",
+   "how": "quote",
+   "made": "2007-03-22",
+   "deadline": "2013-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "renewableShareNS",
+    "kind": "level",
+    "target": 18.5,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2007-03-22",
+    "note": "The only figure found from his time in office is for 2007."
+   },
+   "source": "Government of Nova Scotia, news release of 22 March 2007",
+   "sourceUrl": "https://news.novascotia.ca/en/2007/03/22/government-sets-new-goals-environment-prosperity",
+   "proof": [
+    "22 march 2007",
+    "ensuring 18\\.5 per cent of electricity will come from renewable sources by 2013"
+   ]
+  },
+  {
+   "id": "ns-macdonald-wage",
+   "title": "Raise the minimum wage to $9.65 by October 2010",
+   "wording": "By Oct. 1, 2010, Nova Scotians earning minimum wage will make $9.65 per hour.",
+   "how": "quote",
+   "made": "2008-03-20",
+   "deadline": "2010-10-01",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "nsMinimumWage",
+    "kind": "level",
+    "target": 9.65,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2008-05-01",
+    "note": "He left office before the last two steps, which the next government carried out."
+   },
+   "source": "Government of Nova Scotia, news release of 20 March 2008",
+   "sourceUrl": "https://news.novascotia.ca/en/2008/03/20/minister-accepts-minimum-wage-review-committee-recommendations",
+   "proof": [
+    "20 march 2008",
+    "by oct\\. 1, 2010, nova scotians earning minimum wage will make \\$9\\.65 per hour"
+   ]
+  },
+  {
+   "id": "ns-macdonald-smallbusiness",
+   "title": "Halve the small business tax rate by 2013",
+   "wording": "Over three years starting in 2011, the government will cut the small business tax rate in half.",
+   "how": "quote",
+   "made": "2009-05-04",
+   "deadline": "2013-12-31",
+   "category": "Tax",
+   "measure": {
+    "series": "nsSmallBusinessRate",
+    "kind": "level",
+    "target": 2.5,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2009-05-04",
+    "note": "The budget with this promise was voted down on 4 May 2009, and he left office after the June election."
+   },
+   "source": "Government of Nova Scotia, Budget 2009–10 bulletin",
+   "sourceUrl": "https://news.novascotia.ca/en/2009/05/04/budget-bulletin-tax-changes-nova-scotians",
+   "proof": [
+    "4 may 2009",
+    "over three years starting in 2011, the government will cut the small business tax rate in half",
+    "2\\.5 per cent in 2013"
+   ]
+  }
+ ]
+}

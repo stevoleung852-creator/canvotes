@@ -1,0 +1,200 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "ab-notley",
+ "place": "ab",
+ "government": "Rachel Notley",
+ "party": "NDP",
+ "from": "2015-05-24",
+ "to": "2019-04-30",
+ "promises": [
+  {
+   "id": "ab-notley-wage",
+   "title": "A $15 minimum wage by 2018",
+   "wording": "Increase the minimum wage to $15 per hour by 2018.",
+   "how": "summary",
+   "made": "2015-04-19",
+   "election": 2015,
+   "deadline": "2018-12-31",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "abMinWage",
+    "kind": "level",
+    "target": 15,
+    "unit": "$ an hour",
+    "direction": "atLeast",
+    "start": "2015-05-24"
+   },
+   "source": "Alberta NDP platform 2015",
+   "sourceUrl": "https://bccare.ca/wp-content/uploads/Alberta_NDP_Platform_2015.pdf",
+   "proof": [
+    "wage to \\$15 per hour by 2018"
+   ]
+  },
+  {
+   "id": "ab-notley-corporate",
+   "title": "Raise the corporate tax rate to 12%",
+   "wording": "Increasing Alberta corporate tax to 12% (from 10%).",
+   "how": "quote",
+   "made": "2015-04-19",
+   "election": 2015,
+   "category": "Tax",
+   "measure": {
+    "series": "abCorporateRate",
+    "kind": "level",
+    "target": 12,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2015-05-24"
+   },
+   "source": "Alberta NDP platform 2015",
+   "sourceUrl": "https://bccare.ca/wp-content/uploads/Alberta_NDP_Platform_2015.pdf",
+   "proof": [
+    "increasing alberta corporate tax to 12% \\(from 10%\\)"
+   ]
+  },
+  {
+   "id": "ab-notley-balance",
+   "title": "Balance the budget in 2018",
+   "wording": "We will balance the budget in 2018.",
+   "how": "quote",
+   "made": "2015-04-19",
+   "election": 2015,
+   "deadline": "2019-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceAB",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2015-05-24",
+    "note": "Judged on the year from April 2018 to March 2019. In March 2018 the finance minister moved the date to 2023."
+   },
+   "source": "Alberta NDP platform 2015",
+   "sourceUrl": "https://bccare.ca/wp-content/uploads/Alberta_NDP_Platform_2015.pdf",
+   "proof": [
+    "we will balance the budget in 2018"
+   ],
+   "also": [
+    [
+     "https://www.cbc.ca/lite/story/1.4587160",
+     [
+      "the budget is going to be balanced in 2023"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ab-notley-small-business",
+   "title": "Cut the small business tax rate to 2%",
+   "wording": "Reducing the small business tax rate from three per cent to two per cent, effective January 1, 2017.",
+   "how": "quote",
+   "made": "2016-04-14",
+   "deadline": "2017-01-01",
+   "category": "Tax",
+   "measure": {
+    "series": "abSmallBusinessRate",
+    "kind": "level",
+    "target": 2,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2016-04-14"
+   },
+   "source": "Alberta government release, in the Gateway Gazette",
+   "sourceUrl": "https://gatewaygazette.ca/?p=133422",
+   "proof": [
+    "reducing the small business tax rate from three per cent to two per cent, effective january 1, 2017"
+   ]
+  },
+  {
+   "id": "ab-notley-carbon",
+   "title": "A $30 carbon price by 2018",
+   "wording": "The price of carbon in 2017 will be $20/tonne, escalating to $30/tonne by 2018.",
+   "how": "quote",
+   "made": "2015-11-22",
+   "deadline": "2018-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "abCarbonTax",
+    "kind": "level",
+    "target": 30,
+    "unit": "$ a tonne",
+    "direction": "atLeast",
+    "start": "2015-11-22"
+   },
+   "source": "Bennett Jones, on the Climate Leadership Plan",
+   "sourceUrl": "https://www.bennettjones.com/Publications-Section/Updates/Alberta-Announces-Climate-Leadership-Plan",
+   "proof": [
+    "price of carbon in 2017 will be \\$20/tonne, escalating to \\$30/tonne by 2018"
+   ]
+  },
+  {
+   "id": "ab-notley-coal",
+   "title": "End coal-fired electricity by 2030",
+   "wording": "By 2030 all coal-fired generation will be phased out.",
+   "how": "quote",
+   "made": "2015-11-22",
+   "deadline": "2030-12-31",
+   "category": "Energy",
+   "measure": {
+    "series": "abCoalPower",
+    "kind": "level",
+    "target": 0,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2015-11-22",
+    "note": "The last coal plant stopped in June 2024, five years after the government left office."
+   },
+   "source": "Bennett Jones, on the Climate Leadership Plan",
+   "sourceUrl": "https://www.bennettjones.com/Publications-Section/Updates/Alberta-Announces-Climate-Leadership-Plan",
+   "proof": [
+    "by 2030 all coal-fired generation will be phased out"
+   ]
+  },
+  {
+   "id": "ab-notley-renewables",
+   "title": "30% of electricity from renewables by 2030",
+   "wording": "By 2030 30 percent of Alberta's electric power will come from renewable sources.",
+   "how": "quote",
+   "made": "2015-11-22",
+   "deadline": "2030-12-31",
+   "category": "Energy",
+   "measure": {
+    "series": "abRenewables",
+    "kind": "level",
+    "target": 30,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2015-11-22"
+   },
+   "source": "Bennett Jones, on the Climate Leadership Plan",
+   "sourceUrl": "https://www.bennettjones.com/Publications-Section/Updates/Alberta-Announces-Climate-Leadership-Plan",
+   "proof": [
+    "by 2030 30 percent of alberta's electric power will come from renewable sources"
+   ]
+  },
+  {
+   "id": "ab-notley-oil-sands",
+   "title": "Keep oil sands emissions under 100 megatonnes",
+   "wording": "A greenhouse gas emissions cap at 100 megatonnes (Mt).",
+   "how": "summary",
+   "made": "2015-11-22",
+   "category": "Climate",
+   "measure": {
+    "series": "abOilSandsEmissions",
+    "kind": "every",
+    "target": 100,
+    "unit": "Mt",
+    "direction": "atMost",
+    "start": "2015-11-22",
+    "note": "The cap leaves out some power generation and new upgraders, so the figure here may count a little more than the cap does. Emissions were about 66 Mt when it was set."
+   },
+   "source": "Global News, on the Climate Leadership Plan",
+   "sourceUrl": "https://globalnews.ca/news/2355369/reaction-to-albertas-ambitious-climate-change-plan",
+   "proof": [
+    "greenhouse gas emissions cap at 100 megatonnes \\(mt\\)",
+    "november 22, 2015"
+   ]
+  }
+ ]
+}

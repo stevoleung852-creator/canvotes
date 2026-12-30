@@ -1,0 +1,212 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "ab-kenney",
+ "place": "ab",
+ "government": "Jason Kenney",
+ "party": "UCP",
+ "from": "2019-04-30",
+ "to": "2022-10-11",
+ "promises": [
+  {
+   "id": "ab-kenney-corporate",
+   "title": "Cut the corporate tax rate from 12% to 8%",
+   "wording": "Reduce the provincial tax rate on employers by one third, from 12% to 8% over four years.",
+   "how": "quote",
+   "made": "2019-03-04",
+   "election": 2019,
+   "deadline": "2023-04-30",
+   "category": "Tax",
+   "measure": {
+    "series": "abCorporateRate",
+    "kind": "level",
+    "target": 8,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2019-04-30"
+   },
+   "source": "Daily Hive, on the party’s campaign",
+   "sourceUrl": "https://dailyhive.com/calgary/jason-kenney-promised-2019-election-campaign",
+   "proof": [
+    "reduce the provincial tax rate on employers by one third, from 12% to 8% over four years",
+    "march 4 release"
+   ]
+  },
+  {
+   "id": "ab-kenney-carbon",
+   "title": "Repeal Alberta’s carbon tax",
+   "wording": "Bill 1 of a United Conservative government will be the Carbon Tax Repeal Act.",
+   "how": "quote",
+   "made": "2019-03-30",
+   "election": 2019,
+   "category": "Tax",
+   "measure": {
+    "series": "abCarbonTax",
+    "kind": "level",
+    "target": 0,
+    "unit": "$ a tonne",
+    "direction": "atMost",
+    "start": "2019-04-30",
+    "note": "Ottawa brought in its own charge in the province in January 2020."
+   },
+   "source": "Gateway Gazette, on the party’s platform",
+   "sourceUrl": "https://gatewaygazette.ca/?p=167079",
+   "proof": [
+    "bill 1 of a united conservative government will be the carbon tax repeal act"
+   ],
+   "also": [
+    [
+     "https://globalnews.ca/news/5014642",
+     [
+      "march 30: kenney said he'd end the carbon tax"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ab-kenney-balance",
+   "title": "Balance the budget by 2022–23",
+   "wording": "The platform leads to a balanced budget by 2022/23.",
+   "how": "summary",
+   "made": "2019-03-30",
+   "election": 2019,
+   "deadline": "2023-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceAB",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2019-04-30",
+    "note": "The budget was in surplus in 2021–22, a year early, and again in 2022–23. High oil and gas prices raised revenue in both years."
+   },
+   "source": "Gateway Gazette, on the party’s platform",
+   "sourceUrl": "https://gatewaygazette.ca/?p=167079",
+   "proof": [
+    "the platform leads to a balanced budget by 2022/23"
+   ]
+  },
+  {
+   "id": "ab-kenney-youth-wage",
+   "title": "A $13 minimum wage for workers 17 and under",
+   "wording": "Roll back Alberta's $15-an-hour minimum wage to $13 an hour for those 17 or younger.",
+   "how": "summary",
+   "made": "2019-03-17",
+   "election": 2019,
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "abYouthWage",
+    "kind": "level",
+    "target": 13,
+    "unit": "$ an hour",
+    "direction": "atMost",
+    "start": "2019-04-30"
+   },
+   "source": "Global News, list of campaign promises",
+   "sourceUrl": "https://globalnews.ca/news/5014642",
+   "proof": [
+    "roll back alberta's \\$15-an-hour minimum wage to \\$13 an hour for those 17 or younger"
+   ]
+  },
+  {
+   "id": "ab-kenney-red-tape",
+   "title": "Cut red tape by one-third in four years",
+   "wording": "Cut red tape on job creators by 1/3 over four years.",
+   "how": "quote",
+   "made": "2019-03-06",
+   "election": 2019,
+   "deadline": "2023-04-30",
+   "category": "Government",
+   "measure": {
+    "series": "abRedTape",
+    "kind": "level",
+    "target": 33.3,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2019-04-30",
+    "note": "The next government said the one-third mark was reached in early 2024."
+   },
+   "source": "Gateway Gazette, on the party’s platform",
+   "sourceUrl": "https://gatewaygazette.ca/?p=167079",
+   "proof": [
+    "cut red tape on job creators by 1/3 over four years"
+   ],
+   "also": [
+    [
+     "https://globalnews.ca/news/5014642",
+     [
+      "march 6: cut \\\"red tape\\\" by one-third"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ab-kenney-premier-pay",
+   "title": "Cut the premier’s pay by 10%",
+   "wording": "Cutting the premier's salary by 10%.",
+   "how": "summary",
+   "made": "2019-03-30",
+   "election": 2019,
+   "category": "Government",
+   "measure": {
+    "series": "abPremierPay",
+    "kind": "changePct",
+    "target": -10,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2019-04-30"
+   },
+   "source": "Daily Hive, on the party’s campaign",
+   "sourceUrl": "https://dailyhive.com/calgary/jason-kenney-promised-2019-election-campaign",
+   "proof": [
+    "cutting the premier's salary by 10%"
+   ]
+  },
+  {
+   "id": "ab-kenney-fees-half",
+   "title": "Halve child care fees by the end of 2022",
+   "wording": "A 50% reduction in average parent fees for licensed child care spaces by the end of 2022.",
+   "how": "quote",
+   "made": "2021-11-15",
+   "deadline": "2022-12-31",
+   "category": "Child care",
+   "measure": {
+    "series": "abChildCareFee",
+    "kind": "changePct",
+    "target": -50,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2021-11-15",
+    "note": "Paid for mostly by the federal government."
+   },
+   "source": "Canada–Alberta child care agreement",
+   "sourceUrl": "https://www.canada.ca/en/early-learning-child-care-agreement/agreements-provinces-territories/alberta-canada-wide-2021.html",
+   "proof": [
+    "50% reduction in average parent fees for licensed child care spaces by the end of 2022"
+   ]
+  },
+  {
+   "id": "ab-kenney-fees-ten",
+   "title": "$10-a-day child care by 2025–26",
+   "wording": "Reaching an average of $10 a day by fiscal year 2025 to 2026 for all licensed child care spaces.",
+   "how": "quote",
+   "made": "2021-11-15",
+   "deadline": "2026-03-31",
+   "category": "Child care",
+   "measure": {
+    "series": "abChildCareFee",
+    "kind": "level",
+    "target": 10,
+    "unit": "$ a day",
+    "direction": "atMost",
+    "start": "2021-11-15",
+    "note": "Paid for mostly by the federal government."
+   },
+   "source": "Canada–Alberta child care agreement",
+   "sourceUrl": "https://www.canada.ca/en/early-learning-child-care-agreement/agreements-provinces-territories/alberta-canada-wide-2021.html",
+   "proof": [
+    "reaching an average of \\$10 a day by fiscal year 2025 to 2026 for all licensed child care spaces"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "qc-couillard",
+ "place": "qc",
+ "government": "Couillard",
+ "party": "LIB",
+ "from": "2014-04-23",
+ "to": "2018-10-18",
+ "promises": [
+  {
+   "id": "qc-couillard-balance",
+   "title": "Balance the budget in 2015–16",
+   "wording": "A Liberal government will post a budget surplus as early as 2015–2016.",
+   "how": "translation",
+   "made": "2014-03-18",
+   "election": 2014,
+   "deadline": "2016-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceQC",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2014-03-18",
+    "note": "Quebec's law counts the budget as balanced after money is set aside for debt. By that measure these years show as exactly zero."
+   },
+   "source": "Quebec Liberal platform, 2014",
+   "sourceUrl": "https://www.poltext.org/sites/poltext.org/files/plateformesV2/Quebec/QC_PL_2014_LIB_fr.pdf",
+   "proof": [
+    "un gouvernement libéral réalisera un surplus budgétaire dès 2015-2016",
+    "18 mars 2014"
+   ]
+  },
+  {
+   "id": "qc-couillard-jobs",
+   "title": "Create 250,000 jobs in five years",
+   "wording": "commits to creating 250,000 jobs over the next 5 years",
+   "how": "translation",
+   "made": "2014-03-06",
+   "election": 2014,
+   "deadline": "2019-04-07",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "employmentQC",
+    "kind": "change",
+    "target": 250000,
+    "unit": "jobs",
+    "direction": "atLeast",
+    "start": "2014-03-06",
+    "note": "Counts the change in the number of people working. The five years are counted from the election."
+   },
+   "source": "Quebec Liberal platform, 2014",
+   "sourceUrl": "https://www.poltext.org/sites/poltext.org/files/plateformesV2/Quebec/QC_PL_2014_LIB_fr.pdf",
+   "proof": [
+    "s.engage à créer 250 000 emplois au cours des 5 prochaines années",
+    "6 mars 2014"
+   ]
+  },
+  {
+   "id": "qc-couillard-health-tax",
+   "title": "End the health tax",
+   "wording": "reduce the tax burden by gradually eliminating the health tax",
+   "how": "translation",
+   "made": "2014-03-18",
+   "election": 2014,
+   "category": "Tax",
+   "measure": {
+    "series": "qcHealthTax",
+    "kind": "level",
+    "target": 0,
+    "unit": "$",
+    "direction": "atMost",
+    "start": "2014-03-18"
+   },
+   "source": "Quebec Liberal platform, 2014",
+   "sourceUrl": "https://www.poltext.org/sites/poltext.org/files/plateformesV2/Quebec/QC_PL_2014_LIB_fr.pdf",
+   "proof": [
+    "réduira le fardeau fiscal des contribuables en éliminant graduellement la taxe santé"
+   ]
+  },
+  {
+   "id": "qc-couillard-super-clinics",
+   "title": "Open 50 super-clinics by the end of 2018",
+   "wording": "50 \"super-clinics\" will be opened by the end of 2018",
+   "how": "summary",
+   "made": "2016-04-25",
+   "deadline": "2018-12-31",
+   "category": "Health",
+   "measure": {
+    "series": "qcSuperClinics",
+    "kind": "level",
+    "target": 50,
+    "base": 0,
+    "unit": "clinics",
+    "direction": "atLeast",
+    "start": "2016-04-25",
+    "note": "The 2014 platform promised 50 without a date. The government left office with 49 open."
+   },
+   "source": "CBC News",
+   "sourceUrl": "https://amp.cbc.ca/news/canada/montreal/gaetan-barrette-super-clinics-doctor-shortage-1.3551907",
+   "proof": [
+    "50 .super-clinics. will be opened by the end of 2018"
+   ],
+   "also": [
+    [
+     "https://www.poltext.org/sites/poltext.org/files/plateformesV2/Quebec/QC_PL_2014_LIB_fr.pdf",
+     [
+      "création de 50 super-cliniques"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "qc-couillard-corporate-tax",
+   "title": "Cut the corporate tax rate to 11.5% by 2020",
+   "wording": "The general rate would be gradually reduced starting in 2017, to 11.5% in 2020.",
+   "how": "summary",
+   "made": "2015-03-26",
+   "deadline": "2020-01-01",
+   "category": "Tax",
+   "measure": {
+    "series": "qcCorporateRate",
+    "kind": "level",
+    "target": 11.5,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2015-03-26",
+    "note": "The later steps took effect under the next government."
+   },
+   "source": "TaxTips.ca, on the Quebec 2015 budget",
+   "sourceUrl": "https://www.taxtips.ca/smallbusiness/corporatetax/corporate-tax-rates-2015.htm",
+   "proof": [
+    "gradually reduced starting in 2017, as follows: 11\\.8% in 2017 11\\.7% in 2018 11\\.6% in 2019 11\\.5% in 2020"
+   ]
+  },
+  {
+   "id": "qc-couillard-emissions",
+   "title": "Cut emissions 37.5% below 1990 levels by 2030",
+   "wording": "a Quebec target for reducing greenhouse gas emissions by 37.5% below the 1990 level in 2030",
+   "how": "translation",
+   "made": "2015-11-27",
+   "deadline": "2030-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "emissionsQC",
+    "kind": "level",
+    "targetOf": {
+     "series": "emissionsQC",
+     "date": "1990-12-31",
+     "times": 0.625
+    },
+    "baseOf": {
+     "series": "emissionsQC",
+     "date": "1990-12-31"
+    },
+    "unit": "Mt",
+    "direction": "atMost",
+    "start": "2015-11-27",
+    "note": "Quebec's own count also subtracts credits bought in the carbon market; this one doesn't."
+   },
+   "source": "Office of the environment minister, 27 November 2015",
+   "sourceUrl": "https://www.newswire.ca/fr/news-releases/quebec-adopte-la-cible-de-reduction-de-gaz-a-effet-de-serre-la-plus-ambitieuse-au-canada-555926581.html",
+   "proof": [
+    "37,5 % sous le niveau de 1990 en 2030"
+   ]
+  }
+ ]
+}

@@ -15,7 +15,8 @@ A government file (tools/data/promises/<place>-<name>.json) holds, for each prom
                  start), "every" (each period since start); target, unit, direction (atLeast / atMost), base (a fixed zero);
                  targetOf / baseOf take a figure from a series ({series, date, times}) so it is never typed by hand
   proof, also    text that must be on sourceUrl, and on any other page [[url, [text]]]
-series.json holds rates and limits that no data table gives, each point with its page; requests.json the Access to
+series.json holds rates and limits that no data table gives, each point with its page; tables.json says which official
+table each other figure comes from and how it is worked out (table_series below); requests.json the Access to
 Information requests. Selection rule: RULE below, the same for every party.
 
 Any failed check stops it with a non-zero exit and leaves the old file alone.
@@ -47,8 +48,8 @@ PROVINCE = {"sk": "Saskatchewan", "mb": "Manitoba", "on": "Ontario", "qc": "Queb
 LOADED = re.compile(r"\b(broken|failed|lied|flip-?flop|slashed|massive|finally|disappoint\w*)\b", re.I)
 RULE = ("A promise is listed when it has a number in it, the party or government made it in an election campaign, a throne "
         "speech, a budget or an official announcement, and an official figure measures the same thing. The same test is used "
-        "for every party. It covers federal governments since 2006 and the province and territory governments in office now; "
-        "a place isn’t shown where no promise that fits was found. This isn’t everything a government promised: promises "
+        "for every party. It covers federal, province and territory governments since about 2006; a place or government isn’t "
+        "shown where no promise that fits was found. This isn’t everything a government promised: promises "
         "without a number are left out, and there may be others that fit.")
 CHECKS = []
 
@@ -242,7 +243,7 @@ def finance_series():
         head, rows = frt(ed, part, table)
         names = [re.sub(r"\(\d+\)|\s+", " ", h).strip().lower() for h in head]
         c = names.index("reported balance") if "reported balance" in names else column(head, "deficit (-) or surplus")
-        vals = {y: htmltables.number(r[c]) for y, r in rows.items() if y >= "2010-11"}
+        vals = {y: htmltables.number(r[c]) for y, r in rows.items() if y >= "2005-06"}
         expect(max(vals) == f"{ed - 1}-{ed % 100:02d}" and None not in vals.values(), f"{geo}'s balance {vals[max(vals)]:,.0f} million in {max(vals)}")
         out["balance" + code] = series_def(f"{geo} budget balance", "$B", "FY", f"Department of Finance Canada, Fiscal Reference Tables {ed}", f"{FRT}{ed}/part-{part}.html",
             "Surplus or deficit (−) for each budget year ending 31 March, from the province’s public accounts.", [[fiscal(y), v / 1000] for y, v in sorted(vals.items())])
@@ -269,7 +270,7 @@ def page_series():
     ca, ns = tot["Canada"], tot["Nova Scotia"]
     expect(set(page) == set(ca) and all(abs(page[y] - ca[y]) < 1 for y in page), f"Canada's emissions, {len(ca)} years to {max(ca)}, match the indicator page ({ca[max(ca)]:.0f} Mt)")
     expect(abs(ns["2005"] - 22.0) < 0.1 and max(ns) == max(ca), f"Nova Scotia's emissions {ns['2005']:.1f} Mt in 2005, {ns[max(ns)]:.1f} Mt in {max(ns)}")
-    for key, name, d in [("emissionsCA", "Greenhouse gas emissions, Canada", ca), ("emissionsNS", "Greenhouse gas emissions, Nova Scotia", ns)]:
+    for key, name, d in [("emissionsCA", "Greenhouse gas emissions, Canada", ca)]:
         out[key] = series_def(name, "Mt", "Y", "Environment and Climate Change Canada, National Inventory", GHG,
             "Million tonnes of carbon dioxide equivalent in a year, without land use and forestry. Past years get revised with each release.", [[f"{y}-12-31", v] for y, v in sorted(d.items())])
 
@@ -291,6 +292,71 @@ def page_series():
     expect(v[10] == 1.47 and v[11] == 2.01, f"NATO: Canada {v[0]}% in 2014, {v[10]}% in 2024, {v[11]}% in 2025 (estimate)")
     out["natoShare"] = series_def("Defence spending as a share of the economy", "%", "FY", "NATO, Defence Expenditure of NATO Countries (2014–2025)", NATO,
         "NATO’s own definition of defence spending. For Canada each figure covers the budget year from 1 April to 31 March. 2024–25 and 2025–26 are NATO estimates.", [[f"{2015 + i}-03-31", x] for i, x in enumerate(v)])
+    return out
+
+
+# ---- Provinces and territories: figures described in tables.json ----
+def period_points(s, period):
+    """A table's readings, dated the last day of the period each covers. A year that isn't over yet is left out."""
+    if period in ("sum4", "sum12"):
+        s = by_year(s, int(period[3:]))
+    else:
+        end = {"day": lambda d: d, "month": lambda d: month_end(int(d[:4]), int(d[5:7])), "quarter": quarter_end,
+               "year": lambda d: d[:4] + "-12-31", "may15": lambda d: d[:4] + "-05-15"}[period]
+        s = [[end(d), v] for d, v in s]
+    return {d: v for d, v in s if d <= TODAY.isoformat()}
+
+
+def table_series():
+    """tables.json: {key: {title, unit, freq, notes, since, scale, known, and one of statcan / ghg / finance}}.
+
+    statcan   add up the "add" rows, take off "less", divide by "over" ([table, row]) or by the days in the period
+    ghg       one region of the national emissions inventory (index 0 is the total, 8 the oil sands)
+    finance   one province's column in the Fiscal Reference Tables (the newest edition unless "edition" is given)
+    known     a reading seen when the entry was written: a big difference later means the wrong row
+    """
+    out, ghg = {}, {}
+    for r in csv.DictReader(io.StringIO(pages.download(GHG_CSV).decode("utf-8-sig", "replace"))):
+        if re.fullmatch(r"[\d.]+", r["Total (kt CO2e)"]):  # some small regions' rows are held back ("x")
+            ghg.setdefault((r["Region"], r["Index"]), []).append([r["Year"] + "-12-31", float(r["Total (kt CO2e)"]) / 1000])
+    for k, s in json.loads((SRC / "tables.json").read_text())["series"].items():
+        scale = s.get("scale", 1)
+        if g := s.get("ghg"):
+            pts, source, url = sorted(ghg.get((g["region"], g["index"]), [])), "Environment and Climate Change Canada, National Inventory", GHG
+        elif g := s.get("finance"):
+            ed = g.get("edition", TODAY.year)
+            head, rows = frt(ed, g["part"], g["table"])
+            c = column(head, g["column"])
+            pts = [[fiscal(y), htmltables.number(r[c])] for y, r in sorted(rows.items()) if htmltables.number(r[c]) is not None]
+            source, url = f"Department of Finance Canada, Fiscal Reference Tables {ed}", f"{FRT}{ed}/part-{g['part']}.html"
+        else:
+            c = s["statcan"]
+            read = lambda pid, members: period_points([(d, v) for d, v, _ in statcan.series(pid, members)], c["period"])
+            add = [read(c["pid"], m) for m in c["add"]]
+            v = {d: sum(a.get(d, 0) for a in add) for d in sorted(set().union(*add))}
+            used = [c["pid"]]
+            if "less" in c:
+                x = read(c["pid"], c["less"])
+                v = {d: v[d] - x[d] for d in v if d in x}
+            if "over" in c:
+                x = read(*c["over"])
+                v = {d: v[d] / x[d] for d in v if x.get(d)}
+                used += [p for p in [c["over"][0]] if p not in used]
+            if c.get("perDay"):
+                days = lambda d: calendar.monthrange(int(d[:4]), int(d[5:7]))[1] if c["period"] == "month" else 365 + calendar.isleap(int(d[:4]))
+                v = {d: x / days(d) for d, x in v.items()}
+            pts = [[d, x] for d, x in v.items()]
+            name = lambda p: f"{str(p)[:2]}-{str(p)[2:4]}-{str(p)[4:]}"
+            source, url = ("Canada Mortgage and Housing Corporation, through Statistics Canada table " if c["pid"] == 34100135 else SC) + " and ".join(map(name, used)), table_url(c["pid"])
+        pts = [[d, v * scale] for d, v in pts]
+        if len(pts) < 4:
+            fail(f"{k}: {len(pts)} points")
+        if kn := s.get("known"):
+            now = dict(map(tuple, pts)).get(kn[0])
+            if now is None or abs(now - kn[1]) > max(0.1 * abs(kn[1]), 0.15):
+                fail(f"{k}: {now} for {kn[0]}, was {kn[1]}")
+        out[k] = series_def(s["title"], s["unit"], s["freq"], source, url, s["notes"], pts, s.get("since", "2005-01-01"))
+        CHECKS.append(f"{s['title']}: {pts[-1][1]:,.1f} {s['unit']} at {pts[-1][0]}")
     return out
 
 
@@ -345,10 +411,10 @@ def main():
     if "--fresh" in sys.argv:
         statcan.FRESH = True
         ATI_FILE.unlink(missing_ok=True)
-        for u in [GHG, GHG_CSV, WATER, STAFF, NATO] + [f"{FRT}{TODAY.year}/part-{p}.html" for p in (1, 4)]:
+        for u in [GHG, GHG_CSV, WATER, STAFF, NATO] + [f"{FRT}{TODAY.year}/part-{p}.html" for p in (1, 4, 5)]:
             for f in pages._paths(u):
                 f.unlink(missing_ok=True)
-    figures = {**statcan_series(), **finance_series(), **page_series()}
+    figures = {**statcan_series(), **finance_series(), **page_series(), **table_series()}
 
     bad, urls = [], set()
 
@@ -366,6 +432,7 @@ def main():
                 bad.append(f"{who}: not on the page: {p!r} ({url})")
 
     hand = json.loads((SRC / "series.json").read_text())["series"]
+    old = {k for k, s in json.loads((SRC / "tables.json").read_text())["series"].items() if "edition" in s.get("finance", {})}
     for k, s in hand.items():
         for p in s["points"]:
             if len(p) > 2:
@@ -384,7 +451,7 @@ def main():
         # A table that has quietly stopped being updated must not pass as current. The debt ratios (old editions) and the
         # 2018 poverty line (kept so 2015 compares with later years) are meant to stop.
         limit = {"M": 80, "Q": 200, "Y": 860, "FY": 480}.get(s["freq"])
-        if limit and k not in {"debtRatio2015", "debtRatio2020", "povertyRate", "childrenPoverty"} and (TODAY - datetime.date.fromisoformat(ds[-1])).days > limit:
+        if limit and k not in {"debtRatio2015", "debtRatio2020", "povertyRate", "childrenPoverty"} | old and (TODAY - datetime.date.fromisoformat(ds[-1])).days > limit:
             bad.append(f"{k}: newest figure is from {ds[-1]}")
 
     leaders = json.loads((DATA / "leaders.json").read_text())
@@ -419,6 +486,8 @@ def main():
                 m["base"] = dict(map(tuple, figures[b["series"]]["points"]))[b["date"]]
             if m["kind"] not in KINDS or m["direction"] not in {"atLeast", "atMost"} or "target" not in m or p["how"] not in HOW:
                 bad.append(f"{i}: bad measure")
+            if any(not isinstance(m.get(x, 0), (int, float)) for x in ("target", "base")):
+                bad.append(f"{i}: target and base must be numbers; use targetOf / baseOf for a figure from a series")
             if m["kind"] in {"level", "cumulative", "every", "change"} and m["unit"] != s["unit"]:
                 bad.append(f"{i}: promise is in {m['unit']}, its figure in {s['unit']}")
             if len(p["title"]) > 60 or len(p["wording"].split()) > 26 or len(m.get("note", "")) > 330:

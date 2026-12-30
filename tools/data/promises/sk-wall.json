@@ -1,0 +1,450 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "sk-wall",
+ "place": "sk",
+ "government": "Wall",
+ "party": "SKP",
+ "from": "2007-11-21",
+ "to": "2018-02-02",
+ "promises": [
+  {
+   "id": "sk-wall-used-cars",
+   "title": "Take the sales tax off used cars",
+   "wording": "eliminate the PST on the purchase of used cars and trucks, if the PST has already been paid once on that vehicle in Saskatchewan",
+   "how": "summary",
+   "made": "2007-10-19",
+   "election": 2007,
+   "category": "Tax",
+   "measure": {
+    "series": "usedVehiclePSTSK",
+    "kind": "level",
+    "target": 0,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2007-10-19",
+    "note": "Covers light vehicles already taxed once in the province. The tax came back in April 2018, after this government left office."
+   },
+   "source": "Saskatchewan Party platform, 2007, as quoted by a blog that tracked its promises",
+   "sourceUrl": "https://saskpartypromises.blogspot.com",
+   "proof": [
+    "eliminate the pst on the purchase of used cars and trucks, if the pst has already been paid once on that vehicle in saskatchewan",
+    "page 14 of the saskatchewan party's election platform"
+   ],
+   "also": [
+    [
+     "https://www.saskatchewan.ca/government/news-and-media/2007/november/26/new-government-confirms-no-pst-on-used-cars",
+     [
+      "government's commitment to eliminate the provincial sales tax \\(pst\\) on used cars and trucks"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "sk-wall-small-business",
+   "title": "Cut the small business tax rate to 2%",
+   "wording": "The small business tax rate will be reduced from 4.5 per cent to 2.0 per cent beginning July 1, 2011",
+   "how": "quote",
+   "made": "2011-03-23",
+   "deadline": "2011-07-01",
+   "category": "Tax",
+   "measure": {
+    "series": "smallBusinessSK",
+    "kind": "level",
+    "target": 2,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2011-03-23"
+   },
+   "source": "Government of Saskatchewan, budget news release of 23 March 2011",
+   "sourceUrl": "https://www.saskatchewan.ca/government/news-and-media/2011/march/23/the-saskatchewan-advantage-lower-taxes-improved-services-less-debt",
+   "proof": [
+    "small business tax rate will be reduced from 4\\.5 per cent to 2\\.0 per cent beginning july 1, 2011"
+   ]
+  },
+  {
+   "id": "sk-wall-population",
+   "title": "Grow to 1.2 million people by 2020",
+   "wording": "1.2 million people living in Saskatchewan by 2020",
+   "how": "quote",
+   "made": "2012-10-16",
+   "deadline": "2020-12-31",
+   "category": "Population",
+   "measure": {
+    "series": "populationSK",
+    "kind": "level",
+    "target": 1200000,
+    "unit": "people",
+    "direction": "atLeast",
+    "start": "2012-10-16"
+   },
+   "source": "The Saskatchewan Plan for Growth, 16 October 2012",
+   "sourceUrl": "https://www.saskatchewan.ca/-/media/news-archive/2012/october/16/premier-wall-releases-the-saskatchewan-plan-for-growth/plan-for-growth-executive-summary.pdf",
+   "proof": [
+    "1\\.2 million people living in saskatchewan by 2020"
+   ],
+   "also": [
+    [
+     "https://www.saskatchewan.ca/government/news-and-media/2012/october/16/premier-wall-releases-the-saskatchewan-plan-for-growth",
+     [
+      "released on october 16, 2012"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "sk-wall-workers",
+   "title": "60,000 more people working by 2020",
+   "wording": "60,000 more people working in Saskatchewan by 2020",
+   "how": "quote",
+   "made": "2012-10-16",
+   "deadline": "2020-12-31",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "employmentSK",
+    "kind": "change",
+    "target": 60000,
+    "unit": "jobs",
+    "direction": "atLeast",
+    "start": "2012-10-16",
+    "note": "Counts everyone with a job, compared with September 2012. Monthly figures for one province move around, so small changes may not mean much."
+   },
+   "source": "The Saskatchewan Plan for Growth, 16 October 2012",
+   "sourceUrl": "https://www.saskatchewan.ca/-/media/news-archive/2012/october/16/premier-wall-releases-the-saskatchewan-plan-for-growth/plan-for-growth-executive-summary.pdf",
+   "proof": [
+    "60,000 more people working in saskatchewan by 2020"
+   ],
+   "also": [
+    [
+     "https://www.saskatchewan.ca/government/news-and-media/2012/october/16/premier-wall-releases-the-saskatchewan-plan-for-growth",
+     [
+      "released on october 16, 2012"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "sk-wall-exports",
+   "title": "Double exports by 2020",
+   "wording": "Double the value of Saskatchewan's exports by 2020",
+   "how": "quote",
+   "made": "2012-10-16",
+   "deadline": "2020-12-31",
+   "category": "Trade",
+   "measure": {
+    "series": "exportsSK",
+    "kind": "changePct",
+    "target": 100,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2012-10-16",
+    "note": "Goods sold to other countries, in dollars of the day, compared with 2011, the last full year before the plan. Crop, potash and oil prices move this figure a lot."
+   },
+   "source": "The Saskatchewan Plan for Growth, 16 October 2012",
+   "sourceUrl": "https://www.saskatchewan.ca/-/media/news-archive/2012/october/16/premier-wall-releases-the-saskatchewan-plan-for-growth/plan-for-growth-executive-summary.pdf",
+   "proof": [
+    "double the value of saskatchewan's exports by 2020"
+   ],
+   "also": [
+    [
+     "https://www.saskatchewan.ca/government/news-and-media/2012/october/16/premier-wall-releases-the-saskatchewan-plan-for-growth",
+     [
+      "released on october 16, 2012"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "sk-wall-crops",
+   "title": "Grow 10 million more tonnes of crops by 2020",
+   "wording": "Increase crop production by 10 million tonnes by 2020",
+   "how": "quote",
+   "made": "2012-10-16",
+   "deadline": "2020-12-31",
+   "category": "Farming and food",
+   "measure": {
+    "series": "cropsSK",
+    "kind": "change",
+    "target": 10,
+    "unit": "million tonnes",
+    "direction": "atLeast",
+    "start": "2012-10-16",
+    "note": "Compared with the 2011 harvest, the last one complete before the plan, which didn't name a starting year. The 2012 harvest was about the same size. Harvests swing with the weather."
+   },
+   "source": "The Saskatchewan Plan for Growth, 16 October 2012",
+   "sourceUrl": "https://www.saskatchewan.ca/-/media/news-archive/2012/october/16/premier-wall-releases-the-saskatchewan-plan-for-growth/plan-for-growth-executive-summary.pdf",
+   "proof": [
+    "increase crop production by 10 million tonnes by 2020"
+   ],
+   "also": [
+    [
+     "https://www.saskatchewan.ca/government/news-and-media/2012/october/16/premier-wall-releases-the-saskatchewan-plan-for-growth",
+     [
+      "released on october 16, 2012"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "sk-wall-corporate-tax",
+   "title": "Cut the corporate tax rate to 10% by 2015",
+   "wording": "Lower the incorporated business tax rate from 12 to 10 per cent by 2015",
+   "how": "quote",
+   "made": "2012-10-16",
+   "deadline": "2015-12-31",
+   "category": "Tax",
+   "measure": {
+    "series": "corporateRateSK",
+    "kind": "level",
+    "target": 10,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2012-10-16",
+    "note": "The general rate, for larger companies. It was cut to 11.5% in July 2017 and went back to 12% in January 2018."
+   },
+   "source": "The Saskatchewan Plan for Growth, 16 October 2012",
+   "sourceUrl": "https://www.saskatchewan.ca/-/media/news-archive/2012/october/16/premier-wall-releases-the-saskatchewan-plan-for-growth/plan-for-growth-executive-summary.pdf",
+   "proof": [
+    "lower the incorporated business tax rate from 12 to 10 per cent by 2015"
+   ],
+   "also": [
+    [
+     "https://www.saskatchewan.ca/government/news-and-media/2012/october/16/premier-wall-releases-the-saskatchewan-plan-for-growth",
+     [
+      "released on october 16, 2012"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "sk-wall-surgery",
+   "title": "No surgery waits over three months by 2014",
+   "wording": "Reduce surgical wait times to no more than three months by 2014",
+   "how": "quote",
+   "made": "2012-10-16",
+   "deadline": "2014-12-31",
+   "category": "Health",
+   "measure": {
+    "series": "surgeryWaitsSK",
+    "kind": "level",
+    "target": 0,
+    "unit": "people",
+    "direction": "atMost",
+    "start": "2012-10-16",
+    "note": "No waits over three months means nobody on the list that long, so the target is zero. “By 2014” is read as the end of 2014; the figure used is the last one before then, for March 2014."
+   },
+   "source": "The Saskatchewan Plan for Growth, 16 October 2012",
+   "sourceUrl": "https://www.saskatchewan.ca/-/media/news-archive/2012/october/16/premier-wall-releases-the-saskatchewan-plan-for-growth/plan-for-growth-executive-summary.pdf",
+   "proof": [
+    "reduce surgical wait times to no more than three months by 2014"
+   ],
+   "also": [
+    [
+     "https://www.saskatchewan.ca/government/news-and-media/2012/october/16/premier-wall-releases-the-saskatchewan-plan-for-growth",
+     [
+      "released on october 16, 2012"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "sk-wall-renewables",
+   "title": "Half of power capacity from renewables by 2030",
+   "wording": "An objective of 50 per cent renewable power by 2030 is ambitious, but I'm confident SaskPower can meet the target",
+   "how": "quote",
+   "made": "2015-11-23",
+   "deadline": "2030-12-31",
+   "category": "Energy",
+   "measure": {
+    "series": "renewableCapacitySK",
+    "kind": "level",
+    "target": 50,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2015-11-23",
+    "note": "Said by the minister responsible for SaskPower. Compares what power plants could produce, the way SaskPower gave its 25% starting point, not the power they made."
+   },
+   "source": "CBC News, 23 November 2015",
+   "sourceUrl": "https://www.cbc.ca/lite/story/1.3330892",
+   "proof": [
+    "an objective of 50 per cent renewable power by 2030 is ambitious",
+    "november 23, 2015",
+    "25 per cent of the province's generation capacity comes from renewable sources"
+   ]
+  },
+  {
+   "id": "sk-wall-nurses",
+   "title": "Hire 800 nurses in four years",
+   "wording": "hire 800 registered nurses with annual targets over the next four years",
+   "how": "summary",
+   "made": "2008-02-28",
+   "deadline": "2012-02-28",
+   "category": "Health",
+   "measure": {
+    "series": "nursesAddedSK",
+    "kind": "level",
+    "target": 800,
+    "unit": "nurses",
+    "direction": "atLeast",
+    "start": "2008-02-28",
+    "base": 0,
+    "note": "Counts registered and registered psychiatric nurses above the number working when the deal with the nurses' union was signed."
+   },
+   "source": "Government of Saskatchewan, news release of 28 February 2008",
+   "sourceUrl": "https://www.saskatchewan.ca/government/news-and-media/2008/february/28/saskatchewan-union-of-nurses-and-government-of-saskatchewan-partner-to-retain-and-recruit-nurses",
+   "proof": [
+    "800 registered nurses",
+    "over the next four years"
+   ]
+  },
+  {
+   "id": "sk-wall-police",
+   "title": "Add 120 police officers in four years",
+   "wording": "The government repeated its election promise to hire 120 more police officers over four years.",
+   "how": "summary",
+   "made": "2008-03-14",
+   "deadline": "2012-03-31",
+   "category": "Public safety",
+   "measure": {
+    "series": "policeAddedSK",
+    "kind": "level",
+    "target": 120,
+    "unit": "officers",
+    "direction": "atLeast",
+    "start": "2008-03-14",
+    "base": 0,
+    "note": "Counts positions the province paid for, not the number of officers on duty."
+   },
+   "source": "Government of Saskatchewan, news release of 14 March 2008",
+   "sourceUrl": "https://www.saskatchewan.ca/government/news-and-media/2008/march/14/province-signs-on-for-117-million-in-federal-policing-funding",
+   "proof": [
+    "election promise to hire an additional 120 police officers over the next four years"
+   ]
+  },
+  {
+   "id": "sk-wall-debt-2008",
+   "title": "Pay down $250 million of debt in the first year",
+   "wording": "will pay down $250-million of the province's debt in the first year",
+   "how": "summary",
+   "made": "2007-10-19",
+   "election": 2007,
+   "deadline": "2009-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "debtSK",
+    "kind": "change",
+    "target": -0.25,
+    "unit": "$B",
+    "direction": "atMost",
+    "start": "2008-03-31",
+    "note": "Measured over the first full budget year. High oil and potash revenue paid for much of the repayment. Covers the debt of the province's general fund, not Crown corporations."
+   },
+   "source": "Saskatchewan Party platform, 2007, as recorded by a promise-tracking blog",
+   "sourceUrl": "https://saskpartypromises.blogspot.com",
+   "proof": [
+    "will pay down \\$250-million of the province's debt in the first year"
+   ]
+  },
+  {
+   "id": "sk-wall-seniors-income",
+   "title": "Raise the Seniors Income Plan by 40% in four years",
+   "wording": "increasing Seniors Income Plan benefits by over 40 per cent over the next four years",
+   "how": "quote",
+   "made": "2011-12-05",
+   "deadline": "2015-12-31",
+   "category": "Seniors",
+   "measure": {
+    "series": "seniorsIncomeSK",
+    "kind": "changePct",
+    "target": 40,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2011-12-05",
+    "note": "The most a single senior can get each month, compared with $190 in 2011."
+   },
+   "source": "Throne speech highlights, 5 December 2011",
+   "sourceUrl": "https://www.saskatchewan.ca/-/media/news-archive/2011/december/05/throne-speech-keeps-election-commitments-and-keeps-saskatchewan-moving-forward/throne-speech-highlights-english.pdf",
+   "proof": [
+    "increasing seniors income plan benefits by over 40 per cent over the next four years"
+   ]
+  },
+  {
+   "id": "sk-wall-child-care",
+   "title": "Add 2,000 child-care spaces in four years",
+   "wording": "The Saskatchewan Party promised 2,000 more child-care spaces over four years.",
+   "how": "summary",
+   "made": "2011-10-31",
+   "election": 2011,
+   "deadline": "2016-03-31",
+   "category": "Child care",
+   "measure": {
+    "series": "childCareSpacesSK",
+    "kind": "change",
+    "target": 2000,
+    "unit": "spaces",
+    "direction": "atLeast",
+    "start": "2011-10-31",
+    "note": "Counts spaces the province had paid for, compared with May 2011. Spaces can open some time after they're funded."
+   },
+   "source": "Global News, 31 October 2011",
+   "sourceUrl": "https://globalnews.ca/news/172023/more-child-care-spaces-under-sask-party-government-wall",
+   "proof": [
+    "create 2,000 new child care spaces"
+   ],
+   "also": [
+    [
+     "https://www.saskatchewan.ca/-/media/news-archive/2011/december/05/throne-speech-keeps-election-commitments-and-keeps-saskatchewan-moving-forward/throne-speech-highlights-english.pdf",
+     [
+      "in the next four years, an additional 2,000 child care spaces will be created"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "sk-wall-emissions",
+   "title": "Cut emissions 20% from 2006 by 2020",
+   "wording": "reducing greenhouse gas emissions by 20 per cent from 2006 levels by 2020",
+   "how": "quote",
+   "made": "2009-12-01",
+   "deadline": "2020-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "emissionsSK",
+    "kind": "changePct",
+    "target": -20,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2006-12-31",
+    "note": "Judged on the last year before Wall left office. By 2020, emissions were about 9% below 2006 in the current federal figures."
+   },
+   "source": "Government of Saskatchewan, news release of 1 December 2009",
+   "sourceUrl": "https://www.saskatchewan.ca/government/news-and-media/2009/december/01/government-reintroduces-climate-change-legislation",
+   "proof": [
+    "reducing greenhouse gas emissions by 20 per cent from 2006 levels by 2020"
+   ]
+  },
+  {
+   "id": "sk-wall-balance-2018",
+   "title": "Balance the budget by 2017–18",
+   "wording": "The 2016 platform predicted the province would return to a balanced budget by 2017–18.",
+   "how": "summary",
+   "made": "2016-03-19",
+   "election": 2016,
+   "deadline": "2018-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceSK",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2016-03-19",
+    "note": "Wall left office two months before that budget year ended; it closed with a deficit of about $0.3 billion. In 2017 the government moved the goal to 2019–20."
+   },
+   "source": "CBC News, 19 March 2016",
+   "sourceUrl": "https://amp.cbc.ca/lite/story/1.3499180",
+   "proof": [
+    "the province would return to a balanced budget by 2017-18"
+   ]
+  }
+ ]
+}

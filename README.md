@@ -12,7 +12,7 @@ SwiftUI iOS app (iOS 18+) for following Canadian politics: election results by r
 - **Political Donations**: gifts to federal parties, riding associations, candidates and leadership contestants since 2007, gifts to parties in Ontario, Quebec, BC and Alberta, and election spending against the legal limit.
 - **Cyber Security**: where to report a crime or scam, Cyber Centre alerts, trends, a business checklist, and the laws and money behind it.
 - **Tax changes**: 116 new taxes, increases, cuts and repeals since 2006, federal and in every province and territory, with the government that made each.
-- **Promise tracker**: 54 election promises with a number in them, from 13 governments, judged against official figures by one set of rules, with real access-to-information requests about them.
+- **Promise tracker**: 421 promises with a number in them, from 52 federal, province and territory governments since about 2006, judged against official figures by one set of rules, with real access-to-information requests about them.
 - **Watch**: 14,500 recordings from 11 official YouTube channels (CPAC, the Senate, Parliament, the Speaker and seven legislatures), leaders' debates by election, which chambers are sitting now or next, and the day's video from a vote's page.
 - **Parties**: the federal parties' official websites.
 - **Ask AI**: a plain-English explanation of a result, vote, policy or member, on the device with Apple Intelligence or through the reader's own Claude or ChatGPT.
@@ -142,9 +142,11 @@ python3 -I tools/build_taxes.py        # tools/data/tax_changes.json, checked ag
 python3 -I tools/build_promises.py     # tools/data/promises/ and the official figures -> promises.json
 ```
 
-- A promise is included if it has a number that an official figure can test. Governments before the present one are covered federally only. The rules are the same for every party (`Promises.swift`, with tests in `PromiseTests.swift`).
+- A promise is included if it has a number that an official figure can test. Federal, province and territory governments since about 2006 are covered; Nunavut and the Northwest Territories have no parties, so they aren't. The rules are the same for every party (`Promises.swift`, with tests in `PromiseTests.swift`).
 - Homes promises are judged on homes started: Statistics Canada stopped publishing completions for the whole country in 2022.
-- Four promises rest on news reports and two Quebec quotes are our own translations; the app says so on each.
+- 150 promises rest on a news report's or another summary's account of them, and 28 Quebec quotes are our own translations; the app says so on each.
+- `tables.json` says which official table each provincial figure comes from and how it's worked out; `series.json` holds rates and counts read from a page by hand. The hand-read ones don't update themselves: check them when a government changes a rate.
+- A government that left office is judged on its last figures: a rate it had set by then counts as delivered, while a level that could still move (emissions, a balance) stays unfinished until its deadline.
 
 ## Live counts
 

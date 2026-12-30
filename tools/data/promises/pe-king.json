@@ -1,0 +1,272 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "pe-king",
+ "place": "pe",
+ "government": "King",
+ "party": "PC",
+ "from": "2019-05-09",
+ "to": "2025-02-21",
+ "promises": [
+  {
+   "id": "pe-king-small-business",
+   "title": "Cut the small business tax rate to 1%",
+   "wording": "Lower the small business tax rate to one per cent by January 2020.",
+   "how": "summary",
+   "made": "2019-03-27",
+   "election": 2019,
+   "deadline": "2020-01-31",
+   "category": "Tax",
+   "measure": {
+    "series": "peSmallBusinessRate",
+    "kind": "level",
+    "target": 1,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2019-03-27",
+    "note": "Cut in three steps: 3% in 2020, 2% in 2021 and 1% in 2022. The date is from the campaign announcement; the full platform gave none."
+   },
+   "source": "CBC News, 27 March 2019",
+   "sourceUrl": "https://amp.cbc.ca/news/canada/prince-edward-island/pei-dennis-king-economic-policies-1.5074232",
+   "proof": [
+    "lower the small business tax rate to one per cent by january, 2020",
+    "march 27, 2019"
+   ],
+   "also": [
+    [
+     "https://ruk.ca/sites/ruk.ca/files/pc-2019_platform.pdf",
+     [
+      "reduce the small business tax rate from 3\\.5% to 1%"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "pe-king-basic-12000",
+   "title": "Raise the tax-free basic amount to $12,000",
+   "wording": "Increasing the basic personal income tax exemption to $12,000 over the next three years.",
+   "how": "quote",
+   "made": "2019-03-27",
+   "election": 2019,
+   "deadline": "2022-04-23",
+   "category": "Tax",
+   "measure": {
+    "series": "peBasicAmount",
+    "kind": "level",
+    "target": 12000,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2019-03-27",
+    "note": "Three years is counted from the April 2019 election. The amount was $11,250 for 2022 and reached $12,000 in January 2023, under the 2022 budget."
+   },
+   "source": "PC Party of Prince Edward Island platform, 2019",
+   "sourceUrl": "https://ruk.ca/sites/ruk.ca/files/pc-2019_platform.pdf",
+   "proof": [
+    "increasing the basic personal income tax exemption to \\$12,000 over the next three years"
+   ],
+   "also": [
+    [
+     "https://amp.cbc.ca/news/canada/prince-edward-island/pei-dennis-king-economic-policies-1.5074232",
+     [
+      "raise basic personal tax exemption to \\$12,000",
+      "march 27, 2019"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "pe-king-low-income",
+   "title": "Raise the low-income tax threshold to $20,000",
+   "wording": "Increase the low income tax base amount from $17,000 to $20,000.",
+   "how": "quote",
+   "made": "2019-03-27",
+   "election": 2019,
+   "category": "Tax",
+   "measure": {
+    "series": "peLowIncomeThreshold",
+    "kind": "level",
+    "target": 20000,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2019-03-27",
+    "note": "People with income below this amount get the full low-income tax reduction. Raised by $1,000 a year from 2020 to 2022."
+   },
+   "source": "PC Party of Prince Edward Island platform, 2019",
+   "sourceUrl": "https://ruk.ca/sites/ruk.ca/files/pc-2019_platform.pdf",
+   "proof": [
+    "increase the low income tax base amount from \\$17,000 to \\$20,000"
+   ],
+   "also": [
+    [
+     "https://amp.cbc.ca/news/canada/prince-edward-island/pei-dennis-king-economic-policies-1.5074232",
+     [
+      "from \\$17,000 to \\$20,000"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "pe-king-basic-15000",
+   "title": "Raise the tax-free basic amount to $15,000",
+   "wording": "Increase the Basic Personal Exemption Amount to $15,000 over the next four years.",
+   "how": "quote",
+   "made": "2023-03-24",
+   "election": 2023,
+   "deadline": "2027-04-03",
+   "category": "Tax",
+   "measure": {
+    "series": "peBasicAmount",
+    "kind": "level",
+    "target": 15000,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2023-03-24",
+    "note": "Four years is counted from the April 2023 election. The next premier, from the same party, raised it to $15,000 for 2026."
+   },
+   "source": "CBC News list of Progressive Conservative promises, March 2023",
+   "sourceUrl": "https://www.cbc.ca/1.6778339",
+   "proof": [
+    "increase the basic personal exemption amount to \\$15,000 over the next four years",
+    "released on march 24"
+   ]
+  },
+  {
+   "id": "pe-king-child-care",
+   "title": "Child care at $10 a day by the end of 2023",
+   "wording": "Reduce child-care fees to $10 a day by the end of 2023.",
+   "how": "quote",
+   "made": "2023-03-24",
+   "election": 2023,
+   "deadline": "2023-12-31",
+   "category": "Child care",
+   "measure": {
+    "series": "peChildCareFee",
+    "kind": "level",
+    "target": 10,
+    "unit": "$",
+    "direction": "atMost",
+    "start": "2023-03-24",
+    "note": "The $10 fee began on 1 January 2024, one day after the deadline. It covers early years centres and licensed family home centres, partly with federal money."
+   },
+   "source": "CBC News list of Progressive Conservative promises, March 2023",
+   "sourceUrl": "https://www.cbc.ca/1.6778339",
+   "proof": [
+    "reduce child-care fees to \\$10 a day by the end of 2023"
+   ]
+  },
+  {
+   "id": "pe-king-jobs",
+   "title": "Grow the workforce to 90,000 jobs by 2026",
+   "wording": "Grow the workforce to 90,000 jobs by 2026.",
+   "how": "quote",
+   "made": "2023-03-24",
+   "election": 2023,
+   "deadline": "2026-12-31",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "employmentPE",
+    "kind": "level",
+    "target": 90000,
+    "unit": "jobs",
+    "direction": "atLeast",
+    "start": "2023-03-24",
+    "note": "Read as the end of 2026. The government left office in February 2025."
+   },
+   "source": "CBC News list of Progressive Conservative promises, March 2023",
+   "sourceUrl": "https://www.cbc.ca/1.6778339",
+   "proof": [
+    "grow the workforce to 90,000 jobs by 2026"
+   ]
+  },
+  {
+   "id": "pe-king-medical-homes",
+   "title": "30 patient medical homes by the end of 2024",
+   "wording": "The goal was to have 30 medical homes by the end of 2024, the premier said during the election campaign.",
+   "how": "summary",
+   "made": "2023-03-24",
+   "election": 2023,
+   "deadline": "2024-12-31",
+   "category": "Health",
+   "measure": {
+    "series": "peMedicalHomes",
+    "kind": "level",
+    "target": 30,
+    "unit": "medical homes",
+    "direction": "atLeast",
+    "start": "2023-03-24",
+    "note": "Team clinics of doctors, nurses and others. The platform said “16 more”. The January 2024 count includes homes still being set up; it was also 17 in January 2025."
+   },
+   "source": "CBC News, 23 January 2025",
+   "sourceUrl": "https://amp.cbc.ca/lite/story/1.7438671",
+   "proof": [
+    "goal was to have 30 medical homes by the end of 2024, premier dennis king said during the last provincial election campaign"
+   ],
+   "also": [
+    [
+     "https://www.cbc.ca/1.6778339",
+     [
+      "add 16 more patient medical homes across p\\.e\\.i\\. by the end of 2024"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "pe-king-nominations",
+   "title": "Cut immigration nominations to about 1,600",
+   "wording": "The province says it will send out about 1,600 invitations for permanent residents, down from 2,100 in 2023.",
+   "how": "summary",
+   "made": "2024-02-22",
+   "deadline": "2024-12-31",
+   "category": "Immigration",
+   "measure": {
+    "series": "peNominations",
+    "kind": "level",
+    "target": 1600,
+    "unit": "nominations",
+    "direction": "atMost",
+    "start": "2024-02-22",
+    "note": "Announced as a 25% cut for 2024. Counts people the province puts forward to become permanent residents; their families come on top."
+   },
+   "source": "CBC News, 22 February 2024",
+   "sourceUrl": "https://amp.cbc.ca/lite/story/1.7122549",
+   "proof": [
+    "about 1,600, down from 2,100 in 2023",
+    "by 25 per cent for 2024",
+    "february 22, 2024"
+   ]
+  },
+  {
+   "id": "pe-king-patient-registry",
+   "title": "Get everyone off the patient registry in 24 months",
+   "wording": "The Progressive Conservatives promised they would eliminate the patient registry in 24 months.",
+   "how": "summary",
+   "made": "2023-04-03",
+   "election": 2023,
+   "deadline": "2025-03-31",
+   "category": "Health",
+   "measure": {
+    "series": "pePatientRegistry",
+    "kind": "level",
+    "target": 0,
+    "unit": "people",
+    "direction": "atMost",
+    "start": "2023-04-03",
+    "note": "The registry lists people waiting for a family doctor or nurse practitioner. The minister’s August 2023 mandate letter restarted the 24 months, moving the deadline to August 2025."
+   },
+   "source": "CBC News, 27 February 2024",
+   "sourceUrl": "https://amp.cbc.ca/lite/story/1.7126598",
+   "proof": [
+    "promised they would eliminate the patient registry in 24 months"
+   ],
+   "also": [
+    [
+     "https://amp.cbc.ca/lite/story/1.6930795",
+     [
+      "within 24 months",
+      "that 24-month window meant a deadline of march 2025",
+      "pushed that deadline to august 2025"
+     ]
+    ]
+   ]
+  }
+ ]
+}

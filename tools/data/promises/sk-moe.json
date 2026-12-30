@@ -122,6 +122,546 @@
     "projects deficits in the first three years, followed by a small surplus in 2027",
     "october 12, 2024"
    ]
+  },
+  {
+   "id": "sk-moe-crops",
+   "title": "Grow 45 million tonnes of crops by 2030",
+   "wording": "Increase crop production to 45 million metric tonnes and livestock cash receipts to $3 billion.",
+   "how": "quote",
+   "made": "2019-11-14",
+   "deadline": "2030-12-31",
+   "category": "Farming and food",
+   "measure": {
+    "series": "cropsSK",
+    "kind": "level",
+    "target": 45,
+    "unit": "million tonnes",
+    "direction": "atLeast",
+    "start": "2019-11-14",
+    "note": "Harvests swing with the weather: the 2021 drought cut that year's crop by almost half."
+   },
+   "source": "Government of Saskatchewan, 30 Goals for 2030 (Growth Plan of 14 November 2019)",
+   "sourceUrl": "https://www.saskatchewan.ca/government/budget-planning-and-reporting/plan-for-growth/30-goals-for-2030",
+   "proof": [
+    "increase crop production to 45 million metric tonnes"
+   ],
+   "also": [
+    [
+     "https://www.saskatchewan.ca/government/news-and-media/2019/november/14/plan-for-growth",
+     [
+      "30 goals for 2030"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "sk-moe-livestock",
+   "title": "Raise livestock receipts to $3 billion by 2030",
+   "wording": "Increase crop production to 45 million metric tonnes and livestock cash receipts to $3 billion.",
+   "how": "quote",
+   "made": "2019-11-14",
+   "deadline": "2030-12-31",
+   "category": "Farming and food",
+   "measure": {
+    "series": "livestockSK",
+    "kind": "level",
+    "target": 3,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2019-11-14",
+    "note": "In dollars of the day, so higher cattle prices raise this figure even if no more animals are sold."
+   },
+   "source": "Government of Saskatchewan, 30 Goals for 2030 (Growth Plan of 14 November 2019)",
+   "sourceUrl": "https://www.saskatchewan.ca/government/budget-planning-and-reporting/plan-for-growth/30-goals-for-2030",
+   "proof": [
+    "livestock cash receipts to \\$3 billion"
+   ],
+   "also": [
+    [
+     "https://www.saskatchewan.ca/government/news-and-media/2019/november/14/plan-for-growth",
+     [
+      "30 goals for 2030"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "sk-moe-agrifood",
+   "title": "Raise agri-food exports to $20 billion by 2030",
+   "wording": "Grow Saskatchewan's agri-food exports to $20 billion.",
+   "how": "quote",
+   "made": "2019-11-14",
+   "deadline": "2030-12-31",
+   "category": "Trade",
+   "measure": {
+    "series": "agrifoodSK",
+    "kind": "level",
+    "target": 20,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2019-11-14",
+    "note": "In dollars of the day. Exports passed $20 billion in 2023, then fell with crop prices."
+   },
+   "source": "Government of Saskatchewan, 30 Goals for 2030 (Growth Plan of 14 November 2019)",
+   "sourceUrl": "https://www.saskatchewan.ca/government/budget-planning-and-reporting/plan-for-growth/30-goals-for-2030",
+   "proof": [
+    "grow saskatchewan's agri-food exports to \\$20 billion"
+   ],
+   "also": [
+    [
+     "https://www.saskatchewan.ca/government/news-and-media/2019/november/14/plan-for-growth",
+     [
+      "30 goals for 2030"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "sk-moe-investment",
+   "title": "Private investment of $16 billion a year by 2030",
+   "wording": "Grow private capital investment in Saskatchewan to $16 billion annually.",
+   "how": "quote",
+   "made": "2019-11-14",
+   "deadline": "2030-12-31",
+   "category": "Economy",
+   "measure": {
+    "series": "privateInvestmentSK",
+    "kind": "level",
+    "target": 16,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2019-11-14",
+    "note": "Spending by private owners on buildings, engineering works and machinery, not counting homes, in dollars of the day. The newest year is a preliminary figure."
+   },
+   "source": "Government of Saskatchewan, 30 Goals for 2030 (Growth Plan of 14 November 2019)",
+   "sourceUrl": "https://www.saskatchewan.ca/government/budget-planning-and-reporting/plan-for-growth/30-goals-for-2030",
+   "proof": [
+    "private capital investment in saskatchewan to \\$16 billion annually"
+   ],
+   "also": [
+    [
+     "https://www.saskatchewan.ca/government/news-and-media/2019/november/14/plan-for-growth",
+     [
+      "30 goals for 2030"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "sk-moe-oil",
+   "title": "Pump 600,000 barrels of oil a day by 2030",
+   "wording": "Increase oil production by 25 per cent to 600,000 barrels per day.",
+   "how": "quote",
+   "made": "2019-11-14",
+   "deadline": "2030-12-31",
+   "category": "Energy",
+   "measure": {
+    "series": "oilSK",
+    "kind": "level",
+    "target": 600000,
+    "unit": "barrels a day",
+    "direction": "atLeast",
+    "start": "2019-11-14",
+    "note": "The average for each calendar year."
+   },
+   "source": "Government of Saskatchewan, 30 Goals for 2030 (Growth Plan of 14 November 2019)",
+   "sourceUrl": "https://www.saskatchewan.ca/government/budget-planning-and-reporting/plan-for-growth/30-goals-for-2030",
+   "proof": [
+    "increase oil production by 25 per cent to 600,000 barrels per day"
+   ],
+   "also": [
+    [
+     "https://www.saskatchewan.ca/government/news-and-media/2019/november/14/plan-for-growth",
+     [
+      "30 goals for 2030"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "sk-moe-small-business-zero",
+   "title": "Cut the small business tax rate to zero in 2020",
+   "wording": "Reducing the small business tax rate from two percent to zero, beginning October 1, 2020.",
+   "how": "quote",
+   "made": "2020-10-03",
+   "election": 2020,
+   "deadline": "2020-12-31",
+   "category": "Tax",
+   "measure": {
+    "series": "smallBusinessSK",
+    "kind": "level",
+    "target": 0,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2020-10-03",
+    "note": "Judged at the end of 2020, because the law passed that December applied from 1 October. The platform said the cut was temporary: the rate was to go to 1% in July 2022 and 2% in July 2023. It went to 1% in July 2023."
+   },
+   "source": "Saskatchewan Party platform, 2020",
+   "sourceUrl": "https://media.socastsrm.com/wordpress/wp-content/blogs.dir/1785/files/2020/10/SaskParty_Platform-1.pdf",
+   "proof": [
+    "reducing the small business tax rate from two percent to zero, beginning october 1, 2020"
+   ],
+   "also": [
+    [
+     "https://www.cbc.ca/lite/story/1.5749643",
+     [
+      "october 3, 2020"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "sk-moe-seniors-income",
+   "title": "Raise the Seniors Income Plan to $360 a month",
+   "wording": "increase the Seniors Income Plan from a maximum of $270 per month to a maximum of $360 per month",
+   "how": "quote",
+   "made": "2020-10-09",
+   "election": 2020,
+   "deadline": "2024-03-31",
+   "category": "Seniors",
+   "measure": {
+    "series": "seniorsIncomeSK",
+    "kind": "level",
+    "target": 360,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2020-10-09",
+    "note": "The most a single senior can get each month. The platform set the last step for the 2023–24 budget year."
+   },
+   "source": "Saskatchewan Party platform, 2020",
+   "sourceUrl": "https://media.socastsrm.com/wordpress/wp-content/blogs.dir/1785/files/2020/10/SaskParty_Platform-1.pdf",
+   "proof": [
+    "increase the seniors income plan from a maximum of \\$270 per month to a maximum of \\$360 per month"
+   ]
+  },
+  {
+   "id": "sk-moe-minimum-wage",
+   "title": "Raise the minimum wage to $15 by October 2024",
+   "wording": "Minimum Wage Will Increase to $13 Per Hour This Year, $15 by 2024",
+   "how": "quote",
+   "made": "2022-05-03",
+   "deadline": "2024-10-01",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "minimumWageSK",
+    "kind": "level",
+    "target": 15,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2022-05-03"
+   },
+   "source": "Government of Saskatchewan, news release of 3 May 2022",
+   "sourceUrl": "https://www.saskatchewan.ca/government/news-and-media/2022/may/03/saskatchewan-minimum-wage-to-receive-market-adjustment",
+   "proof": [
+    "\\$15 by 2024"
+   ]
+  },
+  {
+   "id": "sk-moe-small-business-one",
+   "title": "Keep the small business tax rate at 1%",
+   "wording": "Both main parties said they would keep the one per cent small business tax rate if elected.",
+   "how": "summary",
+   "made": "2024-10-11",
+   "election": 2024,
+   "category": "Tax",
+   "measure": {
+    "series": "smallBusinessSK",
+    "kind": "level",
+    "target": 1,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2024-10-11",
+    "note": "The rate had been due to go back to 2% in July 2025. A law passed in December 2024 made 1% permanent."
+   },
+   "source": "CBC News, 11 October 2024",
+   "sourceUrl": "https://www.cbc.ca/lite/story/1.7350054",
+   "proof": [
+    "maintain the current one per cent small business tax rate",
+    "october 11, 2024"
+   ]
+  },
+  {
+   "id": "sk-moe-tax-exemption",
+   "title": "Raise the tax-free amount by $500 a year for 4 years",
+   "wording": "It promised to raise the personal income tax exemption by $500 each year for the next four years.",
+   "how": "summary",
+   "made": "2024-10-12",
+   "election": 2024,
+   "deadline": "2028-12-31",
+   "category": "Tax",
+   "measure": {
+    "series": "exemptionRiseSK",
+    "kind": "every",
+    "target": 500,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2024-12-31",
+    "note": "Counts the rise on top of the usual inflation adjustment. The same promise covered the spousal, child and seniors amounts."
+   },
+   "source": "CBC News, 29 October 2024",
+   "sourceUrl": "https://www.cbc.ca/lite/story/1.7365895",
+   "proof": [
+    "raise the personal income tax exemption",
+    "by \\$500 each year for the next four years"
+   ],
+   "also": [
+    [
+     "https://amp.cbc.ca/lite/story/1.7351278",
+     [
+      "october 12, 2024"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "sk-moe-balance-2020",
+   "title": "Balance the budget by 2019–20",
+   "wording": "A return to balance is expected in 2019-20 with a modest projected surplus of $6.0 million.",
+   "how": "quote",
+   "made": "2018-04-10",
+   "deadline": "2020-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceSK",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2018-04-10",
+    "note": "The balance shown is from the province's final accounts. The pandemic began in the last weeks of this budget year."
+   },
+   "source": "Government of Saskatchewan, news release of 10 April 2018",
+   "sourceUrl": "https://www.saskatchewan.ca/government/news-and-media/2018/April/10/Budget-Finance-Main",
+   "proof": [
+    "a return to balance is expected in 2019-20 with a modest projected surplus of \\$6\\.0 million"
+   ]
+  },
+  {
+   "id": "sk-moe-methane",
+   "title": "Cut oil and gas venting and flaring by 4.5 Mt by 2025",
+   "wording": "The methane action plan set a goal of cutting greenhouse gases from venting and flaring by 4.5 million tonnes a year by 2025.",
+   "how": "summary",
+   "made": "2019-01-23",
+   "deadline": "2025-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "ventingCutSK",
+    "kind": "level",
+    "target": 4.5,
+    "unit": "Mt",
+    "direction": "atLeast",
+    "start": "2019-01-23",
+    "base": 0,
+    "note": "Measured against 2015, from what companies report to the province. The newest figure is for 2024, a year before the deadline."
+   },
+   "source": "Government of Saskatchewan, news release of 23 January 2019",
+   "sourceUrl": "https://www.saskatchewan.ca/government/news-and-media/2019/january/23/methane-action-plan",
+   "proof": [
+    "by 4\\.5 million tonnes per year by 2025"
+   ]
+  },
+  {
+   "id": "sk-moe-surgeries-2024",
+   "title": "Do 103,000 surgeries in 2023–24",
+   "wording": "Saskatchewan is aiming to complete 103,000 surgeries in 2023–24.",
+   "how": "summary",
+   "made": "2023-05-31",
+   "deadline": "2024-03-31",
+   "category": "Health",
+   "measure": {
+    "series": "surgeriesSK",
+    "kind": "level",
+    "target": 103000,
+    "unit": "surgeries",
+    "direction": "atLeast",
+    "start": "2023-05-31",
+    "note": "The province first reported more than 95,700 for the year, then a record."
+   },
+   "source": "Government of Saskatchewan, news release of 31 May 2023",
+   "sourceUrl": "https://www.saskatchewan.ca/government/news-and-media/2023/May/31/PROVINCIAL-SURGICAL-VOLUMES-FINISH-STRONG-IN-FINAL-QUARTER-OF-2022-23",
+   "proof": [
+    "aiming to complete 103,000 surgeries"
+   ]
+  },
+  {
+   "id": "sk-moe-surgeries",
+   "title": "Do 450,000 surgeries in four years",
+   "wording": "The province committed to delivering 450,000 surgeries over four years, from April 2025.",
+   "how": "summary",
+   "made": "2025-06-11",
+   "deadline": "2029-03-31",
+   "category": "Health",
+   "measure": {
+    "series": "surgeriesSK",
+    "kind": "cumulative",
+    "target": 450000,
+    "unit": "surgeries",
+    "direction": "atLeast",
+    "start": "2025-04-01",
+    "note": "Adds up each budget year from 2025–26. An even pace would be 112,500 a year."
+   },
+   "source": "Government of Saskatchewan, news release of 11 June 2025",
+   "sourceUrl": "https://www.saskatchewan.ca/government/news-and-media/2025/june/11/saskatchewans-surgical-investment-delivers-more-surgeries-and-reduces-wait-times",
+   "proof": [
+    "committed to delivering 450,000 surgeries"
+   ]
+  },
+  {
+   "id": "sk-moe-saskpower",
+   "title": "Halve SaskPower's emissions from 2005 by 2030",
+   "wording": "reduce its greenhouse gas (GHG) emissions by at least 50 per cent below 2005 levels by 2030",
+   "how": "quote",
+   "made": "2021-04-22",
+   "deadline": "2030-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "saskPowerEmissions",
+    "kind": "level",
+    "target": 7.1,
+    "unit": "Mt",
+    "direction": "atMost",
+    "start": "2021-04-22",
+    "note": "The provincial auditor puts the target at 7.1 million tonnes. SaskPower is a provincial Crown corporation; it made this pledge with its minister."
+   },
+   "source": "SaskPower (owned by the province), news release of 22 April 2021",
+   "sourceUrl": "https://www.saskpower.com/about-us/media-information/news-releases/2021/saskpower-to-surpass-commitment-lowering-ghg-emissions",
+   "proof": [
+    "by at least 50 per cent below 2005 levels by 2030"
+   ],
+   "also": [
+    [
+     "https://auditor.sk.ca/pub/publications/public_reports/2024/Volume%202/ch-14----saskpowertransitioning-to-low-and-non-emitting-energy-sources.pdf",
+     [
+      "7\\.1 million tonnes by 2030 \\(50% reduction from 2005 levels\\)"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "sk-moe-ambulance",
+   "title": "Cut seniors' ambulance fee to $135",
+   "wording": "from a maximum of $275 per call to a maximum of $135 per call",
+   "how": "quote",
+   "made": "2020-10-09",
+   "election": 2020,
+   "category": "Seniors",
+   "measure": {
+    "series": "ambulanceSeniorsSK",
+    "kind": "level",
+    "target": 135,
+    "unit": "$",
+    "direction": "atMost",
+    "start": "2020-10-09"
+   },
+   "source": "Saskatchewan Party platform, 2020",
+   "sourceUrl": "https://media.socastsrm.com/wordpress/wp-content/blogs.dir/1785/files/2020/10/SaskParty_Platform-1.pdf",
+   "proof": [
+    "from a maximum of \\$275 per call to a maximum of \\$135 per call"
+   ]
+  },
+  {
+   "id": "sk-moe-active-families",
+   "title": "Double the Active Families Benefit to $300",
+   "wording": "It would double the active families benefit to $300 from $150 per year per child.",
+   "how": "summary",
+   "made": "2024-10-27",
+   "election": 2024,
+   "category": "Cost of living",
+   "measure": {
+    "series": "activeFamiliesSK",
+    "kind": "level",
+    "target": 300,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2024-10-27",
+    "note": "The benefit helps pay for children's sports, arts and cultural activities. It depends on family income."
+   },
+   "source": "CBC News, 29 October 2024",
+   "sourceUrl": "https://www.cbc.ca/lite/story/1.7365895",
+   "proof": [
+    "double the active families benefit",
+    "to \\$300 from \\$150 per year per child"
+   ],
+   "also": [
+    [
+     "https://globalnews.ca/news/10832990/saskatchewan-party-and-ndp-election-promises",
+     [
+      "october 27, 2024",
+      "double the active families benefit to \\$300 per child per year"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "sk-moe-first-home",
+   "title": "Raise the first-time homebuyers credit to $15,000",
+   "wording": "increase the Saskatchewan First-Time Homebuyers Tax Credit to $15,000 from $10,000",
+   "how": "quote",
+   "made": "2024-10-27",
+   "election": 2024,
+   "category": "Housing",
+   "measure": {
+    "series": "firstHomeSK",
+    "kind": "level",
+    "target": 15000,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2024-10-27",
+    "note": "The amount the credit is worked out from. A buyer's income tax goes down by up to $1,575, not by $15,000. The date shown is the last day of the campaign."
+   },
+   "source": "CBC News, 29 October 2024",
+   "sourceUrl": "https://www.cbc.ca/lite/story/1.7365895",
+   "proof": [
+    "increase the saskatchewan first-time homebuyers tax credit to \\$15,000 from \\$10,000"
+   ]
+  },
+  {
+   "id": "sk-moe-graduates",
+   "title": "Raise the graduate tuition rebate to $24,000",
+   "wording": "Moe promised to increase the graduate retention program to a maximum of $24,000.",
+   "how": "summary",
+   "made": "2024-10-02",
+   "election": 2024,
+   "category": "Cost of living",
+   "measure": {
+    "series": "graduateRebateSK",
+    "kind": "level",
+    "target": 24000,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2024-10-02",
+    "note": "The most a graduate who stays in the province can claim back in tax credits. The higher amount covers people who finished on or after 1 October 2024."
+   },
+   "source": "CBC News, 2 October 2024",
+   "sourceUrl": "https://www.cbc.ca/lite/story/1.7340131",
+   "proof": [
+    "increase the graduate retention program to a maximum of \\$24,000",
+    "october 2, 2024"
+   ]
+  },
+  {
+   "id": "sk-moe-child-care",
+   "title": "Child care at $10 a day by March 2026",
+   "wording": "The agreement aims for an average of $10 a day for regulated child care by the end of 2025–26.",
+   "how": "summary",
+   "made": "2021-08-13",
+   "deadline": "2026-03-31",
+   "category": "Cost of living",
+   "measure": {
+    "series": "childCareFeeSK",
+    "kind": "level",
+    "target": 217.5,
+    "unit": "$",
+    "direction": "atMost",
+    "start": "2021-08-13",
+    "note": "The province treats $217.50 a month as $10 a day, for full-time care of a child under six. A joint promise with the federal government, which pays for most of it."
+   },
+   "source": "Government of Canada, 13 August 2021",
+   "sourceUrl": "https://www.canada.ca/en/department-finance/news/2021/08/10-a-day-child-care-for-families-in-saskatchewan.html",
+   "proof": [
+    "average of \\$10 a day",
+    "by the end of 2025-26"
+   ]
   }
  ]
 }

@@ -1,0 +1,206 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "nb-gallant",
+ "place": "nb",
+ "government": "Gallant",
+ "party": "LIB",
+ "from": "2014-10-07",
+ "to": "2018-11-09",
+ "promises": [
+  {
+   "id": "nb-gallant-minimum-wage-1030",
+   "title": "Raise the minimum wage to $10.30 by end of 2014",
+   "wording": "Increase the minimum hourly pay in the province to $10.30 by year’s end.",
+   "how": "summary",
+   "made": "2014-09-01",
+   "election": 2014,
+   "deadline": "2014-12-31",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "nbMinimumWage",
+    "kind": "level",
+    "target": 10.3,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2014-09-01",
+    "note": "It took effect on 31 December 2014, the last day of the year."
+   },
+   "source": "The Canadian Press, 1 September 2014",
+   "sourceUrl": "https://infotel.ca/newsitem/elxn-nb/cp29714349",
+   "proof": [
+    "minimum hourly pay in the province to \\$10\\.30 by year's end",
+    "september 01, 2014"
+   ]
+  },
+  {
+   "id": "nb-gallant-minimum-wage-11",
+   "title": "Raise the minimum wage to $11 by the end of 2017",
+   "wording": "Then to $11 by the close of 2017.",
+   "how": "quote",
+   "made": "2014-09-01",
+   "election": 2014,
+   "deadline": "2017-12-31",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "nbMinimumWage",
+    "kind": "level",
+    "target": 11,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2014-09-01",
+    "note": "Raised in three steps: $10.30, $10.65, then $11 in April 2017."
+   },
+   "source": "The Canadian Press, 1 September 2014",
+   "sourceUrl": "https://infotel.ca/newsitem/elxn-nb/cp29714349",
+   "proof": [
+    "then to \\$11 by the close of 2017"
+   ]
+  },
+  {
+   "id": "nb-gallant-small-business",
+   "title": "Cut the small business tax rate to 2.5% by 2018",
+   "wording": "Drop the small business tax rate to 2.5 per cent by 2018.",
+   "how": "summary",
+   "made": "2014-08-27",
+   "election": 2014,
+   "deadline": "2018-12-31",
+   "category": "Tax",
+   "measure": {
+    "series": "nbSmallBusinessRate",
+    "kind": "level",
+    "target": 2.5,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2014-08-27",
+    "note": "Cut in steps from 4.5%. The last one, from 3% to 2.5%, took effect in April 2018."
+   },
+   "source": "Global News, 8 October 2014",
+   "sourceUrl": "https://globalnews.ca/news/1604820/n-b-small-business-income-tax-rate-cut-by-half-a-percentage-point/",
+   "proof": [
+    "to drop the tax rate to 2\\.5 per cent by 2018"
+   ],
+   "also": [
+    [
+     "https://globalnews.ca/news/1529683/",
+     [
+      "cut the tax rate for small businesses to 2\\.5 per cent",
+      "august 27, 2014"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "nb-gallant-balance",
+   "title": "Balance the budget in six years",
+   "wording": "Deliver a balanced budget in six years and create 10,000 jobs over four years.",
+   "how": "quote",
+   "made": "2014-09-08",
+   "election": 2014,
+   "deadline": "2020-09-22",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceNB",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2014-09-08",
+    "note": "The budget was in surplus in 2017-18, the last full year before the government left office."
+   },
+   "source": "The Canadian Press, 8 September 2014",
+   "sourceUrl": "https://globalnews.ca/news/1550152/",
+   "proof": [
+    "deliver a balanced budget in six years",
+    "september 8, 2014"
+   ]
+  },
+  {
+   "id": "nb-gallant-child-care",
+   "title": "Create 6,000 child care spaces in five years",
+   "wording": "Create 6,000 daycare spaces at a cost of $120 million over five years.",
+   "how": "quote",
+   "made": "2014-09-04",
+   "election": 2014,
+   "deadline": "2019-09-22",
+   "category": "Child care",
+   "measure": {
+    "series": "nbChildCareSpaces",
+    "kind": "change",
+    "target": 6000,
+    "unit": "spaces",
+    "direction": "atLeast",
+    "start": "2014-09-04",
+    "note": "Counted from the 24,644 licensed spaces of May 2014. The government left office a year before the five years were up."
+   },
+   "source": "The Canadian Press, 4 September 2014",
+   "sourceUrl": "https://globalnews.ca/news/1543090/",
+   "proof": [
+    "create 6,000 daycare spaces at a cost of \\$120 million over five years",
+    "september 4, 2014"
+   ]
+  },
+  {
+   "id": "nb-gallant-emissions-2020",
+   "title": "Cut emissions to 14.8 Mt by 2020",
+   "wording": "Greenhouse gas emissions of no more than 14.8 megatonnes in 2020.",
+   "how": "summary",
+   "made": "2018-03-16",
+   "deadline": "2020-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "emissionsNB",
+    "kind": "level",
+    "target": 14.8,
+    "unit": "Mt",
+    "direction": "atMost",
+    "start": "2018-03-16",
+    "note": "A target in the Climate Change Act. Emissions were already below it when the law passed."
+   },
+   "source": "Bill 39, Climate Change Act, 2018",
+   "sourceUrl": "https://legnb.ca/content/house_business/58/4/bills/Bill-39-e.htm",
+   "proof": [
+    "14\\.8 megatonnes in 2020"
+   ],
+   "also": [
+    [
+     "https://www.cbc.ca/1.4602164",
+     [
+      "received royal assent"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "nb-gallant-emissions-2030",
+   "title": "Cut emissions to 10.7 Mt by 2030",
+   "wording": "Greenhouse gas emissions of no more than 10.7 megatonnes in 2030.",
+   "how": "summary",
+   "made": "2018-03-16",
+   "deadline": "2030-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "emissionsNB",
+    "kind": "level",
+    "target": 10.7,
+    "unit": "Mt",
+    "direction": "atMost",
+    "start": "2018-03-16",
+    "note": "A target in the Climate Change Act, passed eight months before the government left office."
+   },
+   "source": "Bill 39, Climate Change Act, 2018",
+   "sourceUrl": "https://legnb.ca/content/house_business/58/4/bills/Bill-39-e.htm",
+   "proof": [
+    "10\\.7 megatonnes in 2030"
+   ],
+   "also": [
+    [
+     "https://www.cbc.ca/1.4602164",
+     [
+      "received royal assent",
+      "it describes 10\\.7 megatons by 2030 as an \\\"objective\\.\\\""
+     ]
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "pe-ghiz",
+ "place": "pe",
+ "government": "Ghiz",
+ "party": "LIB",
+ "from": "2007-06-12",
+ "to": "2015-02-23",
+ "promises": [
+  {
+   "id": "pe-ghiz-first-year-grant",
+   "title": "Give new UPEI students a $2,000 grant",
+   "wording": "A one-time grant to any full-time Island student entering the University of Prince Edward Island of $2,000.",
+   "how": "quote",
+   "made": "2007-05-14",
+   "election": 2007,
+   "category": "Education",
+   "measure": {
+    "series": "peFirstYearGrant",
+    "kind": "level",
+    "target": 2000,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2007-05-14",
+    "note": "It became the George Coles Bursary in September 2008. More than 2,800 students received it in its first three years."
+   },
+   "source": "CBC News, 4 August 2011",
+   "sourceUrl": "https://amp.cbc.ca/news/canada/prince-edward-island/promises-and-performance-education-1.1075686",
+   "proof": [
+    "a one-time grant to any full-time island student entering the university of prince edward island of \\$2,000",
+    "may 14, 2007"
+   ]
+  },
+  {
+   "id": "pe-ghiz-wind",
+   "title": "Reach 500 megawatts of wind power by 2013",
+   "wording": "By 2013, our goal is to produce 500 megawatts of wind energy.",
+   "how": "quote",
+   "made": "2008-10-01",
+   "deadline": "2013-12-31",
+   "category": "Energy",
+   "measure": {
+    "series": "peWindCapacity",
+    "kind": "level",
+    "target": 500,
+    "unit": "megawatts",
+    "direction": "atLeast",
+    "start": "2008-10-01",
+    "note": "The plan came out in autumn 2008; the exact day isn’t known. In 2010 the government said the target stood but would take longer."
+   },
+   "source": "Prince Edward Island wind energy plan, 2008",
+   "sourceUrl": "https://www.energybc.ca/cache/wind/www.gov.pe.ca/photos/original/wind_energy.pdf",
+   "proof": [
+    "by 2013, our goal is to produce 500 megawatts of wind energy"
+   ],
+   "also": [
+    [
+     "https://electricityforum.com/news-archive/oct10/peiwindplansdyingonthevine",
+     [
+      "we are still committed to 500 mw of wind"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "pe-ghiz-minimum-wage-10",
+   "title": "Raise the minimum wage to $10 by April 2012",
+   "wording": "The minimum wage will increase in three phases from June 2011 to April 2012 to $10 per hour.",
+   "how": "summary",
+   "made": "2011-02-28",
+   "deadline": "2012-04-01",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "peMinimumWage",
+    "kind": "level",
+    "target": 10,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2011-02-28",
+    "note": "Raised from $9 to $9.30, $9.60, then $10. The aim was to match the Atlantic average."
+   },
+   "source": "Canadian HR Reporter, 28 February 2011",
+   "sourceUrl": "https://www.hrreporter.com/news/hr-news/pei-minimum-wage-set-to-increase-to-10-by-april-2012/313595",
+   "proof": [
+    "will increase in three phases from june 2011 to april 2012 to \\$10 per hour",
+    "feb 28, 2011"
+   ]
+  },
+  {
+   "id": "pe-ghiz-minimum-wage-1035",
+   "title": "Raise the minimum wage to $10.35 by October 2014",
+   "wording": "The minimum wage will increase from $10 an hour to $10.20 on June 1, and then to $10.35 on Oct. 1.",
+   "how": "summary",
+   "made": "2014-04-11",
+   "deadline": "2014-10-01",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "peMinimumWage",
+    "kind": "level",
+    "target": 10.35,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2014-04-11",
+    "note": "Raised in two steps, in June and October 2014."
+   },
+   "source": "CBC News, 11 April 2014",
+   "sourceUrl": "https://www.cbc.ca/news/canada/prince-edward-island/p-e-i-minimum-going-up-twice-this-year-1.2606887",
+   "proof": [
+    "to \\$10\\.20 on june 1, and then to \\$10\\.35 on oct\\. 1",
+    "april 11, 2014"
+   ]
+  },
+  {
+   "id": "pe-ghiz-balance",
+   "title": "Return to a small surplus by 2014-15",
+   "wording": "A three-year plan that would see the province move to a small surplus in 2014-15.",
+   "how": "summary",
+   "made": "2012-04-18",
+   "deadline": "2015-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balancePE",
+    "kind": "level",
+    "target": 0,
+    "unit": "$M",
+    "direction": "atLeast",
+    "start": "2012-04-18",
+    "note": "The plan was for a $3.6 million surplus. In 2013 the date was moved back a year. Robert Ghiz left office five weeks before 2014-15 ended, $20 million short."
+   },
+   "source": "CBC News, on the 2012-13 budget",
+   "sourceUrl": "https://amp.cbc.ca/news/canada/prince-edward-island/can-sheridan-hold-the-line-1.1363978",
+   "proof": [
+    "a three-year plan with his 2012-13 budget that would see the province move to a small surplus in 2014-15"
+   ],
+   "also": [
+    [
+     "https://amp.cbc.ca/news/canada/prince-edward-island/balanced-p-e-i-budget-pushed-back-to-2016-1.1334063",
+     [
+      "balanced p\\.e\\.i\\. budget pushed back to 2016"
+     ]
+    ]
+   ]
+  }
+ ]
+}

@@ -53,6 +53,151 @@
    "proof": [
     "visant une diminution de la moitié du nombre de résidentes et de résidents non permanents au québec d.ici 2030"
    ]
+  },
+  {
+   "id": "qc-pspp-corporate-tax",
+   "title": "Cut the corporate tax rate to 9.5%",
+   "wording": "Gradually reduce corporate tax from 11.5% to 9.5%.",
+   "how": "translation",
+   "made": "2026-09-15",
+   "election": 2026,
+   "category": "Tax",
+   "measure": {
+    "series": "qcCorporateRate",
+    "kind": "level",
+    "target": 9.5,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2026-09-15"
+   },
+   "source": "Parti Québécois platform, 2026",
+   "sourceUrl": "https://pq.org/wp-content/uploads/2026/10/PQ-Plateforme2026.pdf",
+   "proof": [
+    "réduire progressivement les impôts des sociétés de 11,5 % à 9,5 %"
+   ]
+  },
+  {
+   "id": "qc-pspp-homelessness",
+   "title": "Halve homelessness by 2030",
+   "wording": "the ambitious target of a 50% reduction in the number of people experiencing homelessness in 2030",
+   "how": "translation",
+   "made": "2026-09-15",
+   "election": 2026,
+   "deadline": "2030-12-31",
+   "category": "Poverty",
+   "measure": {
+    "series": "qcHomeless",
+    "kind": "changePct",
+    "target": -50,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2026-09-15",
+    "note": "Compared with the count of April 2025, the latest before the promise. Counts are done every few years."
+   },
+   "source": "Parti Québécois platform, 2026",
+   "sourceUrl": "https://pq.org/wp-content/uploads/2026/10/PQ-Plateforme2026.pdf",
+   "proof": [
+    "réduction de 50 % du nombre de personnes en situation d.itinérance en 2030"
+   ]
+  },
+  {
+   "id": "qc-pspp-balance",
+   "title": "Balance the budget by 2028–29",
+   "wording": "It expects to return to balance as early as 2028–2029.",
+   "how": "translation",
+   "made": "2026-09-15",
+   "election": 2026,
+   "deadline": "2029-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceQC",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2026-09-15",
+    "note": "The December 2026 update says 2029–30 at the latest. The check keeps the date in the platform."
+   },
+   "source": "Parti Québécois platform, 2026",
+   "sourceUrl": "https://pq.org/wp-content/uploads/2026/10/PQ-Plateforme2026.pdf",
+   "proof": [
+    "il prévoit retrouver cet équilibre dès 2028-2029"
+   ],
+   "also": [
+    [
+     "https://www.finances.gouv.qc.ca/Budget_et_mise_a_jour/maj/documents/AUTFR_lepointDec2026.pdf",
+     [
+      "au plus tard en 2029-2030"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "qc-pspp-fuel-tax",
+   "title": "Cut the fuel tax by 7 cents a litre",
+   "wording": "lower the fuel tax rate by 7.0¢/L from December 21, 2026 to December 31, 2027",
+   "how": "translation",
+   "made": "2026-12-10",
+   "deadline": "2026-12-21",
+   "category": "Tax",
+   "measure": {
+    "series": "qcFuelTax",
+    "kind": "level",
+    "target": 12.2,
+    "unit": "cents a litre",
+    "direction": "atMost",
+    "start": "2026-12-10",
+    "note": "A cut of 7 cents takes the tax on gasoline from 19.2 to 12.2 cents. It ends on 31 December 2027. The platform had promised to halve the sales tax on gas instead."
+   },
+   "source": "Quebec economic update, December 2026",
+   "sourceUrl": "https://www.finances.gouv.qc.ca/Budget_et_mise_a_jour/maj/documents/AUTFR_lepointDec2026.pdf",
+   "proof": [
+    "baisser de 7,0 ¢/l le taux de la taxe sur les carburants du 21 décembre 2026 au 31 décembre 2027"
+   ]
+  },
+  {
+   "id": "qc-pspp-home-credit",
+   "title": "Raise the first-home tax credit to $3,000",
+   "wording": "Double the maximum tax credit for buying a first home, taking it from $1,400 to $3,000.",
+   "how": "translation",
+   "made": "2026-09-15",
+   "election": 2026,
+   "category": "Housing",
+   "measure": {
+    "series": "qcHomeCredit",
+    "kind": "level",
+    "target": 3000,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2026-09-15"
+   },
+   "source": "Parti Québécois platform, 2026",
+   "sourceUrl": "https://pq.org/wp-content/uploads/2026/10/PQ-Plateforme2026.pdf",
+   "proof": [
+    "crédit d.impôt à l.achat d.une première habitation pour le faire passer de 1 400 \\$ à 3 000 \\$"
+   ]
+  },
+  {
+   "id": "qc-pspp-used-goods",
+   "title": "Take the sales tax off used goods",
+   "wording": "Abolish the Quebec sales tax (QST) on used goods.",
+   "how": "translation",
+   "made": "2026-09-15",
+   "election": 2026,
+   "category": "Tax",
+   "measure": {
+    "series": "qcSalesTax",
+    "kind": "level",
+    "target": 0,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2026-09-15"
+   },
+   "source": "Parti Québécois platform, 2026",
+   "sourceUrl": "https://pq.org/wp-content/uploads/2026/10/PQ-Plateforme2026.pdf",
+   "proof": [
+    "abolir la taxe de vente du québec \\(tvq\\) sur les biens usagés"
+   ]
   }
  ]
 }

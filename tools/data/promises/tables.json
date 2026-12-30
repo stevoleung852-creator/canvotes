@@ -1,0 +1,988 @@
+{
+ "about": "Figures the builder works out from official tables; see table_series() in tools/build_promises.py.",
+ "series": {
+  "cropsSK": {
+   "title": "Crops harvested in Saskatchewan",
+   "unit": "million tonnes",
+   "freq": "Y",
+   "notes": "All the main grains, oilseeds and pulses, for each harvest. Hay and corn grown for feed aren't counted.",
+   "scale": 1e-06,
+   "statcan": {
+    "pid": 32100359,
+    "add": [
+     [
+      "Saskatchewan",
+      "Production (metric tonnes)",
+      "Barley"
+     ],
+     [
+      "Saskatchewan",
+      "Production (metric tonnes)",
+      "Beans, all dry (white and coloured)"
+     ],
+     [
+      "Saskatchewan",
+      "Production (metric tonnes)",
+      "Borage seed"
+     ],
+     [
+      "Saskatchewan",
+      "Production (metric tonnes)",
+      "Buckwheat"
+     ],
+     [
+      "Saskatchewan",
+      "Production (metric tonnes)",
+      "Canary seed"
+     ],
+     [
+      "Saskatchewan",
+      "Production (metric tonnes)",
+      "Canola (rapeseed)"
+     ],
+     [
+      "Saskatchewan",
+      "Production (metric tonnes)",
+      "Caraway seed"
+     ],
+     [
+      "Saskatchewan",
+      "Production (metric tonnes)",
+      "Chick peas"
+     ],
+     [
+      "Saskatchewan",
+      "Production (metric tonnes)",
+      "Coriander seed"
+     ],
+     [
+      "Saskatchewan",
+      "Production (metric tonnes)",
+      "Corn for grain"
+     ],
+     [
+      "Saskatchewan",
+      "Production (metric tonnes)",
+      "Faba beans"
+     ],
+     [
+      "Saskatchewan",
+      "Production (metric tonnes)",
+      "Flaxseed"
+     ],
+     [
+      "Saskatchewan",
+      "Production (metric tonnes)",
+      "Hemp"
+     ],
+     [
+      "Saskatchewan",
+      "Production (metric tonnes)",
+      "Lentils"
+     ],
+     [
+      "Saskatchewan",
+      "Production (metric tonnes)",
+      "Mixed grains"
+     ],
+     [
+      "Saskatchewan",
+      "Production (metric tonnes)",
+      "Mustard seed"
+     ],
+     [
+      "Saskatchewan",
+      "Production (metric tonnes)",
+      "Oats"
+     ],
+     [
+      "Saskatchewan",
+      "Production (metric tonnes)",
+      "Peas, dry"
+     ],
+     [
+      "Saskatchewan",
+      "Production (metric tonnes)",
+      "Rye, all"
+     ],
+     [
+      "Saskatchewan",
+      "Production (metric tonnes)",
+      "Safflower"
+     ],
+     [
+      "Saskatchewan",
+      "Production (metric tonnes)",
+      "Soybeans"
+     ],
+     [
+      "Saskatchewan",
+      "Production (metric tonnes)",
+      "Sunflower seed"
+     ],
+     [
+      "Saskatchewan",
+      "Production (metric tonnes)",
+      "Triticale"
+     ],
+     [
+      "Saskatchewan",
+      "Production (metric tonnes)",
+      "Wheat, all"
+     ]
+    ],
+    "period": "year"
+   },
+   "known": [
+    "2025-12-31",
+    42.663
+   ]
+  },
+  "livestockSK": {
+   "title": "Livestock receipts in Saskatchewan",
+   "unit": "$B",
+   "freq": "Y",
+   "notes": "What farmers were paid for livestock and animal products in each calendar year, in dollars of the day.",
+   "scale": 1e-09,
+   "statcan": {
+    "pid": 32100045,
+    "add": [
+     [
+      "Saskatchewan",
+      "Total livestock and livestock product receipts"
+     ]
+    ],
+    "period": "year"
+   },
+   "known": [
+    "2025-12-31",
+    4.967
+   ]
+  },
+  "privateInvestmentSK": {
+   "title": "Private capital investment in Saskatchewan",
+   "unit": "$B",
+   "freq": "Y",
+   "notes": "Private spending on non-residential buildings, engineering works, machinery and equipment, in dollars of the day. The newest year is preliminary.",
+   "scale": 1e-09,
+   "statcan": {
+    "pid": 34100038,
+    "add": [
+     [
+      "Saskatchewan",
+      "Capital expenditures",
+      "Private"
+     ]
+    ],
+    "period": "year"
+   },
+   "known": [
+    "2025-12-31",
+    13.644
+   ]
+  },
+  "oilSK": {
+   "title": "Oil pumped in Saskatchewan",
+   "unit": "barrels a day",
+   "freq": "Y",
+   "notes": "Crude oil production, averaged over each calendar year.",
+   "statcan": {
+    "pid": 25100063,
+    "add": [
+     [
+      "Saskatchewan",
+      "Net Field production of crude oil",
+      "Barrels"
+     ]
+    ],
+    "period": "sum12",
+    "perDay": true
+   },
+   "known": [
+    "2025-12-31",
+    435176.49
+   ]
+  },
+  "renewableCapacitySK": {
+   "title": "Renewable share of Saskatchewan's power capacity",
+   "unit": "%",
+   "freq": "Y",
+   "notes": "Hydro, wind and solar as a share of all generating capacity. The small amount of plant fuelled by wood or other biomass isn't counted. There is no figure for 2012.",
+   "scale": 100,
+   "statcan": {
+    "pid": 25100022,
+    "add": [
+     [
+      "Saskatchewan",
+      "Total all classes of electricity producer",
+      "Hydraulic turbine"
+     ],
+     [
+      "Saskatchewan",
+      "Total all classes of electricity producer",
+      "Wind power turbine"
+     ],
+     [
+      "Saskatchewan",
+      "Total all classes of electricity producer",
+      "Solar power"
+     ]
+    ],
+    "period": "year",
+    "over": [
+     25100022,
+     [
+      "Saskatchewan",
+      "Total all classes of electricity producer",
+      "Total installed capacity"
+     ]
+    ]
+   },
+   "known": [
+    "2025-12-31",
+    30.885
+   ]
+  },
+  "privateJobsMB": {
+   "title": "Private sector employees in Manitoba",
+   "unit": "jobs",
+   "freq": "M",
+   "notes": "Employees of private businesses and organizations, seasonally adjusted. A survey estimate.",
+   "statcan": {
+    "pid": 14100288,
+    "add": [
+     [
+      "Manitoba",
+      "Private sector employees",
+      "Total - Gender",
+      "Estimate",
+      "Seasonally adjusted"
+     ]
+    ],
+    "period": "month"
+   },
+   "known": [
+    "2026-11-30",
+    485000.0
+   ]
+  },
+  "emissionsSK": {
+   "title": "Greenhouse gas emissions, Saskatchewan",
+   "unit": "Mt",
+   "freq": "Y",
+   "notes": "Million tonnes of carbon dioxide equivalent in a year, without land use and forestry. Past years get revised with each release.",
+   "ghg": {
+    "region": "Saskatchewan",
+    "index": "0"
+   },
+   "since": "1990",
+   "known": [
+    "2024-12-31",
+    71.661
+   ]
+  },
+  "emissionsMB": {
+   "title": "Greenhouse gas emissions, Manitoba",
+   "unit": "Mt",
+   "freq": "Y",
+   "notes": "Million tonnes of carbon dioxide equivalent in a year, without land use and forestry. Past years get revised with each release.",
+   "ghg": {
+    "region": "Manitoba",
+    "index": "0"
+   },
+   "since": "1990",
+   "known": [
+    "2024-12-31",
+    21.401
+   ]
+  },
+  "employmentPE": {
+   "title": "People with a job in Prince Edward Island",
+   "unit": "jobs",
+   "freq": "M",
+   "notes": "Everyone 15 and over with a job, full time or part time, seasonally adjusted. A survey estimate.",
+   "statcan": {
+    "pid": 14100287,
+    "add": [
+     [
+      "Prince Edward Island",
+      "Employment",
+      "Total - Gender",
+      "15 years and over",
+      "Estimate",
+      "Seasonally adjusted"
+     ]
+    ],
+    "period": "month"
+   },
+   "known": [
+    "2026-11-30",
+    96900
+   ]
+  },
+  "populationNB": {
+   "title": "Population of New Brunswick",
+   "unit": "people",
+   "freq": "Q",
+   "notes": "Estimate for the first day of each quarter; recent quarters get revised.",
+   "statcan": {
+    "pid": 17100009,
+    "add": [
+     [
+      "New Brunswick"
+     ]
+    ],
+    "period": "day"
+   }
+  },
+  "homesStartedYearNB": {
+   "title": "Homes started in a year in New Brunswick",
+   "unit": "homes",
+   "freq": "Y",
+   "notes": "New homes on which building began in each calendar year, all types.",
+   "statcan": {
+    "pid": 34100135,
+    "add": [
+     [
+      "New Brunswick",
+      "Housing starts",
+      "Total units",
+      "Unadjusted"
+     ]
+    ],
+    "period": "sum4"
+   },
+   "known": [
+    "2025-12-31",
+    7587
+   ]
+  },
+  "exportsProvincesNB": {
+   "title": "New Brunswick’s sales to the rest of Canada",
+   "unit": "$B",
+   "freq": "Y",
+   "notes": "Goods and services sold to other provinces and territories, in dollars of the day. Past years get revised.",
+   "scale": 1e-09,
+   "statcan": {
+    "pid": 36100222,
+    "add": [
+     [
+      "New Brunswick",
+      "Current prices",
+      "Exports to other provinces"
+     ]
+    ],
+    "period": "year"
+   },
+   "known": [
+    "2025-12-31",
+    13.98
+   ]
+  },
+  "emissionsNB": {
+   "title": "Greenhouse gas emissions, New Brunswick",
+   "unit": "Mt",
+   "freq": "Y",
+   "notes": "Million tonnes of carbon dioxide equivalent in a year, without land use and forestry. Past years get revised with each release.",
+   "ghg": {
+    "region": "New Brunswick",
+    "index": "0"
+   },
+   "since": "1990",
+   "known": [
+    "2024-12-31",
+    12.758
+   ]
+  },
+  "populationPE": {
+   "title": "Population of Prince Edward Island",
+   "unit": "people",
+   "freq": "Q",
+   "notes": "Estimate for the first day of each quarter; recent quarters get revised.",
+   "statcan": {
+    "pid": 17100009,
+    "add": [
+     [
+      "Prince Edward Island"
+     ]
+    ],
+    "period": "day"
+   }
+  },
+  "emissionsPE": {
+   "title": "Greenhouse gas emissions, Prince Edward Island",
+   "unit": "Mt",
+   "freq": "Y",
+   "notes": "Million tonnes of carbon dioxide equivalent in a year, without land use and forestry. Past years get revised with each release.",
+   "ghg": {
+    "region": "Prince Edward Island",
+    "index": "0"
+   },
+   "since": "1990"
+  },
+  "balancePE": {
+   "title": "Prince Edward Island budget balance",
+   "unit": "$M",
+   "freq": "FY",
+   "notes": "Years ending 31 March, from the public accounts. In millions, because the amounts are small. Below zero is a deficit.",
+   "finance": {
+    "part": 4,
+    "table": 19,
+    "column": "deficit (-) or surplus"
+   },
+   "scale": 1
+  },
+  "peWindCapacity": {
+   "title": "Wind power capacity in Prince Edward Island",
+   "unit": "megawatts",
+   "freq": "Y",
+   "notes": "What all the wind turbines on the Island could produce at full power. No figure was published for 2012.",
+   "scale": 0.001,
+   "statcan": {
+    "pid": 25100022,
+    "add": [
+     [
+      "Prince Edward Island",
+      "Total all classes of electricity producer",
+      "Wind power turbine"
+     ]
+    ],
+    "period": "year"
+   }
+  },
+  "bcGas": {
+   "title": "Natural gas produced in B.C.",
+   "unit": "billion m³",
+   "freq": "Y",
+   "notes": "Gas ready for market, all months of a calendar year added up.",
+   "scale": 1e-09,
+   "statcan": {
+    "pid": 25100086,
+    "add": [
+     [
+      "British Columbia",
+      "Marketable production, supply",
+      "Cubic metres"
+     ]
+    ],
+    "period": "sum12"
+   },
+   "known": [
+    "2025-12-31",
+    72.087
+   ]
+  },
+  "zevShareBC": {
+   "title": "Zero-emission share of new vehicles in B.C.",
+   "unit": "%",
+   "freq": "Y",
+   "notes": "Battery electric and plug-in hybrid vehicles as a share of all new vehicles registered in a calendar year.",
+   "scale": 100,
+   "statcan": {
+    "pid": 20100025,
+    "add": [
+     [
+      "British Columbia",
+      "All zero-emission vehicles",
+      "Total, vehicle type",
+      "Number of vehicles"
+     ]
+    ],
+    "period": "sum4",
+    "over": [
+     20100025,
+     [
+      "British Columbia",
+      "All fuel types",
+      "Total, vehicle type",
+      "Number of vehicles"
+     ]
+    ]
+   },
+   "known": [
+    "2025-12-31",
+    16.982
+   ]
+  },
+  "bcNonUSExports": {
+   "title": "B.C. goods exports beyond the U.S.",
+   "unit": "$B",
+   "freq": "Y",
+   "notes": "Goods produced in B.C. and sold to countries other than the United States, in dollars of the day. Services are left out.",
+   "scale": 1e-09,
+   "statcan": {
+    "pid": 12100175,
+    "add": [
+     [
+      "British Columbia",
+      "Domestic export",
+      "Total of all merchandise",
+      "All countries"
+     ]
+    ],
+    "period": "sum12",
+    "less": [
+     "British Columbia",
+     "Domestic export",
+     "Total of all merchandise",
+     "United States"
+    ]
+   },
+   "known": [
+    "2025-12-31",
+    26.89
+   ]
+  },
+  "abOil": {
+   "title": "Oil produced in Alberta",
+   "unit": "million barrels a day",
+   "freq": "M",
+   "notes": "All crude oil, oil sands included: the month’s barrels divided by its days.",
+   "scale": 1e-06,
+   "statcan": {
+    "pid": 25100063,
+    "add": [
+     [
+      "Alberta",
+      "Crude oil production",
+      "Barrels"
+     ]
+    ],
+    "period": "month",
+    "perDay": true
+   },
+   "known": [
+    "2026-10-31",
+    4.275
+   ]
+  },
+  "abRenewables": {
+   "title": "Alberta electricity from water, wind and sun",
+   "unit": "%",
+   "freq": "Y",
+   "notes": "Share of all electricity generated in a calendar year. Power from wood and other plant matter, about 2% more, is left out because the table has it only from 2020. Coverage widened in 2016.",
+   "scale": 100,
+   "statcan": {
+    "pid": 25100015,
+    "add": [
+     [
+      "Alberta",
+      "Total all classes of electricity producer",
+      "Hydraulic turbine"
+     ],
+     [
+      "Alberta",
+      "Total all classes of electricity producer",
+      "Wind power turbine"
+     ],
+     [
+      "Alberta",
+      "Total all classes of electricity producer",
+      "Solar"
+     ]
+    ],
+    "period": "sum12",
+    "over": [
+     25100015,
+     [
+      "Alberta",
+      "Total all classes of electricity producer",
+      "Total all types of electricity generation"
+     ]
+    ]
+   },
+   "known": [
+    "2025-12-31",
+    23.733
+   ]
+  },
+  "emissionsBC": {
+   "title": "Greenhouse gas emissions, British Columbia",
+   "unit": "Mt",
+   "freq": "Y",
+   "notes": "Million tonnes of carbon dioxide equivalent in a year, without land use and forestry. Past years get revised with each release.",
+   "ghg": {
+    "region": "British Columbia",
+    "index": "0"
+   },
+   "since": "1990",
+   "known": [
+    "2024-12-31",
+    56.604
+   ]
+  },
+  "abOilSandsEmissions": {
+   "title": "Greenhouse gas emissions from Alberta’s oil sands",
+   "unit": "Mt",
+   "freq": "Y",
+   "notes": "Million tonnes of carbon dioxide equivalent in a year from oil sands and thermal heavy oil production. Past years get revised with each release.",
+   "ghg": {
+    "region": "Alberta",
+    "index": "8"
+   },
+   "since": "1990",
+   "known": [
+    "2024-12-31",
+    85.135
+   ]
+  },
+  "balanceBC": {
+   "title": "B.C. budget balance",
+   "unit": "$B",
+   "freq": "FY",
+   "notes": "Surplus or deficit (−) for each budget year ending 31 March, from the province’s public accounts.",
+   "finance": {
+    "part": 5,
+    "table": 27,
+    "column": "deficit (-) or surplus"
+   },
+   "scale": 0.001,
+   "known": [
+    "2026-03-31",
+    -7.7
+   ]
+  },
+  "balanceAB": {
+   "title": "Alberta budget balance",
+   "unit": "$B",
+   "freq": "FY",
+   "notes": "Surplus or deficit (−) for each budget year ending 31 March, from the province’s public accounts.",
+   "finance": {
+    "part": 5,
+    "table": 26,
+    "column": "deficit (-) or surplus"
+   },
+   "scale": 0.001,
+   "known": [
+    "2026-03-31",
+    2.209
+   ]
+  },
+  "balanceBC2017": {
+   "title": "B.C. budget balance, 2017 edition",
+   "unit": "$B",
+   "freq": "FY",
+   "notes": "Surplus or deficit (−) for each budget year ending 31 March, from the province’s public accounts, as published in 2017. Later editions restated some years.",
+   "finance": {
+    "edition": 2017,
+    "part": 5,
+    "table": 27,
+    "column": "deficit (-) or surplus"
+   },
+   "scale": 0.001,
+   "known": [
+    "2017-03-31",
+    2.737
+   ]
+  },
+  "balanceAB2015": {
+   "title": "Alberta budget balance, 2015 edition",
+   "unit": "$B",
+   "freq": "FY",
+   "notes": "Surplus or deficit (−) for each budget year ending 31 March, from the province’s public accounts, as published in 2015. Later editions restated some years.",
+   "finance": {
+    "edition": 2015,
+    "part": 5,
+    "table": 26,
+    "column": "deficit (-) or surplus"
+   },
+   "scale": 0.001,
+   "known": [
+    "2015-03-31",
+    1.435
+   ]
+  },
+  "balanceNS": {
+   "title": "Nova Scotia budget balance",
+   "unit": "$B",
+   "freq": "FY",
+   "notes": "Surplus or deficit (−) for each budget year ending 31 March, from the province’s public accounts.",
+   "finance": {
+    "part": 4,
+    "table": 20,
+    "column": "deficit (-) or surplus"
+   },
+   "scale": 0.001,
+   "known": [
+    "2026-03-31",
+    -1.407
+   ]
+  },
+  "balanceNL": {
+   "title": "Newfoundland and Labrador budget balance",
+   "unit": "$B",
+   "freq": "FY",
+   "notes": "Surplus or deficit (−) for each budget year ending 31 March, from the province’s public accounts.",
+   "finance": {
+    "part": 4,
+    "table": 18,
+    "column": "deficit (-) or surplus"
+   },
+   "scale": 0.001,
+   "known": [
+    "2026-03-31",
+    -0.378
+   ]
+  },
+  "emissionsNS": {
+   "title": "Greenhouse gas emissions, Nova Scotia",
+   "unit": "Mt",
+   "freq": "Y",
+   "notes": "Existing series.",
+   "ghg": {
+    "region": "Nova Scotia",
+    "index": "0"
+   },
+   "since": "1990",
+   "known": [
+    "2024-12-31",
+    13.688
+   ]
+  },
+  "zevShareNS": {
+   "title": "Zero-emission share of new vehicles in Nova Scotia",
+   "unit": "%",
+   "freq": "Y",
+   "notes": "Battery electric and plug-in hybrid vehicles as a share of all new vehicles registered in a calendar year.",
+   "scale": 100,
+   "statcan": {
+    "pid": 20100025,
+    "add": [
+     [
+      "Nova Scotia",
+      "All zero-emission vehicles",
+      "Total, vehicle type",
+      "Number of vehicles"
+     ]
+    ],
+    "period": "sum4",
+    "over": [
+     20100025,
+     [
+      "Nova Scotia",
+      "All fuel types",
+      "Total, vehicle type",
+      "Number of vehicles"
+     ]
+    ]
+   },
+   "known": [
+    "2025-12-31",
+    4.555
+   ]
+  },
+  "immigrantsYearNL": {
+   "title": "New permanent residents in Newfoundland and Labrador",
+   "unit": "people",
+   "freq": "Y",
+   "notes": "People admitted as permanent residents in each calendar year.",
+   "statcan": {
+    "pid": 17100040,
+    "add": [
+     [
+      "Newfoundland and Labrador",
+      "Immigrants"
+     ]
+    ],
+    "period": "sum4"
+   },
+   "known": [
+    "2025-12-31",
+    5067
+   ]
+  },
+  "immigrantsYearNS": {
+   "title": "New permanent residents in Nova Scotia",
+   "unit": "people",
+   "freq": "Y",
+   "notes": "People admitted as permanent residents in each calendar year.",
+   "statcan": {
+    "pid": 17100040,
+    "add": [
+     [
+      "Nova Scotia",
+      "Immigrants"
+     ]
+    ],
+    "period": "sum4"
+   },
+   "known": [
+    "2025-12-31",
+    9177
+   ]
+  },
+  "emissionsNL": {
+   "title": "Greenhouse gas emissions, Newfoundland and Labrador",
+   "unit": "Mt",
+   "freq": "Y",
+   "notes": "Canada’s official national inventory. Forests and land use aren’t counted.",
+   "ghg": {
+    "region": "Newfoundland and Labrador",
+    "index": "0"
+   },
+   "since": "1990",
+   "known": [
+    "2024-12-31",
+    8.62
+   ]
+  },
+  "homesStartedNL": {
+   "title": "Homes started in Newfoundland and Labrador",
+   "unit": "homes",
+   "freq": "Q",
+   "notes": "New homes started in each quarter.",
+   "statcan": {
+    "pid": 34100135,
+    "add": [
+     [
+      "Newfoundland and Labrador",
+      "Housing starts",
+      "Total units",
+      "Unadjusted"
+     ]
+    ],
+    "period": "quarter"
+   },
+   "known": [
+    "2026-09-30",
+    570
+   ]
+  },
+  "wastePersonNS": {
+   "title": "Waste sent to disposal per person in Nova Scotia",
+   "unit": "kg",
+   "freq": "Y",
+   "notes": "Every two years. Waste from homes, businesses and building sites sent to landfill or burned, divided by the July population.",
+   "scale": 1000,
+   "statcan": {
+    "pid": 38100032,
+    "add": [
+     [
+      "Nova Scotia",
+      "All sources of waste for disposal"
+     ]
+    ],
+    "period": "year",
+    "over": [
+     17100005,
+     [
+      "Nova Scotia",
+      "Total - gender",
+      "All ages"
+     ]
+    ]
+   },
+   "known": [
+    "2024-12-31",
+    405.735
+   ]
+  },
+  "policeOfficersNS": {
+   "title": "Police officers in Nova Scotia",
+   "unit": "officers",
+   "freq": "Y",
+   "notes": "Every police officer in the province, counted on 15 May each year in most years.",
+   "statcan": {
+    "pid": 35100076,
+    "add": [
+     [
+      "Nova Scotia",
+      "Total number of police officers"
+     ]
+    ],
+    "period": "may15"
+   },
+   "known": [
+    "2025-05-15",
+    1901
+   ]
+  },
+  "balanceQC": {
+   "title": "Quebec's budget balance",
+   "unit": "$B",
+   "freq": "FY",
+   "notes": "The balance as Quebec's law counts it, after money set aside to pay down debt and use of the reserve. A minus is a deficit.",
+   "finance": {
+    "part": 4,
+    "table": 22,
+    "column": "reported balance"
+   },
+   "scale": 0.001,
+   "known": [
+    "2026-03-31",
+    -7.791
+   ]
+  },
+  "emissionsON": {
+   "title": "Ontario's greenhouse gas emissions",
+   "unit": "Mt",
+   "freq": "Y",
+   "notes": "Statistics come from Canada's official greenhouse gas inventory; past years are revised each spring.",
+   "ghg": {
+    "region": "Ontario",
+    "index": "0"
+   },
+   "since": "1990",
+   "known": [
+    "2024-12-31",
+    157.81
+   ]
+  },
+  "emissionsQC": {
+   "title": "Quebec's greenhouse gas emissions",
+   "unit": "Mt",
+   "freq": "Y",
+   "notes": "Statistics come from Canada's official greenhouse gas inventory; past years are revised each spring.",
+   "ghg": {
+    "region": "Quebec",
+    "index": "0"
+   },
+   "since": "1990",
+   "known": [
+    "2024-12-31",
+    77.53
+   ]
+  },
+  "policeON": {
+   "title": "Police officers in Ontario",
+   "unit": "officers",
+   "freq": "Y",
+   "notes": "All police officers, counted each 15 May. No count for 2020 or 2024.",
+   "statcan": {
+    "pid": 35100076,
+    "add": [
+     [
+      "Ontario",
+      "Total number of police officers"
+     ]
+    ],
+    "period": "may15"
+   },
+   "since": "2000",
+   "known": [
+    "2025-05-15",
+    28888
+   ]
+  },
+  "employmentQC": {
+   "title": "People working in Quebec",
+   "unit": "jobs",
+   "freq": "M",
+   "notes": "Employment from the monthly labour force survey, seasonally adjusted.",
+   "statcan": {
+    "pid": 14100287,
+    "add": [
+     [
+      "Quebec",
+      "Employment",
+      "Total - Gender",
+      "15 years and over",
+      "Estimate",
+      "Seasonally adjusted"
+     ]
+    ],
+    "period": "month"
+   }
+  }
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "nl-williams",
+ "place": "nl",
+ "government": "Williams",
+ "party": "PC",
+ "from": "2003-11-06",
+ "to": "2010-12-03",
+ "promises": [
+  {
+   "id": "nl-williams-wage",
+   "title": "Raise the minimum wage to $10 by 2010",
+   "wording": "move forward and achieve a minimum wage of $10 by 2010",
+   "how": "quote",
+   "made": "2008-06-30",
+   "deadline": "2010-12-31",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "nlMinimumWage",
+    "kind": "level",
+    "target": 10,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2008-06-30",
+    "note": "First promised in the party's 2007 election platform."
+   },
+   "source": "Government of Newfoundland and Labrador, news release of 30 June 2008",
+   "sourceUrl": "https://www.releases.gov.nl.ca/releases/2008/hrle/0630n05.htm",
+   "proof": [
+    "june 30, 2008",
+    "move forward and achieve a minimum wage of \\$10 by 2010"
+   ]
+  },
+  {
+   "id": "nl-williams-lowtax2007",
+   "title": "Cut the lowest income tax rate to 8.7%",
+   "wording": "Tax on the first income tax bracket will be reduced from 10.57 per cent to 8.7 per cent",
+   "how": "quote",
+   "made": "2007-04-26",
+   "deadline": "2007-07-01",
+   "category": "Tax",
+   "measure": {
+    "series": "nlLowestTaxRate",
+    "kind": "level",
+    "target": 8.7,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2007-04-26",
+    "note": "The budget cut the rates on the other two brackets as well."
+   },
+   "source": "Newfoundland and Labrador Budget 2007, news release",
+   "sourceUrl": "https://www.releases.gov.nl.ca/releases/2007/fin/0426n06.htm",
+   "proof": [
+    "april 26, 2007",
+    "tax on the first income tax bracket will be reduced from 10\\.57 per cent to 8\\.7 per cent"
+   ]
+  },
+  {
+   "id": "nl-williams-lowtax2008",
+   "title": "Cut the lowest income tax rate to 7.7%",
+   "wording": "Tax on the first income tax bracket will be reduced from 8.7 per cent to 7.7 per cent",
+   "how": "quote",
+   "made": "2008-04-29",
+   "deadline": "2008-07-01",
+   "category": "Tax",
+   "measure": {
+    "series": "nlLowestTaxRate",
+    "kind": "level",
+    "target": 7.7,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2008-04-29",
+    "note": "The budget cut the rate by one point in every bracket."
+   },
+   "source": "Newfoundland and Labrador Budget 2008, news release",
+   "sourceUrl": "https://www.releases.gov.nl.ca/releases/2008/fin/0429n03.htm",
+   "proof": [
+    "april 29, 2008",
+    "tax on the first income tax bracket will be reduced from 8\\.7 per cent to 7\\.7 per cent"
+   ]
+  },
+  {
+   "id": "nl-williams-toptax",
+   "title": "Cut the top income tax rate to 13.3%",
+   "wording": "The tax rate for the third income tax bracket, which starts at $62,556, will decrease from 15.5 per cent to 13.3 per cent.",
+   "how": "quote",
+   "made": "2010-03-29",
+   "deadline": "2010-07-01",
+   "category": "Tax",
+   "measure": {
+    "series": "nlTopTaxRate",
+    "kind": "level",
+    "target": 13.3,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2010-03-29"
+   },
+   "source": "Newfoundland and Labrador Budget 2010, news release",
+   "sourceUrl": "https://www.releases.gov.nl.ca/releases/2010/fin/0329n13.htm",
+   "proof": [
+    "march 29, 2010",
+    "will decrease from 15\\.5 per cent to 13\\.3 per cent"
+   ]
+  },
+  {
+   "id": "nl-williams-smallbusiness",
+   "title": "Cut the small business tax rate to 4%",
+   "wording": "the small business income tax rate will be reduced from five per cent to four per cent",
+   "how": "quote",
+   "made": "2010-03-29",
+   "deadline": "2010-04-01",
+   "category": "Tax",
+   "measure": {
+    "series": "nlSmallBusinessRate",
+    "kind": "level",
+    "target": 4,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2010-03-29"
+   },
+   "source": "Newfoundland and Labrador Budget 2010, news release",
+   "sourceUrl": "https://www.releases.gov.nl.ca/releases/2010/fin/0329n13.htm",
+   "proof": [
+    "march 29, 2010",
+    "the small business income tax rate will be reduced from five per cent to four per cent"
+   ]
+  },
+  {
+   "id": "nl-williams-newchild",
+   "title": "Pay $1,000 for each child born or adopted",
+   "wording": "a PC government will pay $1,000 for each child born or adopted",
+   "how": "summary",
+   "made": "2007-09-18",
+   "election": 2007,
+   "category": "Population",
+   "measure": {
+    "series": "nlBirthBenefit",
+    "kind": "level",
+    "target": 1000,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2007-09-18",
+    "note": "The promise set no date. The payment ended in April 2016 under a later government."
+   },
+   "source": "CBC News, 18 September 2007",
+   "sourceUrl": "https://www.cbc.ca/1.672841",
+   "proof": [
+    "sept\\. 18, 2007",
+    "a pc government will pay \\$1,000 for each child born or adopted"
+   ]
+  },
+  {
+   "id": "nl-williams-tourism",
+   "title": "Double tourism spending to $1.6 billion by 2020",
+   "wording": "to double the economic contribution of the tourism industry to $1.6 billion in 2020",
+   "how": "quote",
+   "made": "2009-12-17",
+   "deadline": "2020-12-31",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "nlTourismSpending",
+    "kind": "level",
+    "target": 1.6,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2009-12-17",
+    "note": "Set in the 2009 tourism plan, Uncommon Potential. Measured by what residents and visitors spend on tourism in a year."
+   },
+   "source": "Government of Newfoundland and Labrador, news release of 17 December 2009",
+   "sourceUrl": "https://www.releases.gov.nl.ca/releases/2009/tcr/1217n03.htm",
+   "proof": [
+    "dec\\. 17, 2009",
+    "to double the economic contribution of the tourism industry to \\$1\\.6 billion in 2020"
+   ]
+  },
+  {
+   "id": "nl-williams-emissions",
+   "title": "Cut emissions 10% below 1990 by 2020",
+   "wording": "our goal of reducing emissions to 10 per cent below 1990 levels by 2020",
+   "how": "quote",
+   "made": "2007-09-11",
+   "deadline": "2020-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "emissionsNL",
+    "kind": "level",
+    "targetOf": {
+     "series": "emissionsNL",
+     "date": "1990-12-31",
+     "times": 0.9
+    },
+    "baseOf": {
+     "series": "emissionsNL",
+     "date": "1990-12-31"
+    },
+    "unit": "Mt",
+    "direction": "atMost",
+    "start": "2007-09-11",
+    "note": "Forests and land use aren't counted in this total."
+   },
+   "source": "Newfoundland and Labrador Energy Plan, 2007",
+   "sourceUrl": "https://www.assembly.nl.ca/business/electronicdocuments/FocusingOurEnergy-EnergyPlan2007.pdf",
+   "proof": [
+    "our goal of reducing emissions to 10 per cent below 1990 levels by 2020"
+   ],
+   "also": [
+    [
+     "https://www.releases.gov.nl.ca/releases/2007/exec/0911n02.htm",
+     [
+      "september 11, 2007"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "nl-williams-immigration",
+   "title": "Attract at least 1,200 immigrants a year",
+   "wording": "aims to triple the number of immigrants to 1,200-1,500 annually from the pre-strategy average of 450 per year",
+   "how": "summary",
+   "made": "2007-03-31",
+   "category": "Immigration",
+   "measure": {
+    "series": "immigrantsYearNL",
+    "kind": "level",
+    "target": 1200,
+    "unit": "people",
+    "direction": "atLeast",
+    "start": "2007-03-31",
+    "note": "The plan came out in March 2007; the exact day is not confirmed. No year was set for reaching the number. The lower end of the range is used."
+   },
+   "source": "Government of Newfoundland and Labrador, news release of 19 October 2010",
+   "sourceUrl": "https://www.releases.gov.nl.ca/releases/2010/hrle/1019n08.htm",
+   "proof": [
+    "the provincial immigration strategy, launched in march 2007, aims to triple the number of immigrants to 1,200-1,500 annually"
+   ]
+  }
+ ]
+}

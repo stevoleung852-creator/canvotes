@@ -1,0 +1,224 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "nb-higgs",
+ "place": "nb",
+ "government": "Higgs",
+ "party": "PC",
+ "from": "2018-11-09",
+ "to": "2024-11-02",
+ "promises": [
+  {
+   "id": "nb-higgs-balance",
+   "title": "Balance the budget by 2020–21",
+   "wording": "The provincial budget will be balanced in the third budget of our mandate.",
+   "how": "quote",
+   "made": "2018-09-11",
+   "election": 2018,
+   "deadline": "2021-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceNB",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2018-09-11",
+    "note": "CBC News reported it as ending the deficit in two years, so it is checked for 2020–21. The promise assumed a $187 million deficit in 2018–19."
+   },
+   "source": "Progressive Conservative Party of New Brunswick platform, 2018",
+   "sourceUrl": "https://assets.nationbuilder.com/themes/5c0557884445ea68e09706d8/attachments/original/1552955332/pcnb_platform_2018_en.pdf",
+   "proof": [
+    "the provincial budget will be balanced in the third budget of our mandate",
+    "september 11, 2018"
+   ],
+   "also": [
+    [
+     "https://amp.cbc.ca/news/canada/new-brunswick/pcs-announce-platform-moncton-1.4819026",
+     [
+      "eliminate the deficit in two years"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "nb-higgs-literacy",
+   "title": "85% of Grade 2 pupils reading well by 2022",
+   "wording": "We must achieve our 85% grade two literacy target by 2022.",
+   "how": "quote",
+   "made": "2018-09-11",
+   "election": 2018,
+   "deadline": "2022-12-31",
+   "category": "Education",
+   "measure": {
+    "series": "nbGrade2Reading",
+    "kind": "level",
+    "target": 85,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2018-09-11",
+    "note": "Uses the provincial reading test in English-language schools. In French-language schools 61% met the standard in 2021–22. Schools were disrupted by the pandemic in between."
+   },
+   "source": "Progressive Conservative Party of New Brunswick platform, 2018",
+   "sourceUrl": "https://assets.nationbuilder.com/themes/5c0557884445ea68e09706d8/attachments/original/1552955332/pcnb_platform_2018_en.pdf",
+   "proof": [
+    "we must achieve our 85% grade two literacy target by 2022"
+   ],
+   "also": [
+    [
+     "https://amp.cbc.ca/news/canada/new-brunswick/child-literacy-nb-decade-reading-1.6654092",
+     [
+      "61 per cent in 2021-2022"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "nb-higgs-population",
+   "title": "Grow to one million people by 2040",
+   "wording": "The premier said the goal is to increase the population to one million by 2040.",
+   "how": "summary",
+   "made": "2020-01-30",
+   "deadline": "2040-12-31",
+   "category": "Population",
+   "measure": {
+    "series": "populationNB",
+    "kind": "level",
+    "target": 1000000,
+    "unit": "people",
+    "direction": "atLeast",
+    "start": "2020-01-30",
+    "note": "The government left office long before the deadline."
+   },
+   "source": "Global News, January 2020",
+   "sourceUrl": "https://globalnews.ca/news/6489748/higgs-immigration-population-growth",
+   "proof": [
+    "the goal is to increase the population to one million by 2040"
+   ]
+  },
+  {
+   "id": "nb-higgs-protected-land",
+   "title": "Protect 10% of land by the end of 2020",
+   "wording": "The government aims to reach 10 per cent by the end of 2020.",
+   "how": "quote",
+   "made": "2019-10-28",
+   "deadline": "2020-12-31",
+   "category": "Environment",
+   "measure": {
+    "series": "nbProtectedLand",
+    "kind": "level",
+    "target": 10,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2019-10-28",
+    "note": "Land and fresh water that is protected or conserved, from the federal database, at the end of each year."
+   },
+   "source": "CBC News, 28 October 2019",
+   "sourceUrl": "https://amp.cbc.ca/news/canada/new-brunswick/double-conservation-natural-areas-new-brunswick-1.5338670",
+   "proof": [
+    "the government aims to reach 10 per cent by the end of 2020",
+    "oct\\. 28, 2019"
+   ]
+  },
+  {
+   "id": "nb-higgs-minimum-wage",
+   "title": "Raise the minimum wage to $13.75 by October 2022",
+   "wording": "The government announced it is raising the minimum wage by $2 per hour to hit $13.75 by October 2022.",
+   "how": "summary",
+   "made": "2021-12-02",
+   "deadline": "2022-10-01",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "nbMinimumWage",
+    "kind": "level",
+    "target": 13.75,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2021-12-02",
+    "note": "Raised in two steps of $1, in April and October 2022."
+   },
+   "source": "Global News, 2 December 2021",
+   "sourceUrl": "https://globalnews.ca/news/8419544/new-brunswick-minimum-wage-2/amp",
+   "proof": [
+    "raising the minimum wage by \\$2 per hour to hit \\$13\\.75 by october 2022",
+    "december 2, 2021"
+   ]
+  },
+  {
+   "id": "nb-higgs-rental-tax",
+   "title": "Halve the provincial property tax on rentals",
+   "wording": "A 50 per cent cut to the provincial property tax rate applied to apartment buildings, rental homes and cottages.",
+   "how": "quote",
+   "made": "2022-03-22",
+   "deadline": "2024-01-01",
+   "category": "Tax",
+   "measure": {
+    "series": "nbRentalPropertyTax",
+    "kind": "level",
+    "target": 0.5617,
+    "unit": "$",
+    "direction": "atMost",
+    "start": "2022-03-22",
+    "note": "From $1.1233 for each $100 of value to $0.5617. First announced in 2020 and put off because of the pandemic. The 2022 budget phased it in over three years; the last step was brought forward from 2024 to 2023."
+   },
+   "source": "CBC News, 22 March 2022",
+   "sourceUrl": "https://www.cbc.ca/lite/story/1.6393236",
+   "proof": [
+    "50 per cent cut to the provincial property tax rate applied to apartment buildings, rental homes and cottages"
+   ],
+   "also": [
+    [
+     "https://globalnews.ca/news/9242835/new-brunswick-to-cut-income-and-property-taxes",
+     [
+      "moved up from 2024 to next year"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "nb-higgs-emissions",
+   "title": "Cut emissions to 10.7 megatonnes by 2030",
+   "wording": "Work towards achieving our 2030 GHG reduction target of 10.7 Mt, equal to at least 46 percent below 2005 emission levels.",
+   "how": "quote",
+   "made": "2022-09-21",
+   "deadline": "2030-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "emissionsNB",
+    "kind": "level",
+    "target": 10.7,
+    "unit": "Mt",
+    "direction": "atMost",
+    "start": "2022-09-21",
+    "note": "The government left office before the deadline. Past years’ figures get revised with each release."
+   },
+   "source": "New Brunswick’s Climate Change Action Plan 2022–2027",
+   "sourceUrl": "https://cpawsnb.org/wp-content/uploads/2022/09/NB-climate-change-action-plan-2022-2027.pdf",
+   "proof": [
+    "2030 ghg reduction target of 10\\.7 mt, equal to at least 46 percent below 2005 emission levels"
+   ]
+  },
+  {
+   "id": "nb-higgs-housing-starts",
+   "title": "Raise housing starts to 6,000 a year",
+   "wording": "Increase housing starts, with a target of 6,000 per year.",
+   "how": "quote",
+   "made": "2023-06-29",
+   "category": "Housing",
+   "measure": {
+    "series": "homesStartedYearNB",
+    "kind": "level",
+    "target": 6000,
+    "unit": "homes",
+    "direction": "atLeast",
+    "start": "2023-06-29",
+    "note": "The strategy gave no date. The government left office in November 2024, so 2023 is the last full year in its time; the total for all of 2024 was 6,169."
+   },
+   "source": "CBC News, 29 June 2023",
+   "sourceUrl": "https://www.cbc.ca/1.6892750",
+   "proof": [
+    "increase housing starts, with a target of 6,000 per year",
+    "june 29, 2023"
+   ]
+  }
+ ]
+}

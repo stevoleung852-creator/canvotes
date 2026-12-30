@@ -49,15 +49,45 @@ struct PromiseTests {
         #expect(PromiseChecker.check(total, series: try series([("2020-12-31", 6), ("2021-12-31", 6)], unit: "homes"), ended: "2022-06-01")?.status == .delivered)
     }
 
+    @Test func rateSetBeforeLeavingOffice() throws {
+        let p = try promise(kind: "level", target: 8, direction: "atMost", start: "2019-04-30", deadline: "2023-04-30")
+        // A tax rate cut in office is done, though the deadline came after the government left; emissions could rise again.
+        #expect(PromiseChecker.check(p, series: try series([("2015-07-01", 12), ("2020-07-01", 8)], freq: "irregular"), ended: "2022-10-11")?.status == .delivered)
+        #expect(PromiseChecker.check(p, series: try series([("2018-12-31", 12), ("2020-12-31", 8), ("2023-12-31", 8)]), ended: "2022-10-11")?.status == .unfinished)
+        // A promise for every year isn't kept when the government left before the last one.
+        let e = try promise(kind: "every", target: 0, direction: "atLeast", start: "2017-05-28", deadline: "2021-03-31")
+        #expect(PromiseChecker.check(e, series: try series([("2018-03-31", 1), ("2019-03-31", 1), ("2020-03-31", 1), ("2021-03-31", -1)], freq: "FY"), ended: "2021-02-23")?.status == .unfinished)
+    }
+
+    @Test func deadlineInsideABudgetYear() throws {
+        // The next year's figure is out, so the one before the deadline is final even for a government that has left.
+        let p = try promise(kind: "level", target: 0, direction: "atLeast", start: "2010-09-27", deadline: "2014-09-27", unit: "$B")
+        let s = try series([("2010-03-31", -0.7), ("2014-03-31", -0.6), ("2015-03-31", -0.4)], freq: "FY", unit: "$B")
+        #expect(PromiseChecker.check(p, series: s, ended: "2014-10-07")?.status == .notDelivered)
+    }
+
     @Test func everyYear() throws {
         let p = try promise(kind: "every", target: 3, direction: "atLeast", start: "2007-03-31", deadline: "2009-03-31", unit: "$B")
         #expect(PromiseChecker.check(p, series: try series([("2007-03-31", 13), ("2008-03-31", 9), ("2009-03-31", -5)], unit: "$B"))?.status == .notDelivered)
         #expect(PromiseChecker.check(p, series: try series([("2007-03-31", 1), ("2008-03-31", 9), ("2009-03-31", 5)], unit: "$B"))?.status == .delivered)
     }
 
-    @Test @MainActor func everyBundledPromiseIsJudged() {
-        let all = PromiseStore.shared.governments
-        #expect(all.count >= 12)
+    @Test func amountsReadNaturally() {
+        #expect(PromiseChecker.format(15, unit: "$ an hour") == "$15 an hour")
+        #expect(PromiseChecker.format(1133.42, unit: "$ a month") == "$1,133 a month")
+        #expect(PromiseChecker.formatTarget(0, unit: "$ a tonne") == "$0 a tonne")
+        #expect(PromiseChecker.format(-356, unit: "$M") == "−$356M")
+        #expect(PromiseChecker.format(3.36, unit: "hours") == "3.36 hours")
+        #expect(PromiseChecker.format(7.5, unit: "cents a litre") == "7.5 cents a litre")
+        #expect(PromiseChecker.format(4.275, unit: "million barrels a day") == "4.28 million barrels a day")
+    }
+
+    /// Reads the app's own file, not PromiseStore: the app can be downloading the site's copy while this runs.
+    @Test func everyBundledPromiseIsJudged() throws {
+        let url = try #require(Bundle.main.url(forResource: "promises", withExtension: "json", subdirectory: "Data"))
+        let file = try JSONDecoder().decode(PromiseFile.self, from: Data(contentsOf: url))
+        let all = file.governments
+        #expect(all.count >= 40)
         for g in all {
             #expect(Jurisdiction(rawValue: g.place) != nil && Party(rawValue: g.party) != nil)
             for p in g.promises {
@@ -68,9 +98,9 @@ struct PromiseTests {
                 }
             }
         }
-        #expect(!PromiseStore.shared.rule.isEmpty)
+        #expect(!file.rule.isEmpty)
         let ids = Set(all.flatMap { $0.promises.map(\.id) })
-        #expect(PromiseStore.shared.requests.keys.allSatisfy(ids.contains))
+        #expect(file.requests.keys.allSatisfy(ids.contains))
     }
 
     @Test @MainActor func taxChangesLoad() throws {

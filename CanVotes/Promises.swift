@@ -223,11 +223,14 @@ enum PromiseChecker {
         switch unit {
         case "%": return sign + String(format: "%.1f%%", a)
         case "$B": return sign + String(format: a >= 100 ? "$%.0fB" : "$%.1fB", a)
+        case "$M": return sign + "$" + a.formatted(.number.precision(.fractionLength(a < 10 && a.rounded() != a ? 1 : 0))) + "M"
         case "$": return sign + "$" + a.formatted(.number.precision(.fractionLength(a < 100 && a.rounded() != a ? 2 : 0)))
+        case _ where unit.hasPrefix("$ "): return format(v, unit: "$") + unit.dropFirst()   // "$15 an hour"
         default:
             let n = a >= 1_000_000 ? String(format: "%.2f million", a / 1_000_000)
                 : a.rounded() == a || a >= 1000 ? a.rounded().formatted(.number.precision(.fractionLength(0)))
-                : String(format: a < 100 ? "%.1f" : "%.0f", a)
+                : a < 10 ? a.formatted(.number.precision(.fractionLength(1...2)))   // "3.36 hours"
+                : String(format: "%.1f", a)
             return sign + n + " " + unit
         }
     }
@@ -238,8 +241,8 @@ enum PromiseChecker {
         let short = { (x: Double) in x.formatted(.number.precision(.fractionLength(0...2))) }
         switch unit {
         case "%": return sign + short(a) + "%"
-        case "$B": return a == 0 ? "$0" : sign + "$" + short(a) + "B"
-        case "$": return format(v, unit: unit)
+        case "$B", "$M": return a == 0 ? "$0" : unit == "$M" ? format(v, unit: unit) : sign + "$" + short(a) + "B"
+        case _ where unit.hasPrefix("$"): return format(v, unit: unit)
         default: return a >= 1_000_000 ? "\(sign)\(short(a / 1_000_000)) million \(unit)" : format(v, unit: unit)
         }
     }
@@ -258,10 +261,11 @@ enum PromiseChecker {
         guard cut else { return c }
         c.judgedAtDeadline = false
         c.expected = nil
-        // A count reached in office is done for good ("delivered"). A level (emissions, a rate) met early can still
-        // slip before the deadline, so like a sitting government's it isn't final: it stays "unfinished".
+        // A count reached in office is done for good ("delivered"), and so is a rate or limit the government set. A
+        // level it doesn't set (emissions, a budget balance) can still slip before the deadline, and a promise for
+        // every year isn't kept until the last one: like a sitting government's, those aren't final ("unfinished").
         let metInOffice = c.status == .delivered || c.status == .late
-        let final = p.measure.kind == "cumulative" || p.measure.kind == "every" || deadline == nil
+        let final = p.measure.kind == "cumulative" || deadline == nil || (s.isStepped && p.measure.kind != "every")
         if c.status != .awaiting { c.status = metInOffice && final ? .delivered : .unfinished }
         let leftOn = "The government left office on \(dateLabel(end))\(deadline.map { ", before the \(dateLabel($0)) deadline" } ?? "")"
         if c.status == .delivered {
@@ -284,7 +288,9 @@ enum PromiseChecker {
         let deadline = deadlineOverride ?? PromiseDay.date(p.deadline)
         let atMost = m.direction == "atMost"
         let target = m.target
-        let fmt = { (v: Double) in format(v, unit: m.unit) }
+        // A rate that's set, not measured, reads as it's written: "8%", "9.15%".
+        let setRate = series.isStepped && m.unit == "%" && (m.kind == "level" || m.kind == "every")
+        let fmt = { (v: Double) in setRate ? formatTarget(v, unit: m.unit) : format(v, unit: m.unit) }
         let targetText = formatTarget(target, unit: m.unit)
         let sign = { (v: Double) in v > 0 ? "+" : "" }
         // A rate or limit has no new reading until it's changed, so an old date doesn't mean the data is late.
@@ -306,7 +312,8 @@ enum PromiseChecker {
         }
         let deadlinePassed = deadline.map { $0 < .now } ?? false
         // Data reaches the deadline when its newest reading is within about a quarter of it.
-        let dataPastDeadline = final || steady || (deadline.map { last.date >= $0.addingTimeInterval(-80 * 86400) } ?? false)
+        // (or when a later one exists, which a past government's own figures leave out).
+        let dataPastDeadline = final || steady || (deadline.map { d in series.values.last.map { $0.date >= d } ?? false } ?? false) || (deadline.map { last.date >= $0.addingTimeInterval(-80 * 86400) } ?? false)
         func expected(at d: Date) -> Double? {
             guard let deadline, deadline > start else { return nil }
             return min(1, max(0, d.timeIntervalSince(start) / deadline.timeIntervalSince(start)))

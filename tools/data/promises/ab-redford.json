@@ -1,0 +1,56 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "ab-redford",
+ "place": "ab",
+ "government": "Alison Redford",
+ "party": "PC",
+ "from": "2011-10-07",
+ "to": "2014-03-23",
+ "promises": [
+  {
+   "id": "ab-redford-aish",
+   "title": "Raise the disability benefit by $400 a month",
+   "wording": "Starting April 1, monthly payments will be bumped up to $1,588, a $400 increase.",
+   "how": "summary",
+   "made": "2012-02-09",
+   "deadline": "2012-04-01",
+   "category": "Benefits",
+   "measure": {
+    "series": "abAISH",
+    "kind": "level",
+    "target": 1588,
+    "unit": "$ a month",
+    "direction": "atLeast",
+    "start": "2012-02-09"
+   },
+   "source": "CBC News, on Budget 2012",
+   "sourceUrl": "https://www.cbc.ca/news/canada/calgary/budget-s-boost-for-aish-applauded-1.1213040",
+   "proof": [
+    "monthly payments will be bumped up to \\$1,588, a \\$400 increase"
+   ]
+  },
+  {
+   "id": "ab-redford-balance",
+   "title": "Balance the budget in 2013–14",
+   "wording": "An $886 million-deficit in 2012-13, a balanced budget the following year.",
+   "how": "summary",
+   "made": "2012-02-09",
+   "deadline": "2014-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceAB2015",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2012-02-09",
+    "note": "The premier left office eight days before that budget year ended. The surplus is as published in 2015; later accounting changes turned it into a deficit of $0.3 billion."
+   },
+   "source": "Global News, on Budget 2012",
+   "sourceUrl": "https://globalnews.ca/news/209536/highlights-of-the-alberta-budget",
+   "proof": [
+    "\\$886 million-deficit in 2012-13, a balanced budget the following year"
+   ]
+  }
+ ]
+}

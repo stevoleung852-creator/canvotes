@@ -85,6 +85,400 @@
      ]
     ]
    ]
+  },
+  {
+   "id": "on-ford-corporate-tax",
+   "title": "Cut the corporate tax rate to 10.5%",
+   "wording": "Ontario's current corporate tax rate is 11.5 per cent. Ford proposes cutting that to 10.5 per cent.",
+   "how": "summary",
+   "made": "2018-04-19",
+   "election": 2018,
+   "category": "Tax",
+   "measure": {
+    "series": "onCorporateRate",
+    "kind": "level",
+    "target": 10.5,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2018-04-19"
+   },
+   "source": "CBC News, 20 April 2018",
+   "sourceUrl": "https://www.cbc.ca/1.4626804",
+   "proof": [
+    "current corporate tax rate is 11\\.5 per cent",
+    "cutting that to 10\\.5 per cent"
+   ]
+  },
+  {
+   "id": "on-ford-small-business-2018",
+   "title": "Cut the small business tax rate to 3.2%",
+   "wording": "Ford's promise would drop the tax rate to 3.2 per cent from the current 3.5 per cent.",
+   "how": "summary",
+   "made": "2018-05-17",
+   "election": 2018,
+   "category": "Tax",
+   "measure": {
+    "series": "onSmallBusinessRate",
+    "kind": "level",
+    "target": 3.2,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2018-05-17"
+   },
+   "source": "Global News, 17 May 2018",
+   "sourceUrl": "https://globalnews.ca/news/4215918/doug-ford-small-business-tax/amp/",
+   "proof": [
+    "drop the tax rate to 3\\.2 per cent from the current 3\\.5 per cent"
+   ]
+  },
+  {
+   "id": "on-ford-small-business-2026",
+   "title": "Cut the small business tax rate to 2.2%",
+   "wording": "cut the Ontario small business CIT rate from 3.2 per cent to 2.2 per cent, effective July 1, 2026",
+   "how": "quote",
+   "made": "2026-03-26",
+   "deadline": "2026-07-01",
+   "category": "Tax",
+   "measure": {
+    "series": "onSmallBusinessRate",
+    "kind": "level",
+    "target": 2.2,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2026-03-26",
+    "note": "CIT is corporate income tax."
+   },
+   "source": "Ontario Budget 2026, Annex",
+   "sourceUrl": "https://budget.ontario.ca/2026/annex.html",
+   "proof": [
+    "cut the ontario small business cit rate from 3\\.2 per cent to 2\\.2 per cent, effective july 1, 2026"
+   ]
+  },
+  {
+   "id": "on-ford-income-tax",
+   "title": "Cut the second income tax rate by 20%",
+   "wording": "The second-lowest tax bracket would be decreased by 20 per cent, from 9.15 per cent.",
+   "how": "summary",
+   "made": "2018-05-10",
+   "election": 2018,
+   "category": "Tax",
+   "measure": {
+    "series": "onSecondRate",
+    "kind": "level",
+    "target": 7.32,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2018-05-10",
+    "note": "A 20% cut takes the rate from 9.15% to 7.32%. In 2019 the government brought in a tax credit for low-income workers, which is a different measure."
+   },
+   "source": "Global News, 10 May 2018",
+   "sourceUrl": "https://globalnews.ca/news/4199735/ontario-doug-ford-middle-class-tax",
+   "proof": [
+    "second-lowest tax bracket decreased by 20 per cent"
+   ],
+   "also": [
+    [
+     "https://www.cbc.ca/1.4656726",
+     [
+      "with a rate of 7\\.32 per cent"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "on-ford-gas-tax",
+   "title": "Cut the gas tax by 5.7 cents a litre",
+   "wording": "Ending the 4.3 cent a litre carbon tax along with a 5.7-cent reduction in the province's fuel tax.",
+   "how": "summary",
+   "made": "2018-05-16",
+   "election": 2018,
+   "category": "Tax",
+   "measure": {
+    "series": "onGasTax",
+    "kind": "level",
+    "target": 9,
+    "unit": "cents a litre",
+    "direction": "atMost",
+    "start": "2018-05-16",
+    "note": "A cut of 5.7 cents takes the tax from 14.7 to 9 cents. This checks the fuel tax half of the 10-cent promise. The cut came in July 2022 as a temporary one and was made permanent in July 2025."
+   },
+   "source": "Maclean's, 2018 party platforms",
+   "sourceUrl": "https://macleans.ca/news/ontario-election-2018-party-platforms/",
+   "proof": [
+    "along with a 5\\.7-cent reduction in the province's fuel tax"
+   ],
+   "also": [
+    [
+     "https://www.cbc.ca/1.4665386",
+     [
+      "may 16, 2018"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "on-ford-beer",
+   "title": "Allow beer to be sold for $1",
+   "wording": "lower the minimum price of a bottle or can of beer to $1 from $1.25",
+   "how": "summary",
+   "made": "2018-08-07",
+   "category": "Cost of living",
+   "measure": {
+    "series": "onBeerFloor",
+    "kind": "level",
+    "target": 1,
+    "unit": "$",
+    "direction": "atMost",
+    "start": "2018-08-07",
+    "note": "This checks the lowest price the law allows, not what brewers charge."
+   },
+   "source": "CBC News, 7 August 2018",
+   "sourceUrl": "https://www.cbc.ca/1.4775959",
+   "proof": [
+    "lower the minimum price of a bottle or can of beer to \\$1 from \\$1\\.25"
+   ]
+  },
+  {
+   "id": "on-ford-child-care-half",
+   "title": "Halve child care fees by the end of 2022",
+   "wording": "providing a 50% reduction in average parent fees for licensed ELCC by the end of 2022",
+   "how": "quote",
+   "made": "2022-03-28",
+   "deadline": "2022-12-31",
+   "category": "Child care",
+   "measure": {
+    "series": "onChildCareFee",
+    "kind": "changePct",
+    "target": -50,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2022-03-28",
+    "note": "ELCC is early learning and child care. The federal government pays for most of the cut."
+   },
+   "source": "Canada–Ontario child care agreement",
+   "sourceUrl": "https://www.canada.ca/en/early-learning-child-care-agreement/agreements-provinces-territories/ontario-canada-wide-2021.html",
+   "proof": [
+    "providing a 50% reduction in average parent fees for licensed elcc by the end of 2022"
+   ]
+  },
+  {
+   "id": "on-ford-child-care-ten",
+   "title": "Bring child care fees to $10 a day",
+   "wording": "reaching an average of $10 a day by the end of fiscal year 2025 to 2026",
+   "how": "quote",
+   "made": "2022-03-28",
+   "deadline": "2026-03-31",
+   "category": "Child care",
+   "measure": {
+    "series": "onChildCareFee",
+    "kind": "level",
+    "target": 10,
+    "unit": "$",
+    "direction": "atMost",
+    "start": "2022-03-28",
+    "note": "A new agreement in September 2026 keeps the average at $19 a day until 30 June 2027."
+   },
+   "source": "Canada–Ontario child care agreement",
+   "sourceUrl": "https://www.canada.ca/en/early-learning-child-care-agreement/agreements-provinces-territories/ontario-canada-wide-2021.html",
+   "proof": [
+    "reaching an average of \\$10 a day by the end of fiscal year 2025 to 2026"
+   ]
+  },
+  {
+   "id": "on-ford-child-care-spaces",
+   "title": "Create 86,000 child care spaces by the end of 2026",
+   "wording": "86,000 child care spaces (from 2019 levels) by December 31, 2026",
+   "how": "quote",
+   "made": "2022-03-28",
+   "deadline": "2026-12-31",
+   "category": "Child care",
+   "measure": {
+    "series": "onChildCareSpaces",
+    "kind": "level",
+    "target": 86000,
+    "base": 0,
+    "unit": "spaces",
+    "direction": "atLeast",
+    "start": "2022-03-28",
+    "note": "Counts spaces added since 2019, as the agreement does. Reports of the 2026 figure range from about 54,000 to 60,000; this uses the province's own."
+   },
+   "source": "Canada–Ontario child care agreement",
+   "sourceUrl": "https://www.canada.ca/en/early-learning-child-care-agreement/agreements-provinces-territories/ontario-canada-wide-2021.html",
+   "proof": [
+    "86,000 child care spaces \\(from 2019 levels\\) by december 31, 2026"
+   ]
+  },
+  {
+   "id": "on-ford-emissions",
+   "title": "Cut emissions 30% below 2005 levels by 2030",
+   "wording": "Ontario will reduce its emissions by 30% below 2005 levels by 2030.",
+   "how": "quote",
+   "made": "2018-11-29",
+   "deadline": "2030-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "emissionsON",
+    "kind": "level",
+    "targetOf": {
+     "series": "emissionsON",
+     "date": "2005-12-31",
+     "times": 0.7
+    },
+    "baseOf": {
+     "series": "emissionsON",
+     "date": "2005-12-31"
+    },
+    "unit": "Mt",
+    "direction": "atMost",
+    "start": "2018-11-29"
+   },
+   "source": "Made-in-Ontario Environment Plan",
+   "sourceUrl": "https://prod-environmental-registry.s3.amazonaws.com/2018-11/EnvironmentPlan.pdf",
+   "proof": [
+    "ontario will reduce its emissions by 30% below 2005 levels by 2030"
+   ],
+   "also": [
+    [
+     "https://ero.ontario.ca/notice/013-4208",
+     [
+      "november 29, 2018"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "on-ford-primary-care",
+   "title": "Connect 2 million more people to primary care",
+   "wording": "attach two million more people to primary care by 2029",
+   "how": "quote",
+   "made": "2025-01-27",
+   "deadline": "2029-12-31",
+   "category": "Health",
+   "measure": {
+    "series": "onPrimaryCare",
+    "kind": "level",
+    "target": 2000000,
+    "base": 0,
+    "unit": "people",
+    "direction": "atLeast",
+    "start": "2025-01-27",
+    "note": "Read as by the end of 2029."
+   },
+   "source": "Government of Ontario, Primary Care Action Plan",
+   "sourceUrl": "https://www.ontario.ca/page/ontarios-primary-care-action-plan-1-year-progress-update",
+   "proof": [
+    "attach two million more people to primary care by 2029",
+    "january 27, 2025"
+   ]
+  },
+  {
+   "id": "on-ford-primary-care-year-one",
+   "title": "Connect 300,000 people to primary care in a year",
+   "wording": "first-year goal of attaching 300,000 patients in Ontario to primary care",
+   "how": "quote",
+   "made": "2025-01-27",
+   "deadline": "2025-12-31",
+   "category": "Health",
+   "measure": {
+    "series": "onPrimaryCare",
+    "kind": "level",
+    "target": 300000,
+    "base": 0,
+    "unit": "people",
+    "direction": "atLeast",
+    "start": "2025-01-27"
+   },
+   "source": "Government of Ontario, Primary Care Action Plan",
+   "sourceUrl": "https://www.ontario.ca/page/ontarios-primary-care-action-plan-1-year-progress-update",
+   "proof": [
+    "first-year goal of attaching 300,000 patients in ontario to primary care"
+   ],
+   "also": [
+    [
+     "https://www.ontario.ca/page/2025-2026-minister-healths-primary-care-act-annual-report",
+     [
+      "exceeding its goal of attaching 300,000 ontarians in the first year"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "on-ford-minimum-wage",
+   "title": "Raise the minimum wage to $15 on 1 January 2022",
+   "wording": "raise the province's minimum wage to $15 an hour on Jan. 1, 2022",
+   "how": "summary",
+   "made": "2021-11-02",
+   "deadline": "2022-01-01",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "onMinimumWage",
+    "kind": "level",
+    "target": 15,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2021-11-02",
+    "note": "In 2018 this government cancelled a rise to $15 that had been set for January 2019."
+   },
+   "source": "CBC News, 2 November 2021",
+   "sourceUrl": "https://www.cbc.ca/1.6233521",
+   "proof": [
+    "minimum wage to \\$15 an hour on jan\\. 1, 2022"
+   ]
+  },
+  {
+   "id": "on-ford-stickers",
+   "title": "End the licence plate sticker fee",
+   "wording": "eliminating licence plate renewal fees and the requirement to have a licence plate sticker",
+   "how": "summary",
+   "made": "2022-02-22",
+   "deadline": "2022-03-13",
+   "category": "Cost of living",
+   "measure": {
+    "series": "onStickerFee",
+    "kind": "level",
+    "target": 0,
+    "unit": "$",
+    "direction": "atMost",
+    "start": "2022-02-22",
+    "note": "Covers passenger vehicles, light trucks, motorcycles and mopeds."
+   },
+   "source": "Office of Sam Oosterhoff, MPP",
+   "sourceUrl": "https://samoosterhoffmpp.ca/ontario-eliminating-licence-plate-renewal-fees-and-stickers/",
+   "proof": [
+    "licence plate",
+    "effective march 13, 2022"
+   ]
+  },
+  {
+   "id": "on-ford-care-hours",
+   "title": "Give 4 hours of daily care in nursing homes",
+   "wording": "increase the hours of direct care for residents to an average of four hours per day over four years",
+   "how": "quote",
+   "made": "2020-12-17",
+   "deadline": "2025-03-31",
+   "category": "Health",
+   "measure": {
+    "series": "onCareHours",
+    "kind": "level",
+    "target": 4,
+    "unit": "hours",
+    "direction": "atLeast",
+    "start": "2020-12-17",
+    "note": "The law passed in 2021 set the date at 31 March 2025."
+   },
+   "source": "Ontario's long-term care staffing plan",
+   "sourceUrl": "https://www.ontario.ca/page/better-place-live-better-place-work-ontarios-long-term-care-staffing-plan",
+   "proof": [
+    "increase the hours of direct care for residents to an average of four hours per day over four years"
+   ],
+   "also": [
+    [
+     "https://www.ontario.ca/page/published-plans-and-annual-reports-2023-2024-ministry-long-term-care",
+     [
+      "four hours of daily direct care.{0,120}by march 31, 2025"
+     ]
+    ]
+   ]
   }
  ]
 }

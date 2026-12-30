@@ -55,6 +55,156 @@
     "balanced budgets in .every year of its mandate",
     "2024-25 fiscal year, that began april 1, is not covered"
    ]
+  },
+  {
+   "id": "nb-holt-rent-cap",
+   "title": "Cap rent increases at 3%",
+   "wording": "We will implement a 3% rent cap to protect renters from unpredictable rent spikes.",
+   "how": "quote",
+   "made": "2024-09-23",
+   "election": 2024,
+   "category": "Housing",
+   "measure": {
+    "series": "nbRentCap",
+    "kind": "level",
+    "target": 3,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2024-09-23",
+    "note": "Took effect on 1 February 2025. There was no cap when the promise was made: the previous one, 3.8%, covered 2022 only. The government decides each year whether to keep it."
+   },
+   "source": "New Brunswick Liberal response to the Canadian Paediatric Society, 2024",
+   "sourceUrl": "https://cps.ca/uploads/advocacy/2024_Policy_Questionnaire_Response.LPNB_.EN_.pdf",
+   "proof": [
+    "we will implement a 3% rent cap to protect renters from unpredictable rent spikes"
+   ],
+   "also": [
+    [
+     "https://www.cbc.ca/lite/story/1.7330919",
+     [
+      "promise 3 per cent rent cap if elected",
+      "september 23, 2024"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "nb-holt-power-tax",
+   "title": "Take the 10% sales tax off power bills",
+   "wording": "Immediately remove the provincial sales tax (PST) on electricity bills, providing 10% relief from home energy bills.",
+   "how": "quote",
+   "made": "2024-09-19",
+   "election": 2024,
+   "category": "Tax",
+   "measure": {
+    "series": "nbPowerRebate",
+    "kind": "level",
+    "target": 10,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2024-09-19",
+    "note": "Done as a rebate of the same size, not by removing the tax: 10% off home power bills from January 2025. The date is the first day of the campaign, when CBC News says it was made."
+   },
+   "source": "New Brunswick Liberal response to the Canadian Paediatric Society, 2024",
+   "sourceUrl": "https://cps.ca/uploads/advocacy/2024_Policy_Questionnaire_Response.LPNB_.EN_.pdf",
+   "proof": [
+    "immediately remove the provincial sales tax \\(pst\\) on electricity bills, providing 10% relief from home energy bills"
+   ],
+   "also": [
+    [
+     "https://amp.cbc.ca/news/canada/new-brunswick/susan-holt-throne-speech-1.7387507",
+     [
+      "on the very first day of the election campaign",
+      "pay for an equivalent rebate"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "nb-holt-carbon-adjuster",
+   "title": "Remove the carbon adjuster from gas prices",
+   "wording": "We will immediately remove the Higgs gas tax, saving New Brunswickers 4 cents a litre at the pumps.",
+   "how": "quote",
+   "made": "2024-10-03",
+   "election": 2024,
+   "category": "Cost of living",
+   "measure": {
+    "series": "nbCarbonAdjuster",
+    "kind": "level",
+    "target": 0,
+    "unit": "cents a litre",
+    "direction": "atMost",
+    "start": "2024-10-03",
+    "note": "The charge was removed on 1 December 2025, 13 months after the government took office. The Energy and Utilities Board moved the cost to another part of the price for the time being, so pump prices didn’t fall that day."
+   },
+   "source": "New Brunswick Liberal response to the Canadian Paediatric Society, 2024",
+   "sourceUrl": "https://cps.ca/uploads/advocacy/2024_Policy_Questionnaire_Response.LPNB_.EN_.pdf",
+   "proof": [
+    "immediately remove the higgs gas tax, saving new brunswickers 4 cents a litre at the pumps"
+   ],
+   "also": [
+    [
+     "https://amp.cbc.ca/news/canada/new-brunswick/susan-holt-carbon-adjustor-promise-1.7406787",
+     [
+      "promised during the recent provincial election campaign to \"immediately remove\" the adjustor"
+     ]
+    ],
+    [
+     "https://globalnews.ca/news/11554455/energy-regulator-cancels-new-brunswick-gas-price-cuts",
+     [
+      "put the cost elsewhere in the price-setting formula"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "nb-holt-primary-care",
+   "title": "85% of people with a doctor or nurse practitioner",
+   "wording": "A target to increase the number of people with a doctor or nurse practitioner from 79 per cent to 85 per cent.",
+   "how": "summary",
+   "made": "2025-01-30",
+   "deadline": "2028-12-31",
+   "category": "Health",
+   "measure": {
+    "series": "nbPrimaryCare",
+    "kind": "level",
+    "target": 85,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2025-01-30",
+    "note": "The premier said the targets were for the next four years, read here as the end of 2028. Uses the New Brunswick Health Council’s yearly survey, which the 79% came from. The government has since begun a count from medicare records, which isn’t comparable."
+   },
+   "source": "CBC News, 31 January 2025",
+   "sourceUrl": "https://amp.cbc.ca/news/canada/new-brunswick/holt-state-of-the-province-1.7446892",
+   "proof": [
+    "from 79 per cent, the figure last year, to 85 per cent",
+    "stick with for the next four years",
+    "jan\\. 31, 2025"
+   ]
+  },
+  {
+   "id": "nb-holt-canada-trade",
+   "title": "Sell $22.1 billion to other provinces by 2029",
+   "wording": "The premier wants to boost trade with the rest of Canada by 61 per cent to $22.1 billion by 2029.",
+   "how": "summary",
+   "made": "2026-11-09",
+   "deadline": "2029-12-31",
+   "category": "Trade",
+   "measure": {
+    "series": "exportsProvincesNB",
+    "kind": "level",
+    "target": 22.1,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2026-11-09",
+    "note": "Goods and services sold to other provinces and territories, in dollars of the day, so rising prices count towards it."
+   },
+   "source": "The Canadian Press in Global News, 9 November 2026",
+   "sourceUrl": "https://globalnews.ca/news/12143104/new-brunswick-exports-outside-us/",
+   "proof": [
+    "boost trade with the rest of canada by 61 per cent to \\$22\\.1 billion by 2029",
+    "november 9, 2026"
+   ]
   }
  ]
 }

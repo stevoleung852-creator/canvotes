@@ -1,0 +1,80 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "sk-calvert",
+ "place": "sk",
+ "government": "Calvert",
+ "party": "NDP",
+ "from": "2001-02-08",
+ "to": "2007-11-21",
+ "promises": [
+  {
+   "id": "sk-calvert-corporate-tax",
+   "title": "Cut the corporate tax rate to 12% by July 2008",
+   "wording": "reduce the Corporate Income Tax (CIT) rate from 17 to 12 per cent by July 1st, 2008",
+   "how": "quote",
+   "made": "2006-04-06",
+   "deadline": "2008-07-01",
+   "category": "Tax",
+   "measure": {
+    "series": "corporateRateSK",
+    "kind": "level",
+    "target": 12,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2006-04-06",
+    "note": "Two of the three steps took effect before Calvert left office. The last came in July 2008 as planned, under the next government."
+   },
+   "source": "Government of Saskatchewan, news release of 6 April 2006",
+   "sourceUrl": "https://www.saskatchewan.ca/government/news-and-media/2006/april/06/province-cuts-business-taxes",
+   "proof": [
+    "reduce the corporate income tax \\(cit\\) rate from 17 to 12 per cent by july 1st, 2008"
+   ]
+  },
+  {
+   "id": "sk-calvert-minimum-wage",
+   "title": "Raise the minimum wage to $9.25 by May 2009",
+   "wording": "The minimum wage will rise to $8.25 in January 2008, $8.60 in May 2008 and $9.25 in May 2009.",
+   "how": "summary",
+   "made": "2007-10-03",
+   "deadline": "2009-05-01",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "minimumWageSK2009",
+    "kind": "level",
+    "target": 9.25,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2007-10-03",
+    "note": "Calvert left office before the first step. All three steps took effect on time under the next government."
+   },
+   "source": "Government of Saskatchewan, news release of 3 October 2007",
+   "sourceUrl": "https://www.saskatchewan.ca/government/news-and-media/2007/october/03/minimum-wage-increase-announced",
+   "proof": [
+    "to \\$9\\.25 per hour on may 1, 2009"
+   ]
+  },
+  {
+   "id": "sk-calvert-emissions",
+   "title": "Cut emissions 32% from 2004 by 2020",
+   "wording": "The climate plan aimed for a 32 per cent reduction from current (2004) levels by 2020.",
+   "how": "summary",
+   "made": "2007-06-14",
+   "deadline": "2020-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "emissionsSK",
+    "kind": "changePct",
+    "target": -32,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2004-12-31",
+    "note": "Calvert left office five months after setting this target, and the next government replaced it. By 2020, emissions were about 11% below 2004 in the current federal figures."
+   },
+   "source": "Government of Saskatchewan, news release of 14 June 2007",
+   "sourceUrl": "https://www.saskatchewan.ca/government/news-and-media/2007/june/14/new-plan-attacks-climate-change-in-saskatchewan",
+   "proof": [
+    "32 per cent reduction from current \\(2004\\) levels"
+   ]
+  }
+ ]
+}

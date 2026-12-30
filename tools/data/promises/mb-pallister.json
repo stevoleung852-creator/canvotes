@@ -1,0 +1,248 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "mb-pallister",
+ "place": "mb",
+ "government": "Pallister",
+ "party": "PC",
+ "from": "2016-05-03",
+ "to": "2021-09-01",
+ "promises": [
+  {
+   "id": "mb-pallister-pst-7",
+   "title": "Cut the sales tax to 7% in the first term",
+   "wording": "The Tories promised to roll back the provincial sales tax from eight per cent to seven within their first term in office",
+   "how": "summary",
+   "made": "2016-03-16",
+   "election": 2016,
+   "deadline": "2019-09-10",
+   "category": "Tax",
+   "measure": {
+    "series": "pstMB",
+    "kind": "level",
+    "target": 7,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2016-03-16",
+    "note": "The first term ended with the election of 10 September 2019."
+   },
+   "source": "CBC News, 16 March 2016",
+   "sourceUrl": "https://www.cbc.ca/lite/story/1.3493640",
+   "proof": [
+    "roll back the provincial sales tax from eight per cent to seven within their first term in office",
+    "march 16, 2016"
+   ]
+  },
+  {
+   "id": "mb-pallister-exemption",
+   "title": "Raise the basic personal amount to $11,402 by 2020",
+   "wording": "The 2018 budget said the basic personal amount would go up to $10,392 for 2019 and $11,402 for 2020.",
+   "how": "summary",
+   "made": "2018-03-12",
+   "deadline": "2020-12-31",
+   "category": "Tax",
+   "measure": {
+    "series": "basicAmountMB",
+    "kind": "level",
+    "target": 11402,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2018-03-12",
+    "note": "Income a person can earn before provincial income tax starts. It rose with inflation only in 2019 and 2020."
+   },
+   "source": "TaxTips.ca, summary of the 2018 Manitoba budget",
+   "sourceUrl": "https://taxtips.ca/mbtax/budget-2018.htm",
+   "proof": [
+    "\\$10,392 for 2019, and - \\$11,402 for 2020"
+   ],
+   "also": [
+    [
+     "https://www.cbc.ca/lite/story/1.4571924",
+     [
+      "march 12, 2018"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "mb-pallister-small-business",
+   "title": "Raise the small business limit to $500,000",
+   "wording": "The small business income limit will increase from $450,000 to $500,000 on January 1, 2019.",
+   "how": "summary",
+   "made": "2018-03-12",
+   "deadline": "2019-01-01",
+   "category": "Tax",
+   "measure": {
+    "series": "smallBusinessLimitMB",
+    "kind": "level",
+    "target": 500000,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2018-03-12",
+    "note": "How much of a small company's yearly profit is taxed at the small business rate, which is 0% in Manitoba."
+   },
+   "source": "TaxTips.ca, summary of the 2018 Manitoba budget",
+   "sourceUrl": "https://taxtips.ca/mbtax/budget-2018.htm",
+   "proof": [
+    "will increase from \\$450,000 to \\$500,000 on january 1, 2019"
+   ],
+   "also": [
+    [
+     "https://www.cbc.ca/lite/story/1.4571924",
+     [
+      "march 12, 2018"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "mb-pallister-jobs",
+   "title": "Add 40,000 private sector jobs in four years",
+   "wording": "Implement Manitoba Works jobs and economic growth plan to add 40,000 private sector jobs over the next four years.",
+   "how": "summary",
+   "made": "2019-08-16",
+   "election": 2019,
+   "deadline": "2023-08-31",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "privateJobsMB",
+    "kind": "change",
+    "target": 40000,
+    "unit": "jobs",
+    "direction": "atLeast",
+    "start": "2019-08-16",
+    "note": "Private sector employees, compared with July 2019; people who work for themselves aren't counted. The pandemic began seven months after the promise. Monthly figures move around."
+   },
+   "source": "CBC News, list of 2019 election promises",
+   "sourceUrl": "https://www.cbc.ca/lite/story/1.5243334",
+   "proof": [
+    "add 40,000 private sector jobs over the next four years"
+   ],
+   "also": [
+    [
+     "https://www.cbc.ca/lite/story/1.5249560",
+     [
+      "august 16, 2019"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "mb-pallister-balance",
+   "title": "Balance the budget in 2022",
+   "wording": "Pallister said education tax cuts would start in 2023, after his party balances the budget in 2022, another promise he's made.",
+   "how": "summary",
+   "made": "2019-08-29",
+   "election": 2019,
+   "deadline": "2023-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceMB",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2019-08-29",
+    "note": "Read as the budget year ending 31 March 2023. The last full year before the government left office was the first of the pandemic."
+   },
+   "source": "CBC News, 3 September 2019",
+   "sourceUrl": "https://www.cbc.ca/lite/story/1.5268737",
+   "proof": [
+    "after his party balances the budget in 2022"
+   ],
+   "also": [
+    [
+     "https://www.cbc.ca/lite/story/1.5264268",
+     [
+      "books balanced two years earlier than his previous pledge to get rid of the deficit by 2024",
+      "august 29, 2019"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "mb-pallister-education-tax",
+   "title": "End education property tax over 10 years",
+   "wording": "the tax burden on each homeowner would be reduced by a minimum of 10 per cent a year until it is eliminated",
+   "how": "summary",
+   "made": "2019-09-03",
+   "election": 2019,
+   "deadline": "2032-12-31",
+   "category": "Tax",
+   "measure": {
+    "series": "educationRebateMB",
+    "kind": "level",
+    "target": 100,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2019-09-03",
+    "base": 0,
+    "note": "The share of a homeowner's education property tax paid back by the province; 100% would mean the tax is gone. Ten years are counted from 2023, the promised start. Cuts began early, in 2021, while some related credits were reduced."
+   },
+   "source": "CBC News, 3 September 2019",
+   "sourceUrl": "https://www.cbc.ca/lite/story/1.5268737",
+   "proof": [
+    "reduced by a minimum of 10 per cent a year until it is eliminated",
+    "would start eliminating the levy in 2023",
+    "september 3, 2019"
+   ]
+  },
+  {
+   "id": "mb-pallister-pst-6",
+   "title": "Cut the sales tax to 6% in July 2020",
+   "wording": "Pallister revealed his government will drop the PST to six per cent",
+   "how": "summary",
+   "made": "2020-03-05",
+   "deadline": "2020-07-01",
+   "category": "Tax",
+   "measure": {
+    "series": "pstMB",
+    "kind": "level",
+    "target": 6,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2020-03-05",
+    "note": "It was to be paid for by a provincial carbon tax. Both were put off in March 2020, as the pandemic began, and hadn't happened when the government left office."
+   },
+   "source": "CBC News, 5 March 2020",
+   "sourceUrl": "https://www.cbc.ca/lite/story/1.5486838",
+   "proof": [
+    "pallister revealed his government will drop the pst to six per cent",
+    "march 5, 2020",
+    "takes effect on july 1"
+   ],
+   "also": [
+    [
+     "https://www.cbc.ca/lite/story/1.5510871",
+     [
+      "pst"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "mb-pallister-ambulance",
+   "title": "Cut ambulance fees in half",
+   "wording": "The Conservatives promised to cut ambulance fees in half if they won the April 2016 election.",
+   "how": "summary",
+   "made": "2016-03-18",
+   "election": 2016,
+   "category": "Health",
+   "measure": {
+    "series": "ambulanceMB",
+    "kind": "level",
+    "target": 250,
+    "unit": "$",
+    "direction": "atMost",
+    "start": "2016-03-18",
+    "note": "Half of about $500. In 2016 the fee varied by area, and one reported base fee was $522 plus a charge per kilometre."
+   },
+   "source": "Global News (The Canadian Press), 18 March 2016",
+   "sourceUrl": "https://globalnews.ca/news/2586149/manitoba-tories-would-cut-ambulance-fees-in-half-pallister/",
+   "proof": [
+    "promising to cut ambulance fees in half if the party wins the april 19 election",
+    "\\$500 or more",
+    "march 18, 2016"
+   ]
+  }
+ ]
+}

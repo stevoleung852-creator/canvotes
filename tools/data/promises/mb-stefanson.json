@@ -1,0 +1,82 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "mb-stefanson",
+ "place": "mb",
+ "government": "Stefanson",
+ "party": "PC",
+ "from": "2021-11-02",
+ "to": "2023-10-18",
+ "promises": [
+  {
+   "id": "mb-stefanson-minimum-wage",
+   "title": "Raise the minimum wage to $15 by October 2023",
+   "wording": "Manitoba's minimum wage would reach $15 per hour by October 2023.",
+   "how": "summary",
+   "made": "2022-08-18",
+   "deadline": "2023-10-01",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "minimumWageMB",
+    "kind": "level",
+    "target": 15,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2022-08-18"
+   },
+   "source": "CBC News, 18 August 2022",
+   "sourceUrl": "https://www.cbc.ca/lite/story/1.6555185",
+   "proof": [
+    "\\$15 per hour by october 2023",
+    "august 18, 2022"
+   ]
+  },
+  {
+   "id": "mb-stefanson-exemption",
+   "title": "Let people earn $15,000 tax-free in 2023",
+   "wording": "The 2023 budget would raise the basic personal amount from $10,145 to $15,000.",
+   "how": "summary",
+   "made": "2023-03-07",
+   "deadline": "2023-12-31",
+   "category": "Tax",
+   "measure": {
+    "series": "basicAmountMB",
+    "kind": "level",
+    "target": 15000,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2023-03-07",
+    "note": "Income a person can earn before provincial income tax starts."
+   },
+   "source": "CBC News, 7 March 2023",
+   "sourceUrl": "https://amp.cbc.ca/lite/story/1.6765987",
+   "proof": [
+    "from the current \\$10,145 to \\$15,000",
+    "march 7, 2023"
+   ]
+  },
+  {
+   "id": "mb-stefanson-education-tax",
+   "title": "Pay back 50% of school property tax in 2023",
+   "wording": "The education property tax rebate will rise to 37.5 per cent this year, and again to 50 per cent in 2023.",
+   "how": "summary",
+   "made": "2022-04-12",
+   "deadline": "2023-12-31",
+   "category": "Tax",
+   "measure": {
+    "series": "educationRebateMB",
+    "kind": "level",
+    "target": 50,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2022-04-12",
+    "note": "The rebate for homes and farms. Other properties got a smaller share."
+   },
+   "source": "CBC News, April 2022",
+   "sourceUrl": "https://www.cbc.ca/lite/story/1.6415799",
+   "proof": [
+    "from 25 per cent to 37\\.5 per cent this year, and again to 50 per cent in 2023",
+    "april 12, 2022"
+   ]
+  }
+ ]
+}

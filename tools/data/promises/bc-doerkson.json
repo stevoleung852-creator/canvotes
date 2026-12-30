@@ -29,6 +29,169 @@
     "from \\$13,216 to \\$32,000, effective for the 2027 tax year",
     "november 24, 2026"
    ]
+  },
+  {
+   "id": "bc-doerkson-gas",
+   "title": "Double natural gas production by 2032",
+   "wording": "Double natural gas production by 2032 and triple it by 2035.",
+   "how": "quote",
+   "made": "2026-11-24",
+   "deadline": "2032-12-31",
+   "category": "Energy",
+   "measure": {
+    "series": "bcGas",
+    "kind": "changePct",
+    "target": 100,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2026-11-20",
+    "note": "Compared with 2025, the last full year before the government took office. The letter also says triple by 2035, which would be a rise of 200%."
+   },
+   "source": "Mandate letter to the Minister of Energy",
+   "sourceUrl": "https://www2.gov.bc.ca/assets/gov/government/ministries-organizations/premier-cabinet-mlas/minister-letter/mandate_letter_larry_neufeld.pdf",
+   "proof": [
+    "double natural gas production by 2032 and triple it by 2035",
+    "november 24, 2026"
+   ]
+  },
+  {
+   "id": "bc-doerkson-deficit",
+   "title": "Shrink the deficit to $10.8 billion by 2030",
+   "wording": "Shrink the deficit to $10.8 billion by 2030.",
+   "how": "summary",
+   "made": "2026-10-18",
+   "election": 2026,
+   "deadline": "2030-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceBC",
+    "kind": "level",
+    "target": -10.8,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2026-11-20",
+    "note": "Shown as a negative balance. The platform assumed the economy would grow 2.5% in 2027 and faster after that."
+   },
+   "source": "The Canadian Press, on the party’s costed platform",
+   "sourceUrl": "https://cfjctoday.com/2026/10/18/cp-newsalert-b-c-conservatives-platform-promises-2-6-b-in-growth-10-8b-deficit/",
+   "proof": [
+    "shrinking the deficit to \\$10\\.8 billion by 2030",
+    "oct 18, 2026"
+   ]
+  },
+  {
+   "id": "bc-doerkson-disability",
+   "title": "Raise disability assistance by $100 a month",
+   "wording": "Increase disability assistance by $100 per month.",
+   "how": "quote",
+   "made": "2026-11-24",
+   "category": "Benefits",
+   "measure": {
+    "series": "bcDisabilityRate",
+    "kind": "change",
+    "target": 100,
+    "unit": "$ a month",
+    "direction": "atLeast",
+    "start": "2026-11-20",
+    "note": "For a single person with no children, counted from the rate when the government took office."
+   },
+   "source": "Mandate letter to the Minister of Social Development",
+   "sourceUrl": "https://www2.gov.bc.ca/assets/gov/government/ministries-organizations/premier-cabinet-mlas/minister-letter/mandate_letter_claire_rattee.pdf",
+   "proof": [
+    "increase disability assistance by \\$100 per month",
+    "november 24, 2026"
+   ]
+  },
+  {
+   "id": "bc-doerkson-exemption",
+   "title": "Let people on disability assistance earn $30,000",
+   "wording": "Raise the annual persons with disabilities (PWD) earnings exemption to $30,000 for individuals.",
+   "how": "quote",
+   "made": "2026-11-24",
+   "category": "Benefits",
+   "measure": {
+    "series": "bcDisabilityExemption",
+    "kind": "level",
+    "target": 30000,
+    "unit": "$ a year",
+    "direction": "atLeast",
+    "start": "2026-11-20"
+   },
+   "source": "Mandate letter to the Minister of Social Development",
+   "sourceUrl": "https://www2.gov.bc.ca/assets/gov/government/ministries-organizations/premier-cabinet-mlas/minister-letter/mandate_letter_claire_rattee.pdf",
+   "proof": [
+    "raise the annual persons with disabilities \\(pwd\\) earnings exemption to \\$30,000 for individuals",
+    "november 24, 2026"
+   ]
+  },
+  {
+   "id": "bc-doerkson-liquor",
+   "title": "Take the sales tax off Canadian alcohol",
+   "wording": "Temporarily remove the 10% Provincial Sales Tax (PST) on Canadian-produced beer, wine, and spirits.",
+   "how": "quote",
+   "made": "2026-11-24",
+   "category": "Tax",
+   "measure": {
+    "series": "bcLiquorPST",
+    "kind": "level",
+    "target": 0,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2026-11-20",
+    "note": "For Canadian-made drinks only, and only until the trade conflict with the U.S. is resolved."
+   },
+   "source": "Mandate letter to the Minister of Finance",
+   "sourceUrl": "https://www2.gov.bc.ca/assets/gov/government/ministries-organizations/premier-cabinet-mlas/minister-letter/mandate_letter_peter_milobar.pdf",
+   "proof": [
+    "temporarily remove the 10% provincial sales tax \\(pst\\) on canadian-produced beer, wine, and spirits",
+    "november 24, 2026"
+   ]
+  },
+  {
+   "id": "bc-doerkson-playgrounds",
+   "title": "Double playground funding to $10 million a year",
+   "wording": "Double annual playground equipment funding to $10 million.",
+   "how": "quote",
+   "made": "2026-11-24",
+   "category": "Education",
+   "measure": {
+    "series": "bcPlaygrounds",
+    "kind": "level",
+    "target": 10000000,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2026-11-20"
+   },
+   "source": "Mandate letter to the Minister of Education and Child Care",
+   "sourceUrl": "https://www2.gov.bc.ca/assets/gov/government/ministries-organizations/premier-cabinet-mlas/minister-letter/mandate_letter_lynne_block.pdf",
+   "proof": [
+    "double annual playground equipment funding to \\$10 million",
+    "november 24, 2026"
+   ]
+  },
+  {
+   "id": "bc-doerkson-rules",
+   "title": "Cut regulatory requirements to 2017 levels",
+   "wording": "Reduce provincial regulatory requirements to 2017 levels by the end of this term.",
+   "how": "quote",
+   "made": "2026-11-24",
+   "deadline": "2030-10-31",
+   "category": "Government",
+   "measure": {
+    "series": "bcRegCount",
+    "kind": "level",
+    "target": 170140,
+    "unit": "requirements",
+    "direction": "atMost",
+    "start": "2026-11-20",
+    "note": "The 2017 level is the count on 31 March 2017. The count was lower, 166,919, a year later. The term runs to October 2030."
+   },
+   "source": "Mandate letter to the Minister of State for Red Tape Reduction",
+   "sourceUrl": "https://www2.gov.bc.ca/assets/gov/government/ministries-organizations/premier-cabinet-mlas/minister-letter/mandate_letter_carson_binda.pdf",
+   "proof": [
+    "reduce provincial regulatory requirements to 2017 levels by the end of this term",
+    "november 24, 2026"
+   ]
   }
  ]
 }

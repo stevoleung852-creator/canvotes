@@ -107,6 +107,427 @@
     "by 2030, to be at least 53% below the levels that were emitted in 2005",
     "october 27, 2021"
    ]
+  },
+  {
+   "id": "ns-houston-wage",
+   "title": "Raise the minimum wage to $16.50 in 2025",
+   "wording": "increase the minimum wage to $16.50 next year",
+   "how": "summary",
+   "made": "2024-11-08",
+   "election": 2024,
+   "deadline": "2025-12-31",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "nsMinimumWage",
+    "kind": "level",
+    "target": 16.5,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2024-11-08"
+   },
+   "source": "Progressive Conservative platform 2024, as reported by CBC News",
+   "sourceUrl": "https://www.cbc.ca/lite/story/1.7378895",
+   "proof": [
+    "posted: november 8, 2024",
+    "increase the minimum wage to \\$16\\.50 next year"
+   ]
+  },
+  {
+   "id": "ns-houston-basic",
+   "title": "Raise the tax-free basic amount to $11,744",
+   "wording": "Increase the basic personal exemption on the Nova Scotia income tax to $11,744 from $8,744",
+   "how": "summary",
+   "made": "2024-11-08",
+   "election": 2024,
+   "category": "Tax",
+   "measure": {
+    "series": "nsBasicAmount",
+    "kind": "level",
+    "target": 11744,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2024-11-08",
+    "note": "The promise set no date. People with taxable income up to $25,000 already had a larger amount; the change gave everyone the full one."
+   },
+   "source": "The Canadian Press, list of 2024 campaign promises (Global News)",
+   "sourceUrl": "https://globalnews.ca/news/10836931/ns-election-2024-promise-tracker/",
+   "proof": [
+    "increase the basic personal exemption on the nova scotia income tax to \\$11,744 from \\$8,744"
+   ],
+   "also": [
+    [
+     "https://globalnews.ca/news/10860638/ns-election-2024-nov-8",
+     [
+      "increasing the basic personal exemption on provincial income taxes to \\$11,744 from \\$8,744"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ns-houston-smallbusiness",
+   "title": "Cut the small business tax rate to 1.5%",
+   "wording": "lower the small business tax to 1.5 per cent from 2.5 per cent",
+   "how": "summary",
+   "made": "2024-11-08",
+   "election": 2024,
+   "category": "Tax",
+   "measure": {
+    "series": "nsSmallBusinessRate",
+    "kind": "level",
+    "target": 1.5,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2024-11-08",
+    "note": "The promise set no date."
+   },
+   "source": "Progressive Conservative platform 2024, as reported by CBC News",
+   "sourceUrl": "https://www.cbc.ca/lite/story/1.7378895",
+   "proof": [
+    "lower the small business tax to 1\\.5 per cent from 2\\.5 per cent"
+   ]
+  },
+  {
+   "id": "ns-houston-threshold",
+   "title": "Raise the small business tax limit to $700,000",
+   "wording": "increase the small business threshold to $700,000 from $500,000",
+   "how": "summary",
+   "made": "2024-11-08",
+   "election": 2024,
+   "category": "Tax",
+   "measure": {
+    "series": "nsSmallBusinessLimit",
+    "kind": "level",
+    "target": 700000,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2024-11-08",
+    "note": "The promise set no date. The limit is the yearly business income taxed at the lower small business rate."
+   },
+   "source": "Progressive Conservative platform 2024, as reported by CBC News",
+   "sourceUrl": "https://www.cbc.ca/lite/story/1.7378895",
+   "proof": [
+    "increase the small business threshold to \\$700,000 from \\$500,000"
+   ]
+  },
+  {
+   "id": "ns-houston-tolls",
+   "title": "End the Halifax harbour bridge tolls",
+   "wording": "remove the tolls from the Halifax harbour bridges",
+   "how": "summary",
+   "made": "2024-11-08",
+   "election": 2024,
+   "category": "Transport",
+   "measure": {
+    "series": "halifaxBridgeToll",
+    "kind": "level",
+    "target": 0,
+    "unit": "$",
+    "direction": "atMost",
+    "start": "2024-11-08",
+    "note": "The promise set no date. Measured by the cash toll for a car."
+   },
+   "source": "Progressive Conservative platform 2024, as reported by CBC News",
+   "sourceUrl": "https://www.cbc.ca/lite/story/1.7378895",
+   "proof": [
+    "remove the tolls from the halifax harbour bridges"
+   ]
+  },
+  {
+   "id": "ns-houston-surplus",
+   "title": "Return to a surplus in year four",
+   "wording": "The PCs said they'd run deficits for the first three years of a new mandate and post a surplus in Year 4.",
+   "how": "summary",
+   "made": "2024-11-08",
+   "election": 2024,
+   "deadline": "2029-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceNS",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2024-11-08",
+    "note": "Year four is read as 2028–29, the fourth budget year after the election. The platform expected deficits before then."
+   },
+   "source": "Progressive Conservative platform 2024, as reported by CBC News",
+   "sourceUrl": "https://www.cbc.ca/lite/story/1.7378895",
+   "proof": [
+    "run deficits for the first three years of a new mandate and post a surplus in year 4"
+   ]
+  },
+  {
+   "id": "ns-houston-electricity",
+   "title": "Get 80% of electricity from renewables by 2030",
+   "wording": "to have 80% of electricity in the Province supplied by renewable energy by 2030",
+   "how": "quote",
+   "made": "2021-10-27",
+   "deadline": "2030-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "renewableShareNS",
+    "kind": "level",
+    "target": 80,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2021-10-27",
+    "note": "The law's target. The figure counts imported renewable power as well as power made in the province."
+   },
+   "source": "Environmental Goals and Climate Change Reduction Act (Bill 57)",
+   "sourceUrl": "https://www.nslegislature.ca/legc/bills/64th_1st/1st_read/b057.htm",
+   "proof": [
+    "to have 80% of electricity in the province supplied by renewable energy by 2030",
+    "october 27, 2021"
+   ]
+  },
+  {
+   "id": "ns-houston-zev",
+   "title": "Make 30% of new vehicles zero-emission by 2030",
+   "wording": "30% of new vehicle sales of all light duty and personal vehicles in the Province will be zero-emission vehicles by 2030",
+   "how": "quote",
+   "made": "2021-10-27",
+   "deadline": "2030-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "zevShareNS",
+    "kind": "level",
+    "target": 30,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2021-10-27",
+    "note": "The law's target. Measured by new vehicle registrations."
+   },
+   "source": "Environmental Goals and Climate Change Reduction Act (Bill 57)",
+   "sourceUrl": "https://www.nslegislature.ca/legc/bills/64th_1st/1st_read/b057.htm",
+   "proof": [
+    "30% of new vehicle sales of all light duty and personal vehicles in the province will be zero-emission vehicles by 2030",
+    "october 27, 2021"
+   ]
+  },
+  {
+   "id": "ns-houston-protected",
+   "title": "Protect 20% of land and water by 2030",
+   "wording": "to conserve at least 20% of the total land and water mass of the Province by 2030",
+   "how": "quote",
+   "made": "2021-10-27",
+   "deadline": "2030-12-31",
+   "category": "Environment",
+   "measure": {
+    "series": "protectedShareNS",
+    "kind": "level",
+    "target": 20,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2021-10-27",
+    "note": "The law's target. A strategy released in December 2023 added an interim target of 15% by the end of 2026."
+   },
+   "source": "Environmental Goals and Climate Change Reduction Act (Bill 57)",
+   "sourceUrl": "https://www.nslegislature.ca/legc/bills/64th_1st/1st_read/b057.htm",
+   "proof": [
+    "to conserve at least 20% of the total land and water mass of the province by 2030",
+    "october 27, 2021"
+   ]
+  },
+  {
+   "id": "ns-houston-carerooms",
+   "title": "Add or replace 5,700 long-term care rooms by 2032",
+   "wording": "These 5,700 new and replacement rooms will mean that seniors can live with dignity",
+   "how": "quote",
+   "made": "2023-11-20",
+   "deadline": "2032-12-31",
+   "category": "Health",
+   "measure": {
+    "series": "careRoomsNS",
+    "kind": "level",
+    "target": 5700,
+    "base": 0,
+    "unit": "rooms",
+    "direction": "atLeast",
+    "start": "2023-11-20",
+    "note": "Counts new and replacement rooms together. In the 2021 campaign the party promised 2,500 new beds within three years; no official count of new beds alone was found, so that promise isn't judged here."
+   },
+   "source": "Government of Nova Scotia, news release of 20 November 2023",
+   "sourceUrl": "https://news.novascotia.ca/en/2023/11/20/province-adding-replacing-more-long-term-care-rooms",
+   "proof": [
+    "these 5,700 new and replacement rooms will mean that seniors can live with dignity",
+    "will be added or replaced by 2032"
+   ],
+   "also": [
+    [
+     "https://www.cbc.ca/lite/story/1.7635207",
+     [
+      "promise to build 2,500 beds within three years"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ns-houston-childcarespaces",
+   "title": "Create 9,500 child care spaces by March 2026",
+   "wording": "the creation of 9,500 new regulated child care spaces by March 2026",
+   "how": "quote",
+   "made": "2024-02-16",
+   "deadline": "2026-03-31",
+   "category": "Child care",
+   "measure": {
+    "series": "childCareSpacesNS",
+    "kind": "level",
+    "target": 9500,
+    "base": 0,
+    "unit": "spaces",
+    "direction": "atLeast",
+    "start": "2024-02-16",
+    "note": "The target comes from a 2021 deal signed by the previous government. Counts spaces created, without taking away spaces that closed: 1,797 since 2021, a member of the legislature told the same hearing."
+   },
+   "source": "Governments of Canada and Nova Scotia, child care action plan, 16 February 2024",
+   "sourceUrl": "https://www.canada.ca/en/employment-social-development/news/2024/02/governments-of-canada-and-nova-scotia-release-early-learning-and-child-care-action-plan.html",
+   "proof": [
+    "february 16, 2024",
+    "the creation of 9,500 new regulated child care spaces by march 2026"
+   ],
+   "also": [
+    [
+     "https://nslegislature.ca/legislative-business/committees/standing/public-accounts/archive/public-accounts/pa2026jun03",
+     [
+      "1,797 daycare spaces have been closed"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ns-houston-childcarefee",
+   "title": "Bring child care to $10 a day by March 2026",
+   "wording": "achieving regulated child care fees of $10-a-day average by March 31, 2026",
+   "how": "quote",
+   "made": "2024-02-16",
+   "deadline": "2026-03-31",
+   "category": "Child care",
+   "measure": {
+    "series": "childCareFeeNS",
+    "kind": "level",
+    "target": 10,
+    "unit": "$",
+    "direction": "atMost",
+    "start": "2024-02-16",
+    "note": "The target comes from a 2021 deal signed by the previous government. The province's average counts free pre-primary for four-year-olds and subsidized families, so many parents pay more."
+   },
+   "source": "Governments of Canada and Nova Scotia, child care action plan, 16 February 2024",
+   "sourceUrl": "https://www.canada.ca/en/employment-social-development/news/2024/02/governments-of-canada-and-nova-scotia-release-early-learning-and-child-care-action-plan.html",
+   "proof": [
+    "february 16, 2024",
+    "achieving regulated child care fees of \\$10-a-day average by march 31, 2026"
+   ]
+  },
+  {
+   "id": "ns-houston-protected15",
+   "title": "Protect 15% of land and water by 2026",
+   "wording": "The strategy includes identifying areas for protection to reach 15 per cent by 2026",
+   "how": "summary",
+   "made": "2023-12-20",
+   "deadline": "2026-12-31",
+   "category": "Environment",
+   "measure": {
+    "series": "protectedShareNS",
+    "kind": "level",
+    "target": 15,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2023-12-20",
+    "note": "A step towards the target of 20% by 2030."
+   },
+   "source": "CBC News, December 2023, on the province's protected areas strategy",
+   "sourceUrl": "https://www.cbc.ca/1.7065561",
+   "proof": [
+    "the strategy includes identifying areas for protection to reach 15 per cent by 2026"
+   ],
+   "also": [
+    [
+     "https://news.novascotia.ca/en/2023/12/20/new-island-lake-wilderness-area-among-14000-more-hectares-now-protected",
+     [
+      "20 december 2023"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ns-houston-affordable",
+   "title": "Make 17,250 homes more affordable in five years",
+   "wording": "Help make at least 17,250 household units more affordable over five years",
+   "how": "quote",
+   "made": "2023-10-23",
+   "deadline": "2028-03-31",
+   "category": "Housing",
+   "measure": {
+    "series": "nsAffordableHomes",
+    "kind": "level",
+    "target": 17250,
+    "base": 0,
+    "unit": "homes",
+    "direction": "atLeast",
+    "start": "2023-10-23",
+    "note": "The province's own count. It adds up new affordable units, rent supplements and help for first-time buyers."
+   },
+   "source": "Action for Housing: A Five Year Plan (Nova Scotia)",
+   "sourceUrl": "https://novascotia.ca/action-for-housing/docs/strategic-plan-action-for-housing.pdf",
+   "proof": [
+    "help make at least 17,250 household units more affordable over five years"
+   ],
+   "also": [
+    [
+     "https://news.novascotia.ca/en/2025/02/24/housing-plan-progress-exceeds-targets-first-year",
+     [
+      "the five-year goal is 17,250 households"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ns-houston-homerepairs",
+   "title": "Improve housing for 47,900 households",
+   "wording": "Improve housing conditions for more than 47,900 households",
+   "how": "quote",
+   "made": "2023-10-23",
+   "deadline": "2028-03-31",
+   "category": "Housing",
+   "measure": {
+    "series": "nsImprovedHomes",
+    "kind": "level",
+    "target": 47900,
+    "base": 0,
+    "unit": "households",
+    "direction": "atLeast",
+    "start": "2023-10-23",
+    "note": "The province's own count. It includes home repair grants and upgrades to public housing."
+   },
+   "source": "Action for Housing: A Five Year Plan (Nova Scotia)",
+   "sourceUrl": "https://novascotia.ca/action-for-housing/docs/strategic-plan-action-for-housing.pdf",
+   "proof": [
+    "improve housing conditions for more than 47,900 households"
+   ]
+  },
+  {
+   "id": "ns-houston-waste",
+   "title": "Cut waste to 300 kg a person by 2030",
+   "wording": "reducing solid waste disposal rates to no more than 300 kilograms per person per year by 2030",
+   "how": "quote",
+   "made": "2021-10-27",
+   "deadline": "2030-12-31",
+   "category": "Environment",
+   "measure": {
+    "series": "wastePersonNS",
+    "kind": "level",
+    "target": 300,
+    "unit": "kg",
+    "direction": "atMost",
+    "start": "2021-10-27",
+    "note": "The law's target. Worked out from Statistics Canada's figures for waste sent to disposal and for population."
+   },
+   "source": "Environmental Goals and Climate Change Reduction Act (Bill 57)",
+   "sourceUrl": "https://www.nslegislature.ca/legc/bills/64th_1st/1st_read/b057.htm",
+   "proof": [
+    "solid waste disposal rates to no more than 300 kilograms per person per year by 2030",
+    "october 27, 2021"
+   ]
   }
  ]
 }

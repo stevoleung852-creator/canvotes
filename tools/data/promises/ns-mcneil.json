@@ -1,0 +1,266 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "ns-mcneil",
+ "place": "ns",
+ "government": "McNeil",
+ "party": "LIB",
+ "from": "2013-10-22",
+ "to": "2021-02-23",
+ "promises": [
+  {
+   "id": "ns-mcneil-balance",
+   "title": "Balance four budgets in a row",
+   "wording": "Liberal Leader Stephen McNeil has promised four balanced budgets if his party is re-elected",
+   "how": "summary",
+   "made": "2017-05-28",
+   "election": 2017,
+   "deadline": "2021-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceNS",
+    "kind": "every",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2017-05-28",
+    "note": "The four budget years are 2017–18 to 2020–21. The fourth ended five weeks after he left office, with a deficit of $342 million in the first year of the pandemic, so only three years are counted here."
+   },
+   "source": "The Canadian Press, 28 May 2017 (CBC News)",
+   "sourceUrl": "https://amp.cbc.ca/news/canada/nova-scotia/election-deficit-financing-debt-balanced-budget-1.4135173",
+   "proof": [
+    "may 28, 2017",
+    "liberal leader stephen mcneil has promised four balanced budgets if his party is re-elected"
+   ]
+  },
+  {
+   "id": "ns-mcneil-basic",
+   "title": "Raise the basic amount by up to $3,000 in 2018",
+   "wording": "increasing the basic personal amount by up to $3,000, effective Jan. 1, 2018",
+   "how": "quote",
+   "made": "2017-04-27",
+   "deadline": "2018-01-01",
+   "category": "Tax",
+   "measure": {
+    "series": "nsBasicAmountLow",
+    "kind": "change",
+    "target": 3000,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2017-04-27",
+    "note": "The full $3,000 went to people with taxable income up to $25,000 and shrank to nothing at $75,000."
+   },
+   "source": "Government of Nova Scotia, Budget 2017–18 news release",
+   "sourceUrl": "https://news.novascotia.ca/en/2017/04/27/government-introduces-balanced-budget-reduces-taxes-invests-economy-health-care-youth",
+   "proof": [
+    "increasing the basic personal amount by up to \\$3,000, effective jan\\. 1, 2018",
+    "27 april 2017"
+   ]
+  },
+  {
+   "id": "ns-mcneil-threshold",
+   "title": "Raise the small business tax limit to $500,000",
+   "wording": "increasing the small business tax threshold to $500,000 from $350,000",
+   "how": "quote",
+   "made": "2017-04-27",
+   "category": "Tax",
+   "measure": {
+    "series": "nsSmallBusinessLimit",
+    "kind": "level",
+    "target": 500000,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2016-12-31",
+    "note": "The change was backdated to the start of 2017. The limit is the yearly business income taxed at the lower small business rate."
+   },
+   "source": "Government of Nova Scotia, Budget 2017–18 news release",
+   "sourceUrl": "https://news.novascotia.ca/en/2017/04/27/government-introduces-balanced-budget-reduces-taxes-invests-economy-health-care-youth",
+   "proof": [
+    "increasing the small business tax threshold to \\$500,000 from \\$350,000",
+    "27 april 2017"
+   ]
+  },
+  {
+   "id": "ns-mcneil-corporate",
+   "title": "Cut the corporate tax rate to 14%",
+   "wording": "McNeil announced a plan to cut the corporate tax rate by two points, which will bring it to 14 per cent.",
+   "how": "summary",
+   "made": "2020-02-12",
+   "deadline": "2020-04-01",
+   "category": "Tax",
+   "measure": {
+    "series": "nsCorporateRate",
+    "kind": "level",
+    "target": 14,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2020-02-12"
+   },
+   "source": "CBC News, 12 February 2020",
+   "sourceUrl": "https://www.cbc.ca/lite/story/1.5461389",
+   "proof": [
+    "february 12, 2020",
+    "mcneil announced a plan to cut the corporate tax rate by two points, which will bring it to 14 per cent"
+   ],
+   "also": [
+    [
+     "https://news.novascotia.ca/en/2020/03/03/financial-measures-2020-act-introduced",
+     [
+      "decrease the general and small business corporate income tax rates on april 1, 2020"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ns-mcneil-smallbusiness",
+   "title": "Cut the small business tax rate to 2.5%",
+   "wording": "McNeil also said the small business tax rate will drop from three to 2.5 per cent",
+   "how": "summary",
+   "made": "2020-02-12",
+   "deadline": "2020-04-01",
+   "category": "Tax",
+   "measure": {
+    "series": "nsSmallBusinessRate",
+    "kind": "level",
+    "target": 2.5,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2020-02-12"
+   },
+   "source": "CBC News, 12 February 2020",
+   "sourceUrl": "https://www.cbc.ca/lite/story/1.5461389",
+   "proof": [
+    "february 12, 2020",
+    "mcneil also said the small business tax rate will drop from three to 2\\.5 per cent"
+   ],
+   "also": [
+    [
+     "https://news.novascotia.ca/en/2020/03/03/financial-measures-2020-act-introduced",
+     [
+      "decrease the general and small business corporate income tax rates on april 1, 2020"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ns-mcneil-wage",
+   "title": "Raise the minimum wage to $12.55 in April 2020",
+   "wording": "on April 1, Nova Scotia's minimum wage rate will increase by $1 an hour, to $12.55 per hour",
+   "how": "quote",
+   "made": "2020-01-30",
+   "deadline": "2020-04-01",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "nsMinimumWage",
+    "kind": "level",
+    "target": 12.55,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2020-01-30"
+   },
+   "source": "Government of Nova Scotia, news release of 30 January 2020",
+   "sourceUrl": "https://news.novascotia.ca/en/2020/01/30/government-announces-largest-increase-minimum-wage-decade",
+   "proof": [
+    "on april 1, nova scotia's minimum wage rate will increase by \\$1 an hour, to \\$12\\.55 per hour",
+    "30 january 2020"
+   ]
+  },
+  {
+   "id": "ns-mcneil-preprimary",
+   "title": "Enrol 9,000 children in pre-primary by 2020",
+   "wording": "a pre-primary initiative for four-year-olds that would include 9,000 children by 2020",
+   "how": "summary",
+   "made": "2017-05-17",
+   "election": 2017,
+   "deadline": "2020-12-31",
+   "category": "Education",
+   "measure": {
+    "series": "prePrimaryNS",
+    "kind": "level",
+    "target": 9000,
+    "base": 0,
+    "unit": "children",
+    "direction": "atLeast",
+    "start": "2017-05-17",
+    "note": "Pre-primary is optional. By September 2020 it was offered across the province; enrolment that autumn was the first of the pandemic."
+   },
+   "source": "The Canadian Press, 17 May 2017 (Global News)",
+   "sourceUrl": "https://globalnews.ca/news/3459032/nova-scotia-election-liberals-release-platform-with-1-08-billion-in-spending-and-tax-cuts/amp",
+   "proof": [
+    "may 17, 2017",
+    "a pre-primary initiative for four-year-olds that would include 9,000 children by 2020"
+   ]
+  },
+  {
+   "id": "ns-mcneil-emissions",
+   "title": "Cut emissions 53% below 2005 by 2030",
+   "wording": "by 2030, at least 53% below the levels that were emitted in 2005",
+   "how": "quote",
+   "made": "2019-10-23",
+   "deadline": "2030-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "emissionsNS",
+    "kind": "level",
+    "targetOf": {
+     "series": "emissionsNS",
+     "date": "2005-12-31",
+     "times": 0.47
+    },
+    "baseOf": {
+     "series": "emissionsNS",
+     "date": "2005-12-31"
+    },
+    "unit": "Mt",
+    "direction": "atMost",
+    "start": "2019-10-23",
+    "note": "The law's target. The next government replaced the law in 2021 and kept the target. Forests and land use aren't counted in this total."
+   },
+   "source": "Sustainable Development Goals Act (Bill 213)",
+   "sourceUrl": "https://www.nslegislature.ca/legc/bills/63rd_2nd/1st_read/b213.htm",
+   "proof": [
+    "by 2030, at least 53% below the levels that were emitted in 2005"
+   ],
+   "also": [
+    [
+     "https://news.novascotia.ca/en/2019/10/23/legislation-sets-ambitious-new-environmental-goals",
+     [
+      "23 october 2019",
+      "53 per cent below 2005 levels by 2030"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ns-mcneil-healthauthorities",
+   "title": "Cut health authorities from 10 to two",
+   "wording": "Reducing the number of health authorities from 10 to two",
+   "how": "summary",
+   "made": "2014-09-29",
+   "category": "Health",
+   "measure": {
+    "series": "nsHealthAuthorities",
+    "kind": "level",
+    "target": 2,
+    "unit": "authorities",
+    "direction": "atMost",
+    "start": "2014-09-29",
+    "note": "First promised in the 2013 campaign."
+   },
+   "source": "Government of Nova Scotia, news release of 29 September 2014",
+   "sourceUrl": "https://news.novascotia.ca/en/2014/09/29/legislation-moves-nova-scotia-10-district-health-authorities-two",
+   "proof": [
+    "29 september 2014",
+    "two district health authorities instead of 10"
+   ],
+   "also": [
+    [
+     "https://www.canhealth.com/2014/11/05/n-s-provides-more-details-on-health-reorganization/",
+     [
+      "reducing the number of health authorities from 10 to two",
+      "was an election promise made last year by the l"
+     ]
+    ]
+   ]
+  }
+ ]
+}

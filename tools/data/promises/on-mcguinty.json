@@ -1,0 +1,424 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "on-mcguinty",
+ "place": "on",
+ "government": "McGuinty",
+ "party": "LIB",
+ "from": "2003-10-23",
+ "to": "2013-02-11",
+ "promises": [
+  {
+   "id": "on-mcguinty-coal-2007",
+   "title": "Close Ontario's coal power plants by 2007",
+   "wording": "We will shut down Ontario's coal burning power plants by 2007 and replace them with cleaner sources of energy.",
+   "how": "quote",
+   "made": "2003-04-30",
+   "deadline": "2007-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "onCoalPower",
+    "kind": "level",
+    "target": 0,
+    "unit": "megawatts",
+    "direction": "atMost",
+    "start": "2003-10-23",
+    "note": "From a set of 2003 campaign booklets dated January to April; the last date is used. One plant closed in 2005; the rest closed by 2014."
+   },
+   "source": "Ontario Liberal platform, 2003",
+   "sourceUrl": "https://www.poltext.org/sites/poltext.org/files/plateformesV2/Ontario/ON_PL_2003_LIB_en.pdf",
+   "proof": [
+    "we will shut down ontario's coal burning power plants by 2007 and replace them with cleaner sources of energy"
+   ]
+  },
+  {
+   "id": "on-mcguinty-coal-2014",
+   "title": "Close Ontario's coal power plants by the end of 2014",
+   "wording": "The regulation set an end date of December 31, 2014 for burning coal to make power.",
+   "how": "summary",
+   "made": "2007-08-24",
+   "deadline": "2014-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "onCoalPower",
+    "kind": "level",
+    "target": 0,
+    "unit": "megawatts",
+    "direction": "atMost",
+    "start": "2007-08-24",
+    "note": "The last coal plants closed in 2013 and 2014, under the next premier."
+   },
+   "source": "Government of Ontario, The End of Coal",
+   "sourceUrl": "https://www.ontario.ca/page/end-coal",
+   "proof": [
+    "cessation of coal use regulation \\(2007\\), which set an end date of december 31, 2014"
+   ]
+  },
+  {
+   "id": "on-mcguinty-minimum-wage-8",
+   "title": "Raise the minimum wage to $8 over four years",
+   "wording": "We will increase the minimum wage to $8 over four years.",
+   "how": "quote",
+   "made": "2003-01-27",
+   "deadline": "2007-10-23",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "onMinimumWage",
+    "kind": "level",
+    "target": 8,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2003-01-27",
+    "note": "The four years are counted from the day the government took office."
+   },
+   "source": "Ontario Liberal platform, 2003",
+   "sourceUrl": "https://www.poltext.org/sites/poltext.org/files/plateformesV2/Ontario/ON_PL_2003_LIB_en.pdf",
+   "proof": [
+    "we will increase the minimum wage to \\$8 over four years"
+   ]
+  },
+  {
+   "id": "on-mcguinty-minimum-wage-1025",
+   "title": "Raise the minimum wage to $10.25 in 2010",
+   "wording": "The 2007 budget includes a minimum wage increase to $10.25 per hour in 2010.",
+   "how": "summary",
+   "made": "2007-03-22",
+   "deadline": "2010-12-31",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "onMinimumWage",
+    "kind": "level",
+    "target": 10.25,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2007-03-22"
+   },
+   "source": "Progressive Economics Forum, 22 March 2007",
+   "sourceUrl": "https://www.progressive-economics.ca/2007/03/ontario-introduces-a-10-minimum-wage/",
+   "proof": [
+    "minimum wage increase to \\$10\\.25 per hour",
+    "march 22, 2007"
+   ]
+  },
+  {
+   "id": "on-mcguinty-school-tests",
+   "title": "Get 75% of pupils to the test standard",
+   "wording": "within our first mandate 75% of our students meet or exceed the provincial standard on province-wide tests",
+   "how": "quote",
+   "made": "2003-04-30",
+   "deadline": "2008-06-30",
+   "category": "Education",
+   "measure": {
+    "series": "onSchoolTests",
+    "kind": "level",
+    "target": 75,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2003-10-23",
+    "note": "From a set of 2003 campaign booklets dated January to April; the last date is used. The deadline is the end of the school year after the first mandate, because no 2007 figure was found."
+   },
+   "source": "Ontario Liberal platform, 2003",
+   "sourceUrl": "https://www.poltext.org/sites/poltext.org/files/plateformesV2/Ontario/ON_PL_2003_LIB_en.pdf",
+   "proof": [
+    "within our first mandate 75% of our students meet or exceed the provincial standard"
+   ],
+   "also": [
+    [
+     "https://www.poltext.org/sites/poltext.org/files/plateformesV2/Ontario/ON_PL_2011_LIB_en.pdf",
+     [
+      "at least 75% of students achieving and exceeding our provincial standard \\(currently at 69%"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "on-mcguinty-graduation",
+   "title": "Raise the graduation rate to 85% by 2010–11",
+   "wording": "In 2005, the Ministry set a target of an 85% graduation rate by the 2010/11 school year.",
+   "how": "summary",
+   "made": "2005-12-31",
+   "deadline": "2011-08-31",
+   "category": "Education",
+   "measure": {
+    "series": "onGraduation",
+    "kind": "level",
+    "target": 85,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2005-12-31",
+    "note": "The report gives only the year the target was set, so the end of 2005 is shown."
+   },
+   "source": "Auditor General of Ontario, 2011 report",
+   "sourceUrl": "https://www.auditor.on.ca/en/content/annualreports/arreports/en11/313en11.pdf",
+   "proof": [
+    "in 2005, the ministry set a target of an 85% graduation rate by the 2010/11 school year"
+   ]
+  },
+  {
+   "id": "on-mcguinty-class-size",
+   "title": "Keep 90% of primary classes to 20 pupils or fewer",
+   "wording": "at least 90 per cent of primary classes have 20 or fewer students",
+   "how": "quote",
+   "made": "2007-05-03",
+   "category": "Education",
+   "measure": {
+    "series": "onSmallClasses",
+    "kind": "level",
+    "target": 90,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2007-05-03",
+    "note": "Boards were told to start in 2007–08. No figure for that year was found, so no deadline is shown."
+   },
+   "source": "Ontario Ministry of Education, memo B5 of 2007",
+   "sourceUrl": "https://efis.fma.csc.gov.on.ca/faab/Memos/B2007/B_05.pdf",
+   "proof": [
+    "at least 90 per cent of primary classes have 20 or fewer students"
+   ],
+   "also": [
+    [
+     "https://www.poltext.org/sites/poltext.org/files/plateformesV2/Ontario/ON_PL_2003_LIB_en.pdf",
+     [
+      "maximum class size of 20 in junior kinder- ?garten through grade three"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "on-mcguinty-police",
+   "title": "Put 1,000 new police officers on the street",
+   "wording": "over the next four years, we will put 1,000 new police officers on the street, specifically for community policing",
+   "how": "quote",
+   "made": "2003-04-30",
+   "deadline": "2007-10-23",
+   "category": "Public safety",
+   "measure": {
+    "series": "policeON",
+    "kind": "change",
+    "target": 1000,
+    "unit": "officers",
+    "direction": "atLeast",
+    "start": "2003-10-23",
+    "note": "From a set of 2003 campaign booklets dated January to April; the last date is used. Counts all police officers in Ontario, after retirements; the figures don't say how many work in community policing."
+   },
+   "source": "Ontario Liberal platform, 2003",
+   "sourceUrl": "https://www.poltext.org/sites/poltext.org/files/plateformesV2/Ontario/ON_PL_2003_LIB_en.pdf",
+   "proof": [
+    "over the next four years, we will put 1,000 new police officers on the street, specifically for community policing"
+   ]
+  },
+  {
+   "id": "on-mcguinty-lowest-rate",
+   "title": "Cut the lowest income tax rate to 5.05%",
+   "wording": "The lowest tax rate is to be reduced from 6.05% to 5.05% for 2010.",
+   "how": "summary",
+   "made": "2009-03-26",
+   "deadline": "2010-01-01",
+   "category": "Tax",
+   "measure": {
+    "series": "onLowestRate",
+    "kind": "level",
+    "target": 5.05,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2009-03-26",
+    "note": "Part of the package that came with the 13% HST in July 2010."
+   },
+   "source": "TaxTips.ca, Ontario Budget 2009",
+   "sourceUrl": "https://www.taxtips.ca/ontax/budget-2009.htm",
+   "proof": [
+    "lowest tax rate to be reduced from 6\\.05% \\(2009\\) to 5\\.05% for 2010"
+   ]
+  },
+  {
+   "id": "on-mcguinty-small-business",
+   "title": "Cut the small business tax rate to 4.5%",
+   "wording": "The small business rate is to be reduced from 5.5% to 4.5% effective July 1, 2010.",
+   "how": "summary",
+   "made": "2009-03-26",
+   "deadline": "2010-07-01",
+   "category": "Tax",
+   "measure": {
+    "series": "onSmallBusinessRate",
+    "kind": "level",
+    "target": 4.5,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2009-03-26"
+   },
+   "source": "TaxTips.ca, Ontario Budget 2009",
+   "sourceUrl": "https://www.taxtips.ca/ontax/budget-2009.htm",
+   "proof": [
+    "small business rate to be reduced from the current 5\\.5% to 4\\.5% effective july 1, 2010"
+   ]
+  },
+  {
+   "id": "on-mcguinty-small-business-4",
+   "title": "Cut the small business tax rate to 4%",
+   "wording": "We'll reduce it further to just 4% compared to the 11% federal small business tax rate.",
+   "how": "quote",
+   "made": "2011-09-07",
+   "election": 2011,
+   "category": "Tax",
+   "measure": {
+    "series": "onSmallBusinessRate",
+    "kind": "level",
+    "target": 4,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2011-09-07",
+    "note": "The platform isn't dated; the start of the 2011 campaign is shown."
+   },
+   "source": "Ontario Liberal platform, 2011",
+   "sourceUrl": "https://www.poltext.org/sites/poltext.org/files/plateformesV2/Ontario/ON_PL_2011_LIB_en.pdf",
+   "proof": [
+    "we'll reduce it further to just 4% compared to the 11% federal small business tax rate"
+   ]
+  },
+  {
+   "id": "on-mcguinty-corporate-tax",
+   "title": "Cut the corporate tax rate to 10% by July 2013",
+   "wording": "The general corporate rate would be reduced in steps to 10% effective July 1, 2013.",
+   "how": "summary",
+   "made": "2009-03-26",
+   "deadline": "2013-07-01",
+   "category": "Tax",
+   "measure": {
+    "series": "onCorporateRate",
+    "kind": "level",
+    "target": 10,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2009-03-26",
+    "note": "The 2012 budget put the last two steps off until the budget was balanced."
+   },
+   "source": "TaxTips.ca, Ontario Budget 2009",
+   "sourceUrl": "https://www.taxtips.ca/ontax/budget-2009.htm",
+   "proof": [
+    "11\\.5% effective july 1, 2011 11% effective july 1, 2012 10% effective july 1, 2013"
+   ],
+   "also": [
+    [
+     "https://www.taxtips.ca/ontax/budget-2012.htm",
+     [
+      "will be deferred until a balanced budget is achieved"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "on-mcguinty-balance",
+   "title": "Balance the budget by 2017–18",
+   "wording": "diminishing deficits with a balanced budget by 2017–18",
+   "how": "summary",
+   "made": "2010-03-25",
+   "deadline": "2018-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceON",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2010-03-25"
+   },
+   "source": "Ontario Budget 2010, Chapter II (copy filed with the U.S. SEC)",
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/74615/000007461510000015/budget10_chapter2.htm",
+   "proof": [
+    "with a balanced budget by 2017-18"
+   ]
+  },
+  {
+   "id": "on-mcguinty-child-poverty",
+   "title": "Cut child poverty by 25% in five years",
+   "wording": "the goal of reducing the number of children living in poverty by 25 per cent over five years",
+   "how": "quote",
+   "made": "2008-12-04",
+   "deadline": "2013-12-31",
+   "category": "Poverty",
+   "measure": {
+    "series": "onPoorChildren",
+    "kind": "changePct",
+    "target": -25,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2008-12-31",
+    "note": "Measured from the 2008 figure with the province's own poverty line."
+   },
+   "source": "Ontario Poverty Reduction Strategy, 2011 report",
+   "sourceUrl": "https://www.ontario.ca/files/2025-04/2011annualreport.pdf",
+   "proof": [
+    "launched in december 2008 with the goal of reducing the number of children living in poverty by 25 per cent over five years"
+   ]
+  },
+  {
+   "id": "on-mcguinty-child-benefit",
+   "title": "Raise the child benefit to $1,310 by 2013",
+   "wording": "maximum annual OCB payments will be further increased to $1,310 per child by 2013",
+   "how": "quote",
+   "made": "2008-12-04",
+   "deadline": "2013-12-31",
+   "category": "Poverty",
+   "measure": {
+    "series": "onChildBenefit",
+    "kind": "level",
+    "target": 1310,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2008-12-04",
+    "note": "OCB is Ontario Child Benefit. In 2012 the date was moved to July 2014."
+   },
+   "source": "Ontario Poverty Reduction Strategy, 2011 report",
+   "sourceUrl": "https://www.ontario.ca/files/2025-04/2011annualreport.pdf",
+   "proof": [
+    "maximum annual ocb payments will be further increased to \\$1,310 per child by 2013"
+   ],
+   "also": [
+    [
+     "https://www.ontario.ca/files/2025-04/2013-annual-report.pdf",
+     [
+      "committed to raising the benefit to \\$1,310"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "on-mcguinty-emissions-2014",
+   "title": "Cut emissions 6% below 1990 levels by 2014",
+   "wording": "The 2014 GHG target is 166 Mt, which is 6 per cent below the province's 1990 emissions.",
+   "how": "summary",
+   "made": "2007-06-18",
+   "deadline": "2014-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "emissionsON",
+    "kind": "level",
+    "targetOf": {
+     "series": "emissionsON",
+     "date": "1990-12-31",
+     "times": 0.94
+    },
+    "baseOf": {
+     "series": "emissionsON",
+     "date": "1990-12-31"
+    },
+    "unit": "Mt",
+    "direction": "atMost",
+    "start": "2007-06-18",
+    "note": "GHG is greenhouse gas. The 1990 figure has been revised since, so the target here differs a little from 166 Mt."
+   },
+   "source": "Environmental Commissioner of Ontario, 2008",
+   "sourceUrl": "https://www.auditor.on.ca/en/content/reporttopics/envreports/env08/2008-GHG.pdf",
+   "proof": [
+    "the 2014 ghg target is 166 mt which is 6 per cent below the province's 1990 emissions"
+   ],
+   "also": [
+    [
+     "https://mondaq.com/canada/oil-gas-electricity/50682/ontario-government-announces-green-house-gas-targets",
+     [
+      "june 18, 2007, premier dalton mcguinty announced"
+     ]
+    ]
+   ]
+  }
+ ]
+}

@@ -38,6 +38,204 @@
      ]
     ]
    ]
+  },
+  {
+   "id": "nl-wakeham-smallbusiness",
+   "title": "Cut the small business tax rate to 1%",
+   "wording": "Lower the small business tax to 1%.",
+   "how": "quote",
+   "made": "2025-10-08",
+   "election": 2025,
+   "category": "Tax",
+   "measure": {
+    "series": "nlSmallBusinessRate",
+    "kind": "level",
+    "target": 1,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2025-10-08",
+    "note": "The platform set no date. Budget 2026 set steps to 1.5% in January 2027 and 1% in January 2028."
+   },
+   "source": "Progressive Conservative platform 2025, For All of Us",
+   "sourceUrl": "https://assets.nationbuilder.com/pcnl/pages/8922/attachments/original/1760559130/Progressive_Conservative_Platform_2025.pdf",
+   "proof": [
+    "lower the small business tax to 1%"
+   ],
+   "also": [
+    [
+     "https://www.cbc.ca/lite/story/1.7223022",
+     [
+      "october 8, 2025",
+      "revealed their full election platform"
+     ]
+    ],
+    [
+     "https://www.gov.nl.ca/budget/2026/what-you-need-to-know/a-plan-for-lower-taxes/",
+     [
+      "1\\.5 per cent on january 1, 2027, and 1 per cent on january 1, 2028"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "nl-wakeham-seniors",
+   "title": "Raise the Seniors' Benefit by 20%",
+   "wording": "Raise the Seniors' Benefit by 20% and index it to inflation.",
+   "how": "quote",
+   "made": "2025-09-18",
+   "election": 2025,
+   "category": "Seniors",
+   "measure": {
+    "series": "nlSeniorsBenefit",
+    "kind": "changePct",
+    "target": 20,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2025-09-18",
+    "note": "The promise set no date. The change shown includes the yearly inflation increase as well as the 20%."
+   },
+   "source": "Progressive Conservative platform 2025, For All of Us",
+   "sourceUrl": "https://assets.nationbuilder.com/pcnl/pages/8922/attachments/original/1760559130/Progressive_Conservative_Platform_2025.pdf",
+   "proof": [
+    "raise the seniors' benefit by 20% and index it to inflation"
+   ],
+   "also": [
+    [
+     "https://www.cbc.ca/lite/story/1.7637265",
+     [
+      "september 18, 2025",
+      "increase the seniors' benefit by 20 per cent and index it to inflation"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "nl-wakeham-volunteers",
+   "title": "Double the tax credit for volunteer firefighters",
+   "wording": "Double the Volunteer Firefighter and Search and Rescue Tax Credits.",
+   "how": "quote",
+   "made": "2025-10-08",
+   "election": 2025,
+   "category": "Tax",
+   "measure": {
+    "series": "nlVolunteerCredit",
+    "kind": "changePct",
+    "target": 100,
+    "unit": "%",
+    "direction": "atLeast",
+    "start": "2025-10-08",
+    "note": "The promise set no date. Doubling is an increase of 100%. The amount is the income the credit is worked out on, not the tax saved."
+   },
+   "source": "Progressive Conservative platform 2025, For All of Us",
+   "sourceUrl": "https://assets.nationbuilder.com/pcnl/pages/8922/attachments/original/1760559130/Progressive_Conservative_Platform_2025.pdf",
+   "proof": [
+    "double the volunteer firefighter and search and rescue tax credits"
+   ],
+   "also": [
+    [
+     "https://www.cbc.ca/lite/story/1.7223022",
+     [
+      "october 8, 2025",
+      "revealed their full election platform"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "nl-wakeham-homes",
+   "title": "Aim for 10,000 new homes in five years",
+   "wording": "With the goal of 10,000 new homes in the province over five years, our province can grow.",
+   "how": "quote",
+   "made": "2025-10-08",
+   "election": 2025,
+   "deadline": "2030-12-31",
+   "category": "Housing",
+   "measure": {
+    "series": "homesStartedNL",
+    "kind": "cumulative",
+    "target": 10000,
+    "base": 0,
+    "unit": "homes",
+    "direction": "atLeast",
+    "start": "2025-10-08",
+    "note": "Counts homes started. The platform didn't say when the five years begin; the end of 2030 is used here."
+   },
+   "source": "Progressive Conservative platform 2025, For All of Us",
+   "sourceUrl": "https://assets.nationbuilder.com/pcnl/pages/8922/attachments/original/1760559130/Progressive_Conservative_Platform_2025.pdf",
+   "proof": [
+    "with the goal of 10,000 new homes in the province over five years"
+   ],
+   "also": [
+    [
+     "https://www.cbc.ca/lite/story/1.7223022",
+     [
+      "october 8, 2025",
+      "revealed their full election platform"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "nl-wakeham-gastax",
+   "title": "Keep the gas tax cut for good",
+   "wording": "We will make the temporary gas tax reduction permanent, saving you 8 cents per litre.",
+   "how": "quote",
+   "made": "2025-10-08",
+   "election": 2025,
+   "category": "Tax",
+   "measure": {
+    "series": "nlGasTax",
+    "kind": "level",
+    "target": 7.5,
+    "unit": "cents",
+    "direction": "atMost",
+    "start": "2025-10-08",
+    "note": "The tax was cut from 14.5 to 7.5 cents a litre in 2022 for a limited time, and was due to go back up on 1 April 2026. The 8 cents includes sales tax."
+   },
+   "source": "Progressive Conservative platform 2025, For All of Us",
+   "sourceUrl": "https://assets.nationbuilder.com/pcnl/pages/8922/attachments/original/1760559130/Progressive_Conservative_Platform_2025.pdf",
+   "proof": [
+    "we will make the temporary gas tax reduction permanent, saving you 8 cents per litre"
+   ],
+   "also": [
+    [
+     "https://www.cbc.ca/lite/story/1.7223022",
+     [
+      "october 8, 2025",
+      "revealed their full election platform"
+     ]
+    ],
+    [
+     "https://www.gov.nl.ca/releases/2026/fin/0310n04/",
+     [
+      "does not revert to 14\\.5 cents per litre for gasoline"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "nl-wakeham-gastaxzero",
+   "title": "Cut the gas tax to zero in December 2026",
+   "wording": "reducing the provincial tax on gasoline and diesel to zero cents per litre from December 1, 2026, to March 31, 2027",
+   "how": "quote",
+   "made": "2026-10-26",
+   "deadline": "2026-12-01",
+   "category": "Tax",
+   "measure": {
+    "series": "nlGasTax",
+    "kind": "level",
+    "target": 0,
+    "unit": "cents",
+    "direction": "atMost",
+    "start": "2026-10-26",
+    "note": "The cut is set to run to 31 March 2027. The law lets it go on for as long as oil prices stay above a set level."
+   },
+   "source": "Government of Newfoundland and Labrador, news release of 26 October 2026",
+   "sourceUrl": "https://www.gov.nl.ca/releases/2026/fin/1026n03/",
+   "proof": [
+    "october 26, 2026",
+    "reducing the provincial tax on gasoline and diesel to zero cents per litre from december 1, 2026, to march 31, 2027"
+   ]
   }
  ]
 }

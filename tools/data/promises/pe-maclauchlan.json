@@ -1,0 +1,212 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "pe-maclauchlan",
+ "place": "pe",
+ "government": "MacLauchlan",
+ "party": "LIB",
+ "from": "2015-02-23",
+ "to": "2019-05-09",
+ "promises": [
+  {
+   "id": "pe-maclauchlan-balance",
+   "title": "Balance the budget in spring 2016",
+   "wording": "A balanced budget under a Liberal government for April 2016.",
+   "how": "summary",
+   "made": "2015-05-01",
+   "election": 2015,
+   "deadline": "2017-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balancePE",
+    "kind": "level",
+    "target": 0,
+    "unit": "$M",
+    "direction": "atLeast",
+    "start": "2015-05-01",
+    "note": "The April 2016 budget covered 2016-17 and planned a $9.7 million deficit. The year ended $1 million short. The next two years were surpluses."
+   },
+   "source": "CBC News, 1 May 2015",
+   "sourceUrl": "https://www.cbc.ca/news/elections/peivotes2019/p-e-i-election-promises-balancing-the-budget-1.3057072",
+   "proof": [
+    "date for a balanced budget under a liberal government for april 2016",
+    "may 1, 2015"
+   ],
+   "also": [
+    [
+     "https://www.cbc.ca/1.3564131",
+     [
+      "it showed an expected deficit of \\$9\\.7 million"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "pe-maclauchlan-population-150",
+   "title": "Reach 150,000 people by the end of 2017",
+   "wording": "A target for the population to reach 150,000 by the end of 2017.",
+   "how": "quote",
+   "made": "2016-04-05",
+   "deadline": "2017-12-31",
+   "category": "Population",
+   "measure": {
+    "series": "populationPE",
+    "kind": "level",
+    "target": 150000,
+    "unit": "people",
+    "direction": "atLeast",
+    "start": "2016-04-05",
+    "note": "Judged on today’s estimate for 1 October 2017. Statistics Canada has revised its estimates since then."
+   },
+   "source": "CBC News, on the throne speech of 5 April 2016",
+   "sourceUrl": "https://www.cbc.ca/1.3521341",
+   "proof": [
+    "a target for the population to reach 150,000 by the end of 2017",
+    "april 5, 2016"
+   ]
+  },
+  {
+   "id": "pe-maclauchlan-population-160",
+   "title": "Reach 160,000 people by the end of 2022",
+   "wording": "The target is 160,000 people by the end of 2022.",
+   "how": "quote",
+   "made": "2017-05-25",
+   "deadline": "2022-12-31",
+   "category": "Population",
+   "measure": {
+    "series": "populationPE",
+    "kind": "level",
+    "target": 160000,
+    "unit": "people",
+    "direction": "atLeast",
+    "start": "2017-05-25",
+    "note": "The population passed 160,000 in early 2021, under the next government."
+   },
+   "source": "CBC News, 25 May 2017",
+   "sourceUrl": "https://www.cbc.ca/1.4131009",
+   "proof": [
+    "the target is 160,000 people by the end of 2022",
+    "may 25, 2017"
+   ]
+  },
+  {
+   "id": "pe-maclauchlan-emissions",
+   "title": "Cut emissions 30% below 2005 levels by 2030",
+   "wording": "Reducing greenhouse gas emissions in the province to 30 per cent below 2005 levels by 2030.",
+   "how": "quote",
+   "made": "2018-05-11",
+   "deadline": "2030-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "emissionsPE",
+    "kind": "changePct",
+    "target": -30,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2005-12-31",
+    "note": "Measured with the national inventory, which has since revised the 2005 figure from 2.1 to 1.9 million tonnes."
+   },
+   "source": "CBC News, 11 May 2018",
+   "sourceUrl": "https://www.cbc.ca/lite/story/1.4658900",
+   "proof": [
+    "reducing greenhouse gas emissions in the province to 30 per cent below 2005 levels by 2030",
+    "may 11, 2018"
+   ]
+  },
+  {
+   "id": "pe-maclauchlan-small-business",
+   "title": "Cut the small business tax rate to 4%",
+   "wording": "Reduce the small-business corporate income tax rate by 0.5% to 4% in this fiscal year.",
+   "how": "quote",
+   "made": "2018-04-06",
+   "deadline": "2019-03-31",
+   "category": "Tax",
+   "measure": {
+    "series": "peSmallBusinessRate",
+    "kind": "level",
+    "target": 4,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2017-12-31",
+    "note": "The cut was backdated to 1 January 2018. A further cut, to 3.5%, followed in 2019."
+   },
+   "source": "EY, on the 2018-19 Prince Edward Island budget",
+   "sourceUrl": "https://globaltaxnews.ey.com/news/2018-5518-canada-prince-edward-island-issues-budget-2018-19",
+   "proof": [
+    "reduce the small-business corporate income tax rate by 0\\.5% to 4% in this fiscal year",
+    "on 6 april 2018"
+   ]
+  },
+  {
+   "id": "pe-maclauchlan-basic-amount",
+   "title": "Raise the tax-free basic amount to $9,160 by 2019",
+   "wording": "The basic personal amount will increase by $500 for 2018, to $8,660, and by a further $500 for 2019.",
+   "how": "summary",
+   "made": "2018-04-06",
+   "deadline": "2019-01-01",
+   "category": "Tax",
+   "measure": {
+    "series": "peBasicAmount",
+    "kind": "level",
+    "target": 9160,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2017-12-31",
+    "note": "Two rises of $500, in 2018 and 2019. The first was backdated to January 2018."
+   },
+   "source": "TaxTips, on the Prince Edward Island budget of 6 April 2018",
+   "sourceUrl": "https://taxtips.ca/petax/budgets.htm",
+   "proof": [
+    "basic personal amount will increase by \\$500 for 2018, to \\$8,660, and a further \\$500 for 2019",
+    "2018 budget - april 6, 2018"
+   ]
+  },
+  {
+   "id": "pe-maclauchlan-minimum-wage",
+   "title": "Raise the minimum wage to $12.25 in April 2019",
+   "wording": "The wage will move to $12.25, up 70 cents, on April 1.",
+   "how": "quote",
+   "made": "2018-10-26",
+   "deadline": "2019-04-01",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "peMinimumWage",
+    "kind": "level",
+    "target": 12.25,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2018-10-26",
+    "note": "It rose from $11.55 on 1 April 2019, while the election campaign was under way."
+   },
+   "source": "CBC News, 26 October 2018",
+   "sourceUrl": "https://amp.cbc.ca/lite/story/1.4879463",
+   "proof": [
+    "the wage will move to \\$12\\.25, up 70 cents, on april 1",
+    "october 26, 2018"
+   ]
+  },
+  {
+   "id": "pe-maclauchlan-generic-drugs",
+   "title": "Cap generic drug prices at $19.95",
+   "wording": "Cap generic drug costs for Islanders not covered by a drug plan at $19.95 per prescription.",
+   "how": "quote",
+   "made": "2015-04-29",
+   "election": 2015,
+   "category": "Health",
+   "measure": {
+    "series": "peGenericDrugCap",
+    "kind": "level",
+    "target": 19.95,
+    "unit": "$",
+    "direction": "atMost",
+    "start": "2015-04-29",
+    "note": "Started on 1 October 2015 for people under 65 without private drug insurance who sign up."
+   },
+   "source": "CBC News, 29 April 2015",
+   "sourceUrl": "https://amp.cbc.ca/lite/story/1.3053632",
+   "proof": [
+    "cap generic drug costs for islanders not covered by a drug plan at \\$19\\.95 per prescription",
+    "april 29, 2015"
+   ]
+  }
+ ]
+}

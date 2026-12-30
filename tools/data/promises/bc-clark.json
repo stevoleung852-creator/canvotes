@@ -1,0 +1,157 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "bc-clark",
+ "place": "bc",
+ "government": "Christy Clark",
+ "party": "LIB",
+ "from": "2011-03-14",
+ "to": "2017-07-18",
+ "promises": [
+  {
+   "id": "bc-clark-wage",
+   "title": "A $10.25 minimum wage by May 2012",
+   "wording": "Minimum wage will increase in three stages to $10.25 by May 1, 2012.",
+   "how": "quote",
+   "made": "2011-03-16",
+   "deadline": "2012-05-01",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "bcMinWage",
+    "kind": "level",
+    "target": 10.25,
+    "unit": "$ an hour",
+    "direction": "atLeast",
+    "start": "2011-03-16"
+   },
+   "source": "B.C. government news release",
+   "sourceUrl": "https://news.gov.bc.ca/releases/2011PREM0019-000267",
+   "proof": [
+    "minimum wage will increase in three stages to \\$10\\.25 by may 1, 2012"
+   ]
+  },
+  {
+   "id": "bc-clark-balance",
+   "title": "Balance the budget from 2013–14",
+   "wording": "We are on track to balance the budget in 2013/14.",
+   "how": "summary",
+   "made": "2012-02-21",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceBC2017",
+    "kind": "every",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2013-04-01",
+    "note": "Every full year from 2013–14 to 2016–17, as published in 2017. Later accounting changes turned 2013–14 into a deficit of $0.3 billion."
+   },
+   "source": "B.C. Budget 2012 highlights",
+   "sourceUrl": "https://www.bcbudget.gov.bc.ca/2012/highlights/2012_Highlights.pdf",
+   "proof": [
+    "on track to balance the budget in 2013/14"
+   ]
+  },
+  {
+   "id": "bc-clark-carbon",
+   "title": "Freeze the carbon tax for five years",
+   "wording": "Freeze the carbon tax at current rates for five years.",
+   "how": "summary",
+   "made": "2013-04-15",
+   "election": 2013,
+   "deadline": "2018-04-15",
+   "category": "Tax",
+   "measure": {
+    "series": "bcCarbonTax",
+    "kind": "level",
+    "target": 30,
+    "unit": "$ a tonne",
+    "direction": "atMost",
+    "start": "2013-04-15",
+    "note": "The rate was $30 a tonne when the promise was made. It rose in April 2018, under the next government."
+   },
+   "source": "The Tyee, on the BC Liberal platform",
+   "sourceUrl": "https://thetyee.ca/Blogs/TheHook/2013/04/15/BC-Liberal-Platform-2013/",
+   "proof": [
+    "freeze the carbon tax at current rates for five years"
+   ]
+  },
+  {
+   "id": "bc-clark-small-business",
+   "title": "Cut small business tax to 1.5% in 2017",
+   "wording": "Small business tax rate dropping from 2.5 per cent to 1.5 per cent as of 2017.",
+   "how": "quote",
+   "made": "2013-04-15",
+   "election": 2013,
+   "deadline": "2017-12-31",
+   "category": "Tax",
+   "measure": {
+    "series": "bcSmallBusinessRate",
+    "kind": "level",
+    "target": 1.5,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2013-04-15"
+   },
+   "source": "CBC News, on the BC Liberal platform",
+   "sourceUrl": "https://www.cbc.ca/lite/story/1.1356750",
+   "proof": [
+    "small business tax rate dropping from 2\\.5 per cent to 1\\.5 per cent as of 2017"
+   ]
+  },
+  {
+   "id": "bc-clark-corporate",
+   "title": "Cut the corporate tax rate to 10% by 2018",
+   "wording": "Corporate tax rate will come down to 10 per cent by 2018.",
+   "how": "quote",
+   "made": "2013-04-15",
+   "election": 2013,
+   "deadline": "2018-12-31",
+   "category": "Tax",
+   "measure": {
+    "series": "bcCorporateRate",
+    "kind": "level",
+    "target": 10,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2013-04-15"
+   },
+   "source": "CBC News, on the BC Liberal platform",
+   "sourceUrl": "https://www.cbc.ca/lite/story/1.1356750",
+   "proof": [
+    "corporate tax rate will come down to 10 per cent by 2018"
+   ]
+  },
+  {
+   "id": "bc-clark-msp",
+   "title": "Halve health premiums in 2018",
+   "wording": "MSP premiums reduced by 50% for two million British Columbians.",
+   "how": "quote",
+   "made": "2017-02-21",
+   "deadline": "2018-01-01",
+   "category": "Health",
+   "measure": {
+    "series": "bcMSP",
+    "kind": "level",
+    "target": 37.5,
+    "unit": "$ a month",
+    "direction": "atMost",
+    "start": "2017-02-21",
+    "note": "The cut began on 1 January 2018, after the government left office. The next one gave it to everyone, not only households under $120,000."
+   },
+   "source": "B.C. Budget 2017",
+   "sourceUrl": "https://www.bcbudget.gov.bc.ca/2017/default.htm",
+   "proof": [
+    "msp premiums reduced by 50% for two million british columbians",
+    "february 21, 2017"
+   ],
+   "also": [
+    [
+     "https://www.taxtips.ca/bctax/bc-budgets/bc-2017-budget.htm",
+     [
+      "\\$120,000 and less will be reduced by 50%"
+     ]
+    ]
+   ]
+  }
+ ]
+}

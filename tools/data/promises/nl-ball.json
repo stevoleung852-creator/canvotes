@@ -1,0 +1,285 @@
+{
+ "_about": "One government's promises that have a number in them and an official figure that measures the same thing. Hand-researched: 'proof' is text that must be on the source page (tools/build_promises.py checks). The format is described at the top of tools/build_promises.py.",
+ "id": "nl-ball",
+ "place": "nl",
+ "government": "Ball",
+ "party": "LIB",
+ "from": "2015-12-14",
+ "to": "2020-08-19",
+ "promises": [
+  {
+   "id": "nl-ball-hst",
+   "title": "Keep the HST at 13%",
+   "wording": "to roll back the two percentage point increase in the HST announced in the last PC budget",
+   "how": "summary",
+   "made": "2015-11-16",
+   "election": 2015,
+   "category": "Tax",
+   "measure": {
+    "series": "nlHST",
+    "kind": "level",
+    "target": 13,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2015-11-16",
+    "note": "The increase, due in January 2016, was cancelled at first. The 2016 budget then raised the rate to 15% from July 2016. The promise had no end date; it is judged up to the May 2019 election."
+   },
+   "source": "CBC News, 16 November 2015",
+   "sourceUrl": "https://amp.cbc.ca/news/canada/newfoundland-labrador/david-cochrane-liberal-economic-platform-1.3320429",
+   "proof": [
+    "nov\\. 16, 2015",
+    "ball's most explicit promise was to roll back the two percentage point increase in the hst announced in the last pc budget"
+   ],
+   "also": [
+    [
+     "https://amp.cbc.ca/news/canada/newfoundland-labrador/dwight-ball-says-he-will-repeal-hst-increase-borrow-more-1.3055882",
+     [
+      "repeal a decision to increase the hst from 13 to 15 per cent"
+     ]
+    ]
+   ],
+   "deadline": "2019-05-16"
+  },
+  {
+   "id": "nl-ball-surplus",
+   "title": "Return to a surplus in 2022–23",
+   "wording": "we are targeting a small surplus in 2022-23",
+   "how": "quote",
+   "made": "2016-04-14",
+   "deadline": "2023-03-31",
+   "category": "Budget",
+   "measure": {
+    "series": "balanceNL",
+    "kind": "level",
+    "target": 0,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2016-04-14",
+    "note": "The surplus in 2019–20, his last full budget year, came from counting years of future federal offshore oil payments at once."
+   },
+   "source": "Newfoundland and Labrador Budget 2016, budget speech",
+   "sourceUrl": "https://www.budget.gov.nl.ca/budget2016/speech/default.htm",
+   "proof": [
+    "we are targeting a small surplus in 2022-23",
+    "return to a surplus position in seven years"
+   ],
+   "also": [
+    [
+     "https://amp.cbc.ca/lite/story/1.3535718",
+     [
+      "posted: april 14, 2016"
+     ]
+    ],
+    [
+     "https://www.cbc.ca/lite/story/1.5098263",
+     [
+      "atlantic accord deal means \\$1\\.9-billion surplus for 2019-20"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "nl-ball-gastax",
+   "title": "Cut the temporary gas tax by 75% in 2017",
+   "wording": "reduce the temporary gas tax by 75 per cent by December 1, 2017",
+   "how": "quote",
+   "made": "2017-04-06",
+   "deadline": "2017-12-01",
+   "category": "Tax",
+   "measure": {
+    "series": "nlTempGasTax",
+    "kind": "changePct",
+    "target": -75,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2017-04-06",
+    "note": "His government had added the tax in June 2016. The cut from 16.5 to 4 cents a litre is just over 75%."
+   },
+   "source": "Newfoundland and Labrador Budget 2017, news release",
+   "sourceUrl": "https://www.releases.gov.nl.ca/releases/2017/fin/0406n03.aspx",
+   "proof": [
+    "april 6, 2017",
+    "reduce the temporary gas tax by 75 per cent by december 1, 2017"
+   ]
+  },
+  {
+   "id": "nl-ball-insurancetax",
+   "title": "End the tax on car insurance",
+   "wording": "eliminating the Retail Sales Tax (RST) on automobile insurance",
+   "how": "quote",
+   "made": "2019-04-16",
+   "category": "Tax",
+   "measure": {
+    "series": "nlCarInsuranceTax",
+    "kind": "level",
+    "target": 0,
+    "unit": "%",
+    "direction": "atMost",
+    "start": "2019-04-14",
+    "note": "The change was backdated to 15 April 2019, the day before the budget."
+   },
+   "source": "Newfoundland and Labrador Budget 2019, news release",
+   "sourceUrl": "https://www.gov.nl.ca/releases/2019/fin/0416n02/",
+   "proof": [
+    "april 16, 2019",
+    "eliminating the retail sales tax \\(rst\\) on automobile insurance"
+   ]
+  },
+  {
+   "id": "nl-ball-wage",
+   "title": "Raise the minimum wage to $11 in October 2017",
+   "wording": "on October 1, 2017, it will increase to $11.00",
+   "how": "quote",
+   "made": "2016-11-24",
+   "deadline": "2017-10-01",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "nlMinimumWage",
+    "kind": "level",
+    "target": 11,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2016-11-24"
+   },
+   "source": "Government of Newfoundland and Labrador, news release of 24 November 2016",
+   "sourceUrl": "https://www.releases.gov.nl.ca/releases/2016/aesl/1124n02.aspx",
+   "proof": [
+    "november 24, 2016",
+    "on october 1, 2017, it will increase to \\$11\\.00"
+   ]
+  },
+  {
+   "id": "nl-ball-wage2020",
+   "title": "Raise the minimum wage to $12.15 in October 2020",
+   "wording": "On October 1, 2020, there will be a further increase of 50 cents to the minimum wage rate, bringing it to $12.15.",
+   "how": "quote",
+   "made": "2020-02-21",
+   "deadline": "2020-10-01",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "nlMinimumWage",
+    "kind": "level",
+    "target": 12.15,
+    "unit": "$",
+    "direction": "atLeast",
+    "start": "2020-02-21",
+    "note": "He left office six weeks before the date it was due."
+   },
+   "source": "Government of Newfoundland and Labrador, news release of 21 February 2020",
+   "sourceUrl": "https://www.gov.nl.ca/releases/2020/aesl/0221n01/",
+   "proof": [
+    "february 21, 2020",
+    "on october 1, 2020, there will be a further increase of 50 cents to the minimum wage rate, bringing it to \\$12\\.15"
+   ]
+  },
+  {
+   "id": "nl-ball-immigration",
+   "title": "Welcome 1,700 immigrants a year by 2022",
+   "wording": "welcoming 1,700 immigrants annually to the province by 2022",
+   "how": "quote",
+   "made": "2016-12-07",
+   "deadline": "2022-12-31",
+   "category": "Immigration",
+   "measure": {
+    "series": "immigrantsYearNL",
+    "kind": "level",
+    "target": 1700,
+    "unit": "people",
+    "direction": "atLeast",
+    "start": "2016-12-07",
+    "note": "Counts new permanent residents in each calendar year. In March 2020 the government raised the target to 2,500."
+   },
+   "source": "Government of Newfoundland and Labrador, news release of 7 December 2016",
+   "sourceUrl": "https://www.releases.gov.nl.ca/releases/2016/aesl/1207n03.aspx",
+   "proof": [
+    "december 7, 2016",
+    "welcoming 1,700 immigrants annually to the province by 2022"
+   ],
+   "also": [
+    [
+     "https://www.gov.nl.ca/releases/2020/aesl/0311n02/",
+     [
+      "new target, increasing immigration to 2,500 permanent residents annu"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "nl-ball-tourism",
+   "title": "Raise tourism spending to $1.6 billion by 2020",
+   "wording": "increasing visitor spending to $1.6 billion annually by 2020",
+   "how": "quote",
+   "made": "2017-05-01",
+   "deadline": "2020-12-31",
+   "category": "Jobs and wages",
+   "measure": {
+    "series": "nlTourismSpending",
+    "kind": "level",
+    "target": 1.6,
+    "unit": "$B",
+    "direction": "atLeast",
+    "start": "2017-05-01",
+    "note": "Kept a target set in 2009 by an earlier government. Counts spending by residents and visitors. He left office in August 2020, in the first year of the pandemic."
+   },
+   "source": "Government of Newfoundland and Labrador, news release of 1 May 2017",
+   "sourceUrl": "https://www.releases.gov.nl.ca/releases/2017/btcrd/0501n02.aspx",
+   "proof": [
+    "may 1, 2017",
+    "increasing visitor spending to \\$1\\.6 billion annually by 2020"
+   ],
+   "also": [
+    [
+     "https://www.gov.nl.ca/thewayforward/print-guide",
+     [
+      "our government remains committed to this target"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "nl-ball-emissions",
+   "title": "Cut emissions 30% below 2005 by 2030",
+   "wording": "the province will strive to reduce provincial GHG emissions by 30 per cent below its 2005 GHG emissions level",
+   "how": "quote",
+   "made": "2019-03-01",
+   "deadline": "2030-12-31",
+   "category": "Climate",
+   "measure": {
+    "series": "emissionsNL",
+    "kind": "level",
+    "targetOf": {
+     "series": "emissionsNL",
+     "date": "2005-12-31",
+     "times": 0.7
+    },
+    "baseOf": {
+     "series": "emissionsNL",
+     "date": "2005-12-31"
+    },
+    "unit": "Mt",
+    "direction": "atMost",
+    "start": "2019-03-01",
+    "note": "Forests and land use aren't counted in this total."
+   },
+   "source": "The Way Forward on Climate Change, March 2019",
+   "sourceUrl": "https://www.gov.nl.ca/ecc/files/publications-the-way-forward-climate-change.pdf",
+   "proof": [
+    "the province will strive to reduce provincial ghg emissions by 30 per cent below its 2005 ghg emissions level"
+   ],
+   "also": [
+    [
+     "https://www.gov.nl.ca/releases/2019/mae/0301n01/",
+     [
+      "march 1, 2019"
+     ]
+    ],
+    [
+     "https://www.cbc.ca/news/canada/newfoundland-labrador/furey-cop26-briefing-notes-1.6293974",
+     [
+      "7\\.4 million tonnes by 2030, or 30 per cent below its 2005 emission levels"
+     ]
+    ]
+   ]
+  }
+ ]
+}
